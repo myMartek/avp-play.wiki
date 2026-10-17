@@ -1,0 +1,1 @@
+AVP Play 1.3.0 · [Download](https://github.com/myMartek/avp-play/releases/latest) · [Report a problem / Problem melden](https://github.com/myMartek/avp-play/issues) · [🇩🇪 Deutsch](Erste-Schritte) · [🇬🇧 English](Getting-Started)

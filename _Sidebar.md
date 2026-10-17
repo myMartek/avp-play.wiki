@@ -1,0 +1,31 @@
+**[Home](Home)**
+
+**🇩🇪 Deutsch**
+- [Erste Schritte](Erste-Schritte)
+- [Einrichtung](Einrichtung)
+- [Spiele finden und filtern](Spiele-und-Filter)
+- [Die Seite eines Spiels](Spielseite)
+- [Spiele von Steam](Steam-Spiele)
+- [Aufträge](Auftraege)
+- [Datenverwaltung](Datenverwaltung)
+- [Einstellungen der App](Einstellungen-der-App)
+- [Auf der Vision Pro](Auf-der-Vision-Pro)
+- [Spielbereich (Raum vermessen)](Spielbereich)
+- [Steuerung und Controller](Steuerung)
+- [Hilfe und FAQ](Hilfe-und-FAQ)
+- [Begriffe einfach erklärt](Begriffe)
+
+**🇬🇧 English**
+- [Getting started](Getting-Started)
+- [Setup](Setup)
+- [Finding and filtering games](Games-and-Filters)
+- [A game's page](Game-Page)
+- [Games from Steam](Steam-Games)
+- [Jobs](Jobs)
+- [Data](Data)
+- [App settings](App-Settings)
+- [On the Vision Pro](On-the-Vision-Pro)
+- [Play area (measure room)](Play-Area)
+- [Controls and controllers](Controls)
+- [Help and FAQ](Help-and-FAQ)
+- [Terms explained simply](Glossary)
