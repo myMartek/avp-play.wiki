@@ -10,6 +10,17 @@ You measure a room **only once**. All games AVP Play installs share that room. I
 
 In a new room, simply measure again. Up to ten rooms are stored.
 
+## Right in the start window
+
+Under **Start** you find the two most important settings – no need to go into the settings:
+
+![Start window with play area and edge](images/en/vp-start-window.jpg)
+
+- **Play area:** *Room scale* (for walking about, with a measured room), *Stationary* (on the spot or seated) or *Off*.
+- **At the edge:** *Wall* or *Fade out* (the game turns see-through near the edge). Greyed out when the play area is *Off*.
+
+After **Start** everything stays in place but is greyed out – make changes before you start.
+
 ## How to measure a room
 
 1. Tap **Measure room** in the start window (or it comes by itself when no room is known yet).
@@ -44,9 +55,9 @@ The search goes on behind the card – if the room is recognised after all, the 
 
 ## In the game
 
-When your head (about 35 cm) or a hand (about 25 cm) comes close to the edge, a see-through wall appears – barely visible at first, clearer the closer you get. The floor and tables never set it off.
+**Wall:** When your head (about 35 cm) or a hand (about 25 cm) comes close to the edge, a see-through wall appears – barely visible at first, clearer the closer you get. The floor and tables never set it off.
 
-In the game's settings you can choose **Show the room** instead of the wall: the game then turns see-through near the edge and you see your real room. (This only works with the frame rate *Up to 100*.)
+**Fade out:** Instead of the wall, the game turns see-through near the edge and you see your real room. It starts late – 20 cm before the edge for your head, 10 cm for a hand – and very gently at first, so that swinging your arm (in Beat Saber, say) does not dim the game. This only works with the frame rate *Up to 100*; at *Up to 120* the wall shows instead.
 
 ## Stationary / seated
 
@@ -54,7 +65,7 @@ For games played standing on the spot or seated: instead of a measured room, the
 
 ## Turning it off
 
-**For one game:** In the start window, turn off **Settings › Play area › Use a play area in this game**. Then there is no check at the start and nothing near the edge.
+**For one game:** In the start window, tap **Off** next to **Play area** under **Start** – or turn off **Settings › Play area › Use a play area in this game** (it is the same setting). Then there is no check at the start and nothing near the edge.
 
 ![Settings: Play area](images/en/vp-settings-play-area.jpg)
 

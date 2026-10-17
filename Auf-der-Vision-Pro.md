@@ -12,7 +12,8 @@ Wenn du ein Spiel öffnest, erscheint zuerst ein Fenster mit dem Bild und dem Na
 
 - **Starten** – startet das Spiel. Das Fenster schließt sich, sobald das Spiel läuft.
 - **Einstellungen** – die Einstellungen dieses Spiels (siehe unten).
-- **Raum vermessen** – deinen Spielbereich festlegen (siehe [Spielbereich](Spielbereich)). Nur da, wenn der Spielbereich in diesem Spiel an ist.
+- **Raum vermessen** – deinen Spielbereich festlegen (siehe [Spielbereich](Spielbereich)). Ausgegraut, wenn der Spielbereich auf *Stationär* oder *Aus* steht.
+- **Spielbereich** – *Raumgröße*, *Stationär* oder *Aus*, und **Am Rand** – *Wand* oder *Ausblenden*. Direkt unter *Start*, ohne in die Einstellungen zu gehen (siehe [Spielbereich](Spielbereich)).
 - Unten rechts steht die Version des Spiels und der Toolchain.
 
 ![Startfenster aus der Nähe](images/de/vp-start-window.jpg)
@@ -63,7 +64,7 @@ Zeigt, ob ein normaler Gamecontroller (DualSense, Xbox) verbunden ist. Koppeln g
 
 - **Spielbereich in diesem Spiel verwenden** – an oder aus
 - **Raumgröße** oder **Stationär / sitzend**
-- **Am Rand:** *Virtuelle Wand*, *Raum einblenden* oder *Aus*
+- **Am Rand:** *Virtuelle Wand*, *Ausblenden* oder *Aus*
 - **Raum vermessen**
 
 Alles dazu auf der Seite [Spielbereich](Spielbereich).

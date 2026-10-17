@@ -85,6 +85,7 @@ AVP Play selbst schickt dabei nichts weg. Das ist eher etwas für Neugierige mit
 - **Kauf prüfen** – fragt sofort bei Meta (und Steam) nach, ob dir das Spiel gehört. Nützlich, wenn du es gerade gekauft hast.
 - **Im Meta-Store ansehen / Bei Steam ansehen** – öffnet die Shop-Seite.
 - **Anmerkungen zu diesem Rezept** – Hinweise des Projekts zu genau diesem Spiel.
+- **Horizon+** – steht das Spiel im Horizon+-Spielekatalog oder im Indie-Katalog, steht das hier. Mit einem Meta-Horizon+-Abo kannst du es dann ohne Kauf laden.
 
 ## Spiele, für die du die Dateien selbst bereitstellst
 

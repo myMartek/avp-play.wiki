@@ -85,6 +85,7 @@ AVP Play itself sends nothing. This is more for the curious with some patience.
 - **Check Purchase** – asks Meta (and Steam) right now whether you own the game. Useful right after buying it.
 - **View in the Meta Store / View on Steam** – opens the store page.
 - **Notes on This Recipe** – the project's notes on this exact game.
+- **Horizon+** – if the game is in the Horizon+ Games Catalog or Indie Catalog, it says so here. With a Meta Horizon+ subscription you can then download it without buying it.
 
 ## Games whose files you provide yourself
 

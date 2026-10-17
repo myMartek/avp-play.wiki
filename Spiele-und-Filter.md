@@ -34,15 +34,19 @@ Oben rechts steht das Suchfeld **Spiele suchen**. Tippe einen Teil des Namens ei
 | **Im Besitz** | Spiele, die dir gehören (Meta-Bibliothek und Steam-Konto) |
 | **Meta** | Spiele aus dem Meta-Store |
 | **Steam** | Spiele, die es bei Steam gibt (siehe [Spiele von Steam](Steam-Spiele)) |
+| **Horizon+ Spiele** | Spiele aus dem Horizon+-Spielekatalog: Mit einem Meta-Horizon+-Abo kannst du sie jederzeit laden, ohne sie zu kaufen |
+| **Horizon+ Indie** | Spiele aus dem Horizon+-Indie-Katalog, ebenso mit Abo jederzeit ladbar |
 | **Installiert** | Spiele, die auf deiner Vision Pro sind |
 | **Geladen, nicht installiert** | Spiele, deren Dateien schon auf dem Mac sind, aber nicht auf der Vision Pro |
 | **Favoriten** | Spiele mit Stern |
 | **Nicht geladene Favoriten** | Favoriten, deren Dateien noch geladen werden müssen |
 | **Mixed Reality** | Spiele, bei denen du deinen echten Raum um das Spiel herum siehst |
 
-*Geprüft* und *Von Nutzern bestätigt* zusammen zeigen beides. Das Gleiche gilt für *Meta* und *Steam*.
+*Geprüft* und *Von Nutzern bestätigt* zusammen zeigen beides. Das Gleiche gilt für *Meta* und *Steam* und für die beiden Horizon+-Filter.
 
 **Im Besitz** braucht die Anmeldung bei Meta bzw. Steam. Die App liest deine Bibliothek höchstens einmal pro Stunde (Meta) bzw. einmal am Tag (Steam).
+
+**Horizon+ Spiele** und **Horizon+ Indie** brauchen die Anmeldung bei Meta. Gemeint sind die Spiele, die du mit dem Abo **immer** laden kannst – nicht die Spiele des Monats. Die App fragt die beiden Listen höchstens einmal am Tag bei Meta ab. Auf der Seite eines Spiels steht, in welchem Katalog es ist.
 
 ## Eigene Filter
 

@@ -12,7 +12,8 @@ When you open a game, a window with the game's picture and name appears first.
 
 - **Start** – starts the game. The window closes once the game is running.
 - **Settings** – this game's settings (see below).
-- **Measure room** – set up your play area (see [Play area](Play-Area)). Only shown when the play area is on in this game.
+- **Measure room** – set up your play area (see [Play area](Play-Area)). Greyed out when the play area is set to *Stationary* or *Off*.
+- **Play area** – *Room scale*, *Stationary* or *Off*, and **At the edge** – *Wall* or *Fade out*. Right under *Start*, without going into the settings (see [Play area](Play-Area)).
 - Bottom right: the version of the game and of the toolchain.
 
 ![The start window up close](images/en/vp-start-window.jpg)
@@ -63,7 +64,7 @@ Shows whether an ordinary game controller (DualSense, Xbox) is connected. Pair i
 
 - **Use a play area in this game** – on or off
 - **Room scale** or **Stationary / seated**
-- **Near the edge:** *Virtual wall*, *Show the room* or *Off*
+- **Near the edge:** *Virtual wall*, *Fade out* or *Off*
 - **Measure room**
 
 Everything about it is on the [Play area](Play-Area) page.

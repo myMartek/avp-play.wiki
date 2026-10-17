@@ -34,15 +34,19 @@ Above the list there are checkboxes. Each one shows only certain games. Several 
 | **Owned** | games you own (Meta library and Steam account) |
 | **Meta** | games from the Meta Store |
 | **Steam** | games available on Steam (see [Games from Steam](Steam-Games)) |
+| **Horizon+ Games** | games from the Horizon+ Games Catalog: with a Meta Horizon+ subscription you can download them at any time without buying them |
+| **Horizon+ Indie** | games from the Horizon+ Indie Catalog, also downloadable at any time with the subscription |
 | **Installed** | games on your Vision Pro |
 | **Downloaded, Not Installed** | games whose files are on the Mac but not on the Vision Pro |
 | **Favourites** | starred games |
 | **Favourites Not Downloaded** | favourites that still need downloading |
 | **Mixed Reality** | games where you see your real room around the game |
 
-*Verified* and *Community Verified* together show both. The same goes for *Meta* and *Steam*.
+*Verified* and *Community Verified* together show both. The same goes for *Meta* and *Steam* and for the two Horizon+ filters.
 
 **Owned** needs the Meta or Steam sign-in. The app reads your library at most once an hour (Meta) or once a day (Steam).
+
+**Horizon+ Games** and **Horizon+ Indie** need the Meta sign-in. They are the games you can **always** download with the subscription – not the monthly games. The app asks Meta for the two lists at most once a day. A game's page says which catalogue it is in.
 
 ## Your own filters
 

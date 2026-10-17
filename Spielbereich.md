@@ -10,6 +10,17 @@ Du vermisst einen Raum **nur einmal**. Alle Spiele, die AVP Play installiert, te
 
 In einem neuen Raum misst du einfach noch einmal. Bis zu zehn Räume werden gespeichert.
 
+## Direkt im Startfenster
+
+Unter **Start** stehen die zwei wichtigsten Einstellungen – ohne Umweg über die Einstellungen:
+
+![Startfenster mit Spielbereich und Rand](images/de/vp-start-window.jpg)
+
+- **Spielbereich:** *Raumgröße* (zum Herumgehen, mit vermessenem Raum), *Stationär* (auf der Stelle oder im Sitzen) oder *Aus*.
+- **Am Rand:** *Wand* oder *Ausblenden* (das Spiel wird am Rand durchsichtig). Bei *Aus* ausgegraut.
+
+Nach **Start** bleibt alles stehen, ist aber ausgegraut – geändert wird vor dem Start.
+
 ## So vermisst du einen Raum
 
 1. Im Startfenster auf **Raum vermessen** tippen (oder es kommt von selbst, wenn noch kein Raum bekannt ist).
@@ -44,9 +55,9 @@ Die Suche läuft hinter der Karte weiter – wird der Raum doch noch erkannt, st
 
 ## Im Spiel
 
-Kommst du mit dem Kopf (ca. 35 cm) oder einer Hand (ca. 25 cm) dem Rand nahe, erscheint eine durchsichtige Wand – erst kaum zu sehen, je näher, desto deutlicher. Der Boden und Tische lösen sie nie aus.
+**Wand:** Kommst du mit dem Kopf (ca. 35 cm) oder einer Hand (ca. 25 cm) dem Rand nahe, erscheint eine durchsichtige Wand – erst kaum zu sehen, je näher, desto deutlicher. Der Boden und Tische lösen sie nie aus.
 
-In den Einstellungen des Spiels kannst du statt der Wand auch **Raum einblenden** wählen: Dann wird das Spiel am Rand durchsichtig und du siehst deinen echten Raum. (Das geht nur bei der Bildrate *Bis 100*.)
+**Ausblenden:** Statt der Wand wird das Spiel am Rand durchsichtig und du siehst deinen echten Raum. Das fängt erst spät an – 20 cm vor dem Rand mit dem Kopf, 10 cm mit einer Hand – und zuerst ganz sanft, damit ein Schwung mit dem Arm (etwa in Beat Saber) das Spiel nicht abdunkelt. Das geht nur bei der Bildrate *Bis 100*; bei *Bis 120* erscheint stattdessen die Wand.
 
 ## Stationär / sitzend
 
@@ -54,7 +65,7 @@ Für Spiele im Stehen auf der Stelle oder im Sitzen: Statt eines vermessenen Rau
 
 ## Ausschalten
 
-**Für ein Spiel:** Im Startfenster **Einstellungen › Spielbereich › Spielbereich in diesem Spiel verwenden** ausschalten. Dann gibt es keine Prüfung beim Start und nichts am Rand.
+**Für ein Spiel:** Im Startfenster unter **Start** bei **Spielbereich** auf **Aus** tippen – oder in **Einstellungen › Spielbereich › Spielbereich in diesem Spiel verwenden** ausschalten (das ist dieselbe Einstellung). Dann gibt es keine Prüfung beim Start und nichts am Rand.
 
 ![Einstellungen: Spielbereich](images/de/vp-settings-play-area.jpg)
 
