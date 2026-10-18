@@ -83,8 +83,9 @@ Settings you don't need to play:
 - **Picture, in detail** – including **Display output** (*Light*, *Standard*, *Full*): how finely the finished picture goes to the display. *Light* leaves the graphics chip more time for the game.
 - **Max resolution per eye** – the largest picture size. Above the tested limit the game may stutter or not start.
 - **Passthrough and chroma key**, **Controller alignment** – for tinkerers.
+- **Picture through RealityKit (proof of concept)** – off by default. The picture is then sharp wherever you look, not only in the middle. But the game runs **worse**: fewer frames a second and a warmer headset. Only an experiment; it takes effect the next time the game starts. Not offered for mixed-reality games.
 - **Microphone** – in games with voice chat.
-- **Test** – switches for improvements that are built in but not yet on for everyone. Some are already on for single games (it says so). One of them: **Show performance in the headset from the start**.
+- **Test** – switches for improvements that are built in but not yet on for everyone. Some are already on for single games (it says so). One of them: **Show performance in the headset from the start**. If others hear your voice overdriven or crackling (Steam Link, Walkabout), try **Microphone: no automatic gain** or **Microphone: unfiltered** and send the log.
 - **Diagnostics** – the game's log. **Export log** sends it, for example by AirDrop, to your Mac – useful when you report a problem. *Record what the game waits for* helps with games that get stuck on a loading screen.
 
 ![Settings: Test switches](images/en/vp-settings-test.jpg)

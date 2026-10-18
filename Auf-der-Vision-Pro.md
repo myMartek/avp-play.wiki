@@ -83,8 +83,9 @@ Hier stehen Einstellungen, die du zum Spielen nicht brauchst:
 - **Bild, im Einzelnen** – unter anderem **Ausgabe aufs Display** (*Leicht*, *Standard*, *Voll*): wie fein das fertige Bild auf das Display kommt. *Leicht* lässt dem Grafikchip mehr Zeit für das Spiel.
 - **Maximale Auflösung je Auge** – die größte Bildgröße. Über der getesteten Grenze kann das Spiel ruckeln oder nicht starten.
 - **Durchsicht und Chroma-Key**, **Ausrichtung der Controller** – für Bastler.
+- **Bild über RealityKit (Proof of Concept)** – normalerweise aus. Das Bild ist dann überall scharf, wo du hinschaust, nicht nur in der Mitte. Dafür läuft das Spiel **schlechter**: weniger Bilder pro Sekunde und ein wärmeres Headset. Nur ein Versuch; wirkt beim nächsten Start des Spiels. Bei Mixed-Reality-Spielen gibt es die Option nicht.
 - **Mikrofon** – bei Spielen mit Sprachchat.
-- **Test** – Schalter für Verbesserungen, die eingebaut, aber noch nicht für alle eingeschaltet sind. Manche sind bei einzelnen Spielen schon an (dann steht das dabei). Einer davon: **Leistungsanzeige im Headset von Anfang an einblenden**.
+- **Test** – Schalter für Verbesserungen, die eingebaut, aber noch nicht für alle eingeschaltet sind. Manche sind bei einzelnen Spielen schon an (dann steht das dabei). Einer davon: **Leistungsanzeige im Headset von Anfang an einblenden**. Wenn andere deine Stimme übersteuert oder knisternd hören (Steam Link, Walkabout), probiere **Mikrofon: keine automatische Verstärkung** oder **Mikrofon: ungefiltert** und schick das Protokoll.
 - **Diagnose** – das Protokoll des Spiels. **Protokoll weitergeben** schickt es zum Beispiel per AirDrop an deinen Mac – nützlich, wenn du ein Problem meldest. *Aufzeichnen, worauf das Spiel wartet* hilft bei Spielen, die im Ladebildschirm hängen bleiben.
 
 ![Einstellungen: Test-Schalter](images/de/vp-settings-test.jpg)
