@@ -9,7 +9,7 @@ Every install, download or update is a **job**. Under **Jobs** you see them all 
 ## The five steps
 
 1. **Check account and ownership** – do you own the game?
-2. **Download files** – with progress and estimated time left
+2. **Download files** – with progress and estimated time left; for games made of many files it says e.g. "File 12 of 117", with one bar for all files and one for the file being loaded
 3. **Build and install** – the Mac translates the game and puts it on the Vision Pro
 4. **Copy data to the device** – the big game data goes to the Vision Pro (much faster with a USB cable than over Wi-Fi)
 5. **Unlock add-on content** – purchased extras

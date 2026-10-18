@@ -48,7 +48,7 @@ Dein Mac-Passwort eingeben und mit der Maus auf **Immer erlauben** klicken.
 ## Vision Pro verbinden
 
 ### „Die Vision Pro ist nicht erreichbar“
-Vision Pro einschalten, aufsetzen oder entsperren, im **selben WLAN** wie der Mac. Beim allerersten Mal muss sie mit Xcode gekoppelt werden – siehe [Einrichtung](Einrichtung#3-vision-pro-verbinden-einmalig).
+Vision Pro einschalten, aufsetzen oder entsperren, im **selben WLAN** wie der Mac. Beim allerersten Mal muss sie mit Xcode gekoppelt werden – siehe [Einrichtung](Einrichtung#3-vision-pro-verbinden-einmalig). Die App bemerkt es nach ein paar Sekunden von selbst, wenn die Vision Pro wieder da ist; sofort geht es mit **Neu prüfen** unten in der Seitenleiste.
 
 ### „Die Vision Pro ist gesperrt“
 Aufsetzen, entsperren, **Fortsetzen**.

@@ -9,7 +9,7 @@ Jedes Installieren, Herunterladen oder Aktualisieren ist ein **Auftrag**. Unter 
 ## Die fünf Schritte
 
 1. **Konto und Besitz prüfen** – gehört dir das Spiel?
-2. **Dateien laden** – mit Fortschritt und geschätzter Restzeit
+2. **Dateien laden** – mit Fortschritt und geschätzter Restzeit; bei Spielen aus vielen Dateien steht dort z. B. „Datei 12 von 117“, mit einem Balken für alle Dateien und einem für die Datei, die gerade lädt
 3. **Bauen und installieren** – der Mac übersetzt das Spiel und spielt es auf die Vision Pro
 4. **Daten aufs Gerät kopieren** – die großen Spieldaten kommen auf die Vision Pro (mit USB-Kabel viel schneller als über WLAN)
 5. **Zusatzinhalte freischalten** – gekaufte Erweiterungen

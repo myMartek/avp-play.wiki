@@ -48,7 +48,7 @@ Type your Mac password and click **Always Allow** with the mouse.
 ## Connecting the Vision Pro
 
 ### "The Vision Pro is not reachable"
-Turn on the Vision Pro, put it on or unlock it, on the **same Wi-Fi** as the Mac. The very first time it has to be paired with Xcode – see [Setup](Setup#3-connect-the-vision-pro-once).
+Turn on the Vision Pro, put it on or unlock it, on the **same Wi-Fi** as the Mac. The very first time it has to be paired with Xcode – see [Setup](Setup#3-connect-the-vision-pro-once). The app notices by itself a few seconds after the Vision Pro is back; **Check Again** at the bottom of the sidebar does it at once.
 
 ### "The Vision Pro is locked"
 Put it on, unlock it, **Resume**.

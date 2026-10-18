@@ -8,7 +8,7 @@ Vier Dinge braucht der Mac immer: **Xcode**, die **Vision Pro**, ein **Apple-Ent
 
 ![Die Seite „Einrichtung“](images/de/setup.jpg)
 
-Nach jeder Änderung kannst du oben rechts auf **Neu prüfen** (Pfeil im Kreis) klicken.
+Nach jeder Änderung kannst du auf **Neu prüfen** klicken – der Knopf steht unten in der Seitenleiste, direkt unter der Vision Pro (oder ⌘R).
 
 ---
 
@@ -50,7 +50,7 @@ Mit dem kostenlosen Konto zeigt die App unten in der Seitenleiste ein kleines Fe
 3. Am Mac in Xcode: Menü **Window › Devices and Simulators** öffnen, die Vision Pro wählen, auf **Pair** klicken und den Code eingeben, den die Vision Pro anzeigt.
 4. Auf der Vision Pro: **Einstellungen › Datenschutz & Sicherheit › Entwicklermodus** einschalten und neu starten, wenn sie danach fragt.
 
-Danach muss die Vision Pro nur noch **an, entsperrt und im selben WLAN** sein. Unten in der Seitenleiste der App siehst du, ob sie verbunden ist („verbunden über WLAN“).
+Danach muss die Vision Pro nur noch **an, entsperrt und im selben WLAN** sein. Unten in der Seitenleiste der App siehst du, ob sie verbunden ist und worüber („verbunden über WLAN“ oder „verbunden über Kabel“). Die App schaut alle 10 Sekunden und jedes Mal, wenn du zurück ins Fenster kommst, von selbst nach – steckst du das Kabel ein oder setzt die Vision Pro auf, zeigt sie das kurz darauf an.
 
 **Schneller kopieren:** Mit dem Developer Strap und einem USB-Kabel geht das Kopieren großer Spiele viel schneller. Die App nutzt das Kabel dann von selbst.
 

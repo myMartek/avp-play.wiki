@@ -49,7 +49,7 @@ Tapping both buttons briefly while the panel is open turns MetalFX on or off (wh
 
 ## Mixed reality
 
-Some games show your real room around the game: **TRIANGLE STRATEGY**, **Demeo**, **Richie's Plank Experience**, **LES MILLS BODYCOMBAT**, **DreamSpace** and **Cubism**. In the game list, find them with the **Mixed Reality** filter.
+Some games show your real room around the game: **TRIANGLE STRATEGY**, **Demeo**, **Richie's Plank Experience**, **LES MILLS BODYCOMBAT**, **DreamSpace**, **Cubism**, **Banners & Bastions**, **LEGO® Bricktales** and **Angry Birds VR: Isle of Pigs**. In the game list, find them with the **Mixed Reality** filter.
 
 ---
 

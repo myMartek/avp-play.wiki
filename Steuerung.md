@@ -49,7 +49,7 @@ Tippst du beide Tasten kurz, während die Anzeige offen ist, schaltest du MetalF
 
 ## Mixed Reality
 
-Einige Spiele zeigen deinen echten Raum um das Spiel herum: **TRIANGLE STRATEGY**, **Demeo**, **Richie's Plank Experience**, **LES MILLS BODYCOMBAT**, **DreamSpace** und **Cubism**. In der Spieleliste findest du sie mit dem Filter **Mixed Reality**.
+Einige Spiele zeigen deinen echten Raum um das Spiel herum: **TRIANGLE STRATEGY**, **Demeo**, **Richie's Plank Experience**, **LES MILLS BODYCOMBAT**, **DreamSpace**, **Cubism**, **Banners & Bastions**, **LEGO® Bricktales** und **Angry Birds VR: Isle of Pigs**. In der Spieleliste findest du sie mit dem Filter **Mixed Reality**.
 
 ---
 

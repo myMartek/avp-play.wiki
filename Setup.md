@@ -8,7 +8,7 @@ Your Mac always needs four things: **Xcode**, the **Vision Pro**, an **Apple dev
 
 ![The Setup page](images/en/setup.jpg)
 
-After each change you can click **Check Again** (the circular arrow, top right).
+After each change you can click **Check Again** – the button is at the bottom of the sidebar, right under the Vision Pro (or press ⌘R).
 
 ---
 
@@ -50,7 +50,7 @@ With a free account, the app shows a small "Free Apple account" box at the botto
 3. On the Mac, in Xcode: open **Window › Devices and Simulators**, select the Vision Pro, click **Pair** and enter the code shown in the headset.
 4. On the Vision Pro: turn on **Settings › Privacy & Security › Developer Mode** and restart when asked.
 
-Afterwards the Vision Pro only has to be **on, unlocked and on the same Wi-Fi**. The bottom of the app's sidebar shows whether it is connected ("connected over Wi-Fi").
+Afterwards the Vision Pro only has to be **on, unlocked and on the same Wi-Fi**. The bottom of the app's sidebar shows whether it is connected and how ("connected over Wi-Fi" or "connected over cable"). The app checks by itself every 10 seconds and whenever you come back to its window – plug in the cable or put the Vision Pro on, and it shows a moment later.
 
 **Faster copying:** With the Developer Strap and a USB cable, copying big games is much faster. The app uses the cable by itself.
 

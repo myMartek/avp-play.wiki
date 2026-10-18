@@ -14,6 +14,6 @@
 
 ---
 
-This guide describes **AVP Play 1.3.1** (toolchain 631). Download: [latest release](https://github.com/myMartek/avp-play/releases/latest).
+This guide describes **AVP Play 1.3.2** (toolchain 641). Download: [latest release](https://github.com/myMartek/avp-play/releases/latest).
 
-Diese Anleitung beschreibt **AVP Play 1.3.1** (Toolchain 631). Download: [neueste Version](https://github.com/myMartek/avp-play/releases/latest).
+Diese Anleitung beschreibt **AVP Play 1.3.2** (Toolchain 641). Download: [neueste Version](https://github.com/myMartek/avp-play/releases/latest).
