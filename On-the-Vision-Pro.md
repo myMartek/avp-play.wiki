@@ -72,7 +72,7 @@ Everything about it is on the [Play area](Play-Area) page.
 ### Player name, game language
 
 - **Player name** – for games that show a name (e.g. Demeo).
-- **Game language** – which language the game starts in (device language or English).
+- **Game language** – which language the game starts in: like this Vision Pro, English or one of 21 others. A choice made here stays when the game is updated. The default for new games is set on the Mac under [App settings](App-Settings).
 
 ### Advanced
 

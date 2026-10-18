@@ -32,7 +32,7 @@ AVP Play does not hand out any games itself. You only get what you bought.
 
 ## How to begin
 
-1. **Get the app:** Download `AVP-Play-1.3.4.dmg` from the [download page](https://github.com/myMartek/avp-play/releases/latest). Open it and drag **AVP Play** into **Applications**.
+1. **Get the app:** Download `AVP-Play-1.4.0.dmg` from the [download page](https://github.com/myMartek/avp-play/releases/latest). Open it and drag **AVP Play** into **Applications**.
 2. **Open the app:** On first launch the app shows the **Setup** page. It shows for every item whether it is fine (green tick) or what is missing. How to do each item is on the [Setup](Setup) page.
 3. **Pick a game:** Under **Games**, pick a game and click **Install**. More under [Finding and filtering games](Games-and-Filters).
 4. **Wait:** Under **Jobs** you see how far the installation is. Big games take a while the first time.

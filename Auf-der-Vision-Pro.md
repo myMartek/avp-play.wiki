@@ -72,7 +72,7 @@ Alles dazu auf der Seite [Spielbereich](Spielbereich).
 ### Spielername, Sprache des Spiels
 
 - **Spielername** – bei Spielen, die einen Namen zeigen (z. B. Demeo).
-- **Sprache des Spiels** – in welcher Sprache das Spiel startet (Gerätesprache oder Englisch).
+- **Sprache des Spiels** – in welcher Sprache das Spiel startet: wie diese Vision Pro, Englisch oder eine von 21 weiteren. Eine Wahl hier bleibt, wenn das Spiel aktualisiert wird. Den Standard für neue Spiele legst du auf dem Mac in den [Einstellungen der App](Einstellungen-der-App) fest.
 
 ### Erweitert
 
