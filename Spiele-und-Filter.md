@@ -41,6 +41,7 @@ Oben rechts steht das Suchfeld **Spiele suchen**. Tippe einen Teil des Namens ei
 | **Favoriten** | Spiele mit Stern |
 | **Nicht geladene Favoriten** | Favoriten, deren Dateien noch geladen werden müssen |
 | **Mixed Reality** | Spiele, bei denen du deinen echten Raum um das Spiel herum siehst |
+| **Hand-Tracking** | Spiele, die du mit bloßen Händen spielst, ohne Controller |
 
 *Geprüft* und *Von Nutzern bestätigt* zusammen zeigen beides. Das Gleiche gilt für *Meta* und *Steam* und für die beiden Horizon+-Filter.
 
@@ -62,9 +63,11 @@ Du kannst Spiele so gruppieren, wie du willst – zum Beispiel „Für Gäste“
 **So kommt ein Spiel in den Filter:**
 
 - Auf der Seite des Spiels auf den Knopf **Filter** klicken und den Filter anhaken, **oder**
-- in der Spieleliste mehrere Spiele anhaken und unten in der Leiste **Filter …** wählen.
+- in der Spieleliste mehrere Spiele anhaken und unten in der Leiste **Filter setzen** wählen.
 
 **So benutzt du ihn:** Über der Spieleliste steht dann eine Zeile **Eigene Filter**. Ein Klick auf einen Filter schaltet weiter zwischen **Aus**, **Nur diese zeigen** und **Diese ausblenden**. Ausgeblendete Filter sind durchgestrichen.
+
+Auf jeder Spielkarte stehen die Filter, in denen das Spiel ist, als kleine Schildchen.
 
 Beispiel: *Favoriten* anhaken und den Filter „32 Bit“ auf *Diese ausblenden* stellen – schon siehst du alle Favoriten ohne die 32-Bit-Spiele.
 
@@ -76,7 +79,7 @@ Hake die Kästchen mehrerer Spiele an. Unten erscheint eine Leiste mit:
 
 - **Installieren** – lädt, baut und installiert die Spiele nacheinander
 - **Nur herunterladen** – lädt nur die Dateien auf den Mac (dafür braucht es weder Xcode noch die Vision Pro)
-- **Filter …** – die Spiele einem eigenen Filter zuordnen
+- **Filter setzen** – die Spiele einem eigenen Filter zuordnen
 - **Auswahl aufheben**
 
 ## Alle aktualisieren

@@ -43,6 +43,8 @@ With a free account, the app shows a small "Free Apple account" box at the botto
 
 **Needed once with a free account:** Trust the developer on the Vision Pro: **Settings › General › VPN & Device Management**, choose your Apple account and tap **Trust**.
 
+**A membership that has run out:** your team then counts as a free account again. If Xcode still lists it as paid, AVP Play notices this from Apple's answer the first time it builds a game. It builds the game again the way it does for a free account, and treats the team as free from then on. After you renew the membership, click **Treat as Paid Again** under **Apple Developer Team**.
+
 ## 3. Connect the Vision Pro (once)
 
 1. Put the Vision Pro and the Mac on the **same Wi-Fi**.

@@ -43,6 +43,8 @@ Mit dem kostenlosen Konto zeigt die App unten in der Seitenleiste ein kleines Fe
 
 **Einmal nötig mit dem kostenlosen Konto:** Auf der Vision Pro dem Entwickler vertrauen: **Einstellungen › Allgemein › VPN & Geräteverwaltung**, dein Apple-Konto wählen und **Vertrauen** antippen.
 
+**Abgelaufene Mitgliedschaft:** Dein Team zählt dann wieder als kostenloses Konto. Führt Xcode es noch als bezahlt, merkt AVP Play das beim ersten Bau an Apples Antwort. Es baut das Spiel dann noch einmal wie für ein kostenloses Konto und behandelt das Team von da an als kostenlos. Hast du die Mitgliedschaft erneuert, klicke unter **Apple-Entwicklerteam** auf **Wieder als bezahlt behandeln**.
+
 ## 3. Vision Pro verbinden (einmalig)
 
 1. Vision Pro und Mac ins **selbe WLAN** bringen.

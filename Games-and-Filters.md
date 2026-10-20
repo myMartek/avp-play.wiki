@@ -41,6 +41,7 @@ Above the list there are checkboxes. Each one shows only certain games. Several 
 | **Favourites** | starred games |
 | **Favourites Not Downloaded** | favourites that still need downloading |
 | **Mixed Reality** | games where you see your real room around the game |
+| **Hand Tracking** | games you can play with your bare hands, without controllers |
 
 *Verified* and *Community Verified* together show both. The same goes for *Meta* and *Steam* and for the two Horizon+ filters.
 
@@ -62,9 +63,11 @@ Group games the way you like – for example "For guests", "32 Bit" or "Finished
 **To put a game in a filter:**
 
 - On the game's page, click the **Filter** button and tick the filter, **or**
-- tick several games in the game list and choose **Filter …** in the bar at the bottom.
+- tick several games in the game list and choose **Set Filter** in the bar at the bottom.
 
 **To use it:** Above the game list there is now a row **Your filters**. Clicking a filter cycles through **Off**, **Show Only These** and **Hide These**. Hidden filters are crossed out.
+
+Each game card shows the filters the game is in as small chips.
 
 Example: tick *Favourites* and set the "32 Bit" filter to *Hide These* – you now see all favourites except the 32-bit games.
 
@@ -76,7 +79,7 @@ Tick the checkboxes of several games. A bar appears at the bottom with:
 
 - **Install** – downloads, builds and installs the games one after another
 - **Download Only** – only downloads the files to the Mac (needs neither Xcode nor the Vision Pro)
-- **Filter …** – put the games into one of your filters
+- **Set Filter** – put the games into one of your filters
 - **Clear Selection**
 
 ## Update All
