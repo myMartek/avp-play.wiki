@@ -19,6 +19,7 @@ Xcode ist Apples kostenloses Programm für Entwickler. AVP Play braucht es, um d
 1. Öffne den **App Store** auf dem Mac und suche nach **Xcode**. Laden und installieren (das dauert, Xcode ist groß).
 2. **Starte Xcode einmal.** Bestätige, was Xcode beim ersten Start fragt.
 3. Falls die Einrichtung meldet, dass die **visionOS-Plattform** fehlt: In Xcode **Einstellungen › Components** öffnen und **visionOS** laden.
+4. **Xcode 27 oder neuer.** Mit einem älteren Xcode kann der Bau eines Spiels mit einem Compilerfehler abbrechen, und die Einrichtung zeigt eine Warnung. AVP Play baut mit dem Xcode, das auf deinem Mac gewählt ist, auch wenn daneben ein neueres liegt (zum Beispiel Xcode-beta). Die Einrichtung zeigt dann einen Befehl: Klicke auf **Befehl kopieren**, füge ihn im **Terminal** ein, drücke die Eingabetaste und gib dein Mac-Passwort ein. Danach auf **Neu prüfen** klicken.
 
 ## 2. Apple-Konto in Xcode anmelden
 
