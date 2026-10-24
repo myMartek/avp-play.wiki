@@ -34,6 +34,13 @@ If you have Surreal Touch controllers: in the game's settings choose **Controlle
 
 A pinch (thumb and index finger together) works like the trigger. Most games can't be fully played this way, though.
 
+**Real hand tracking.** Some games were made for hand tracking on the Quest. In those, the game sees your hands and every finger, the same way as on a Quest:
+
+- **Elixir** plays with hands only. Put the controllers aside. At the start, hold your hands flat over the rune to calibrate.
+- **Angry Birds VR: Isle of Pigs** uses the controllers while you hold them. Put them down and your hands take over: a fist grabs the slingshot, a pinch pulls it and presses buttons.
+
+In the overview, the **Hand Tracking** filter lists these games.
+
 ## Quitting and re-centring
 
 - **Quit:** press the Digital Crown. The game ends itself shortly after.

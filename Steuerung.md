@@ -34,6 +34,13 @@ Wer Surreal-Touch-Controller hat: In den Einstellungen des Spiels **Controllerty
 
 Fingertipp (Daumen und Zeigefinger zusammen) wirkt wie der Abzug. Die meisten Spiele lassen sich so aber nicht vollständig bedienen.
 
+**Echtes Hand-Tracking.** Manche Spiele wurden auf der Quest für Hand-Tracking gemacht. Dort sieht das Spiel deine Hände mit jedem Finger, so wie auf der Quest:
+
+- **Elixir** spielst du nur mit den Händen. Leg die Controller weg. Halte am Anfang die Hände flach über die Rune, damit das Spiel sie kalibriert.
+- **Angry Birds VR: Isle of Pigs** nimmt die Controller, solange du sie hältst. Legst du sie weg, übernehmen die Hände: Eine Faust greift die Schleuder, ein Fingertipp zieht sie und drückt Knöpfe.
+
+In der Übersicht zeigt der Filter **Hand-Tracking** diese Spiele.
+
 ## Spiel beenden und neu ausrichten
 
 - **Beenden:** Digital Crown drücken. Das Spiel beendet sich kurz darauf von selbst.
