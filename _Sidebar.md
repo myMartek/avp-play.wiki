@@ -12,6 +12,7 @@
 - [Auf der Vision Pro](Auf-der-Vision-Pro)
 - [Spielbereich (Raum vermessen)](Spielbereich)
 - [Steuerung und Controller](Steuerung)
+- [Fernbedienung (AVP Play Remote)](Fernbedienung)
 - [Hilfe und FAQ](Hilfe-und-FAQ)
 - [Begriffe einfach erklärt](Begriffe)
 
@@ -27,5 +28,6 @@
 - [On the Vision Pro](On-the-Vision-Pro)
 - [Play area (measure room)](Play-Area)
 - [Controls and controllers](Controls)
+- [Remote Control (AVP Play Remote)](Remote-Control)
 - [Help and FAQ](Help-and-FAQ)
 - [Terms explained simply](Glossary)

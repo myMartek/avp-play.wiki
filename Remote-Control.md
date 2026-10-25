@@ -1,0 +1,50 @@
+🇩🇪 [Deutsche Fassung](Fernbedienung)
+
+# Remote Control (AVP Play Remote)
+
+**AVP Play Remote** is an app for the Apple Vision Pro. With it you control AVP Play on your Mac while you wear the headset: look through your games, install and update them, and follow the jobs. The Mac still does all the work – the app on the Vision Pro only sends your choices to the Mac and shows what the Mac says.
+
+## What you need
+
+- A Mac with **AVP Play** from version 1.5.0 – [download it here](https://github.com/myMartek/avp-play/releases/latest). Everything under [Setup](Setup) works as usual.
+- The Mac and the Vision Pro on **the same Wi-Fi**.
+- AVP Play open on the Mac.
+
+## Switch it on and pair
+
+1. On the Mac, choose **Remote Control** in AVP Play's sidebar and switch it on. A **six-digit code** appears, and the addresses of the Mac.
+2. Open AVP Play Remote on the Vision Pro. Allow access to the **local network** when asked – that is how it finds the Mac.
+3. The app finds the Mac by itself and asks for the code. Type it in. That is needed **only once**.
+
+After that the app connects by itself every time you open it – to the Mac you used last, or to another paired Mac that is on the network. With several Macs you switch in the menu at the top right.
+
+**The Mac does not show up?** Some networks block the search (Bonjour). On the **Mac** tab, type in the address that AVP Play shows under *Remote Control*.
+
+## What you can do
+
+| Tab | |
+|---|---|
+| **Games** | all games with their cover and state, with the same filters as on the Mac. A game's page has *Install*, *Update* and *Download Only*, and below them the options of the Mac: favourite, your own filters, version, toolchain, saved games, optional content, DLC sync, feedback and the store page |
+| **Updates** | games with a newer build, and *Update All* |
+| **Jobs** | every job; tap one for its steps, progress bars, what went wrong and its log. *Cancel* asks first. *Clear* takes finished or stopped jobs off the list |
+| **Setup**, **Settings** | the same as on the Mac. Signing in to Meta or Steam and choosing folders still happens on the Mac |
+| **Mac** | the connected and the paired Macs, the address field, where to get AVP Play for the Mac – *Send to Mac* passes the link on, for example with AirDrop – and *Try Without a Mac* |
+
+**Try Without a Mac** shows a demo Mac with made-up games, to look around. Nothing is installed in the demo.
+
+## Removing a headset
+
+On the Mac under **Remote Control**, *Remove* next to the headset. It can no longer connect until it is paired again. *New Code* makes the old code invalid at once.
+
+## Privacy
+
+AVP Play Remote **collects no data**. It has no account, no sign-in, no analytics and no advertising, and it talks to no server on the internet.
+
+- It looks for Macs with AVP Play on your **local network** (Bonjour, `_avpplay._tcp`) and connects only to the Macs you paired (TCP ports 47811 and 47812).
+- The connection is **encrypted** (TLS) with a key made during pairing that only your Vision Pro and your Mac know. It is kept in the keychain on both.
+- What it shows – your games, jobs and settings – comes from your own Mac and stays on your devices. Pictures of games are kept in the app's cache on the Vision Pro.
+- The links to the download page and to this wiki open in Safari.
+
+## Help
+
+Questions and problems: [open an issue](https://github.com/myMartek/avp-play/issues) on GitHub – say that it is about AVP Play Remote, and which version of AVP Play is on your Mac.
