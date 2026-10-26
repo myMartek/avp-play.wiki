@@ -12,7 +12,7 @@
 
 **Developer Mode** – a switch on the Vision Pro that allows installing your own apps from the Mac. It appears after the Vision Pro has been paired with Xcode.
 
-**Toolchain** – the translation package. It turns a Quest game into an app for the Vision Pro. Each version has a number (e.g. 620). New versions bring improvements; the app installs them by itself.
+**Toolchain** – the translation package. It turns a Quest game into an app for the Vision Pro. Each version has a number (e.g. 620). New versions bring improvements; the app installs them by itself. A game shows *Update available* only when the new version changes something for that game; a fix for one other game leaves yours alone (from AVP Play 1.5.3).
 
 **Recipe** – AVP Play's description of a game: which files it needs and their checksums. Verified games have a recipe from the project.
 
