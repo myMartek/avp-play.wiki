@@ -6,9 +6,20 @@
 
 ## What you need
 
-- A Mac with **AVP Play** from version 1.5.0 – [download it here](https://github.com/myMartek/avp-play/releases/latest). Everything under [Setup](Setup) works as usual.
+- A Mac with **AVP Play** from version 1.5.4 – [download it here](https://github.com/myMartek/avp-play/releases/latest). Everything under [Setup](Setup) works as usual.
 - The Mac and the Vision Pro on **the same Wi-Fi**.
 - AVP Play open on the Mac.
+
+## Get the app
+
+AVP Play Remote is not in the App Store. **AVP Play installs it for you:**
+
+1. In AVP Play, open the tile **AVP Play Remote** at the start of **Games** – or the **Remote Control** page.
+2. Click **Install**. AVP Play downloads the newest version of the app's [source code](https://github.com/myMartek/avp-play-remote), builds it with your Apple team, like a game, and puts it on the Vision Pro. That takes about half a minute; you can follow it under **Jobs**.
+
+When there is a newer version of the app, the tile says **Update available** – click **Update**. AVP Play itself does not need an update for that.
+
+With a **free Apple team** the app counts towards the three apps such a team may have on the Vision Pro, and it opens for seven days – then click **Install Again**, like for a game.
 
 ## Switch it on and pair
 
