@@ -87,6 +87,9 @@ Unter **Einrichtung › Meta-Konto** neu anmelden, dann **Fortsetzen**.
 ### Steam-Anmeldung: „Bad CPU type“ oder Hinweis auf Rosetta
 Valve liefert SteamCMD nur für Intel-Macs. Unter **Einrichtung › Steam-Konto** auf **Rosetta installieren** klicken (oder im Terminal `softwareupdate --install-rosetta --agree-to-license`), dann AVP Play neu öffnen.
 
+### „Steam hat die gemerkte Anmeldung nicht angenommen“
+Steam lässt eine Anmeldung nach einiger Zeit verfallen. Unter **Einrichtung › Steam-Konto** auf **Anmelden …** klicken: Ab AVP Play 1.5.1 vergisst die App dann die alte Anmeldung von selbst und fragt nach deinem Passwort. In älteren Fassungen kam statt der Frage nach dem Passwort nur „Access Denied“ – dort hilft, AVP Play auf 1.5.1 zu bringen.
+
 ### „Das sieht nicht nach einem Steam-Kontonamen aus“
 Gemeint ist der Name, mit dem du dich bei Steam **anmeldest** – nicht dein Profilname.
 

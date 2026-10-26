@@ -87,6 +87,9 @@ Sign in again under **Setup › Meta Account**, then **Resume**.
 ### Steam sign-in: "Bad CPU type" or a note about Rosetta
 Valve only makes SteamCMD for Intel Macs. Under **Setup › Steam Account** click **Install Rosetta** (or run `softwareupdate --install-rosetta --agree-to-license` in Terminal), then reopen AVP Play.
 
+### "Steam did not accept the stored sign-in"
+Steam lets a sign-in run out after a while. Under **Setup › Steam Account** click **Sign In …**: from AVP Play 1.5.1 on, the app then forgets the old sign-in by itself and asks for your password. Older versions showed only "Access Denied" instead of asking for the password – updating AVP Play to 1.5.1 fixes that.
+
 ### "That does not look like a Steam account name"
 It means the name you **sign in** to Steam with – not your profile name.
 
