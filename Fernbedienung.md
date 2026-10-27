@@ -43,6 +43,10 @@ Danach verbindet sich die App bei jedem Öffnen von selbst – mit dem zuletzt b
 
 **Ohne Mac ausprobieren** zeigt einen Demo-Mac mit erfundenen Spielen, zum Umsehen. In der Demo wird nichts installiert.
 
+## Den Mac bei geschlossenem Fenster erreichen
+
+Auf der Seite **Fernbedienung** am Mac (und in den Einstellungen) findest du die Schalter der Menüleiste. Ist *In der Menüleiste weiterlaufen, wenn das Fenster geschlossen ist* an, erreicht AVP Play Remote deinen Mac auch bei geschlossenem AVP-Play-Fenster, mit *Bei der Anmeldung öffnen* auch gleich nach dem Anmelden am Mac (auf dieser Seite seit AVP Play 1.5.7). Siehe [Einstellungen der App](Einstellungen-der-App#die-menüleiste).
+
 ## Ein Headset entfernen
 
 Auf dem Mac unter **Fernbedienung** neben dem Headset auf *Entfernen*. Es kann sich erst nach einer neuen Kopplung wieder verbinden. *Neuer Code* macht den alten Code sofort ungültig.

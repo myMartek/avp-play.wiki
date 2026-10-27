@@ -43,6 +43,10 @@ After that the app connects by itself every time you open it – to the Mac you 
 
 **Try Without a Mac** shows a demo Mac with made-up games, to look around. Nothing is installed in the demo.
 
+## Reaching the Mac with the window closed
+
+On the Mac's **Remote Control** page (and in Settings) you find the menu bar switches. With *Keep running in the menu bar when the window is closed* on, AVP Play Remote can reach your Mac even when the AVP Play window is closed, and with *Open at login* also right after you sign in to your Mac (since AVP Play 1.5.7 on this page). See [App Settings](App-Settings#the-menu-bar).
+
 ## Removing a headset
 
 On the Mac under **Remote Control**, *Remove* next to the headset. It can no longer connect until it is paired again. *New Code* makes the old code invalid at once.
