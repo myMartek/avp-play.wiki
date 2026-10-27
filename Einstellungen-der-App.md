@@ -14,6 +14,7 @@ Die Einstellungen von AVP Play auf dem Mac. Die Einstellungen eines einzelnen Sp
 | **Sprache der Spiele** | *Sprache, mit der Spiele beginnen.* Was einem neu installierten oder neu gebauten Spiel als Sprache der Vision Pro gemeldet wird: *Wie im jeweiligen Spiel*, die Gerätesprache, Englisch oder eine von 21 weiteren. Spiele, die die Sprache anbieten, nutzen sie für Texte und – wenn ihr Sprachpaket installiert ist – für die Stimmen. Jedes Spiel kann in seinen eigenen Einstellungen eine andere wählen; diese Wahl bleibt, auch wenn das Spiel aktualisiert wird. | Wie im jeweiligen Spiel |
 | **Spielbereich** | *„Raum vermessen“ in den Spielen, die installiert werden.* Ist das an, prüfen neu installierte Spiele vor dem Start deinen Raum. Siehe [Spielbereich](Spielbereich). | an |
 | **Signaturen erneuern** | Im Hintergrund prüfen und Spiele neu signieren, bevor sie ablaufen (wichtig beim kostenlosen Apple-Konto: 7 Tage). **Prüfen alle** legt fest, wie oft. Darunter siehst du für jedes Spiel, wie lange es noch läuft; „bezahltes Team“ oder „kostenloses Team“ steht dabei, wenn ein Spiel mit einer anderen Art Team signiert ist als dem jetzt gewählten. | aus |
+| **Menüleiste** | *AVP Play in der Menüleiste zeigen*: das Symbol oben rechts (siehe unten). *In der Menüleiste weiterlaufen, wenn das Fenster geschlossen ist*: Dann beendet das Schließen des Fensters AVP Play nicht mehr. *Bei der Anmeldung öffnen*: AVP Play startet, wenn du dich am Mac anmeldest. | Symbol an, Weiterlaufen aus, Anmeldung aus |
 | **Online-Katalog** | Weitere Spiele aus dem Katalog zeigen und Rückmeldungen („Es läuft“) erlauben. Der Katalog bekommt nur Suchbegriffe und die Kennungen geöffneter Spiele – nie deine Anmeldung. | an |
 | **Nutzung zählen** | Dem Projekt anonym mitteilen, wie viele Leute AVP Play nutzen und welche Spiele sie installieren. Ohne Kennung von dir oder deinem Gerät. | an |
 | **Spielstände** | Spielstände von selbst von der Vision Pro auf den Mac holen. **Jetzt holen** sichert sofort. | an |
@@ -26,6 +27,22 @@ Die Einstellungen von AVP Play auf dem Mac. Die Einstellungen eines einzelnen Sp
 ![Einstellungen, mittlerer Teil](images/de/settings-2.jpg)
 
 ![Einstellungen, unterer Teil](images/de/settings-3.jpg)
+
+## Die Menüleiste
+
+Oben rechts in der Menüleiste zeigt ein Brillen-Symbol, was AVP Play gerade tut. Während ein Spiel geladen oder auf die Vision Pro kopiert wird, steht daneben, wie weit es ist (zum Beispiel „42 %“). Ein Warndreieck heißt: Ein Auftrag ist mit einem Fehler stehen geblieben.
+
+Ein Klick auf das Symbol öffnet ein kleines Fenster:
+
+![Das Fenster unter dem Symbol in der Menüleiste](images/de/menubar.png)
+
+- der laufende Auftrag und wie viele noch warten,
+- ob die Vision Pro erreichbar ist,
+- ob AVP Play Remote verbunden ist,
+- mit kostenlosem Apple-Konto: wann das nächste Spiel abläuft,
+- die Knöpfe **AVP Play öffnen**, **Neu prüfen** und **Beenden**.
+
+Schaltest du in den Einstellungen *In der Menüleiste weiterlaufen, wenn das Fenster geschlossen ist* ein, kannst du das Fenster einfach schließen: Laufende Aufträge machen weiter, AVP Play Remote bleibt verbunden, und das Symbol im Dock verschwindet. Mit **AVP Play öffnen** kommt das Fenster zurück, genau so, wie du es verlassen hast.
 
 ## Weitere Menüpunkte
 

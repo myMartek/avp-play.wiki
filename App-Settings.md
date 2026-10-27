@@ -14,6 +14,7 @@ The settings of AVP Play on the Mac. The settings of a single game are on the Vi
 | **Game language** | *Language games start with.* What a newly installed or rebuilt game is told the Vision Pro is set to: *As each game has it*, your device's language, English or one of 21 others. Games that offer the language use it for text and, if their voice pack is installed, for voices. Each game can pick another one in its own settings, and that choice stays, also when the game is updated. | As each game has it |
 | **Play area** | *Measure room in the games that are installed.* When on, newly installed games check your room before they start. See [Play area](Play-Area). | on |
 | **Renew signatures** | Check in the background and sign games again before they run out (important with a free Apple account: 7 days). **Check every** sets how often. Below, you see for each game how long it still runs; "paid team" or "free team" shows when a game was signed with another kind of team than the one chosen now. | off |
+| **Menu Bar** | *Show AVP Play in the menu bar*: the icon at the top right (see below). *Keep running in the menu bar when the window is closed*: then closing the window no longer quits AVP Play. *Open at login*: AVP Play starts when you sign in to your Mac. | icon on, keep running off, login off |
 | **Online catalogue** | Show more games from the catalogue and allow feedback ("It works"). The catalogue only gets search terms and the IDs of games you open – never your sign-in. | on |
 | **Usage counting** | Tell the project anonymously how many people use AVP Play and which games they install. No identifier of you or your device. | on |
 | **Saved Games** | Fetch saved games from the Vision Pro to this Mac by itself. **Fetch Now** backs up right away. | on |
@@ -26,6 +27,22 @@ The settings of AVP Play on the Mac. The settings of a single game are on the Vi
 ![Settings, middle part](images/en/settings-2.jpg)
 
 ![Settings, bottom part](images/en/settings-3.jpg)
+
+## The menu bar
+
+At the top right of the menu bar, a headset icon shows what AVP Play is doing. While a game is downloaded or copied to the Vision Pro, the progress stands next to it (for example "42 %"). A warning triangle means a job stopped with an error.
+
+Click the icon to open a small window:
+
+![The window under the menu bar icon](images/en/menubar.png)
+
+- the running job and how many are waiting,
+- whether the Vision Pro is reachable,
+- whether AVP Play Remote is connected,
+- with a free Apple account: when the next game runs out,
+- the buttons **Open AVP Play**, **Check Again** and **Quit**.
+
+If you switch on *Keep running in the menu bar when the window is closed* in Settings, you can simply close the window: running jobs go on, AVP Play Remote stays connected, and the Dock icon goes away. **Open AVP Play** brings the window back, just as you left it.
 
 ## Other menu items
 
