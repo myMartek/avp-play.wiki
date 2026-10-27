@@ -42,7 +42,7 @@ Click the icon to open a small window:
 - with a free Apple account: when the next game runs out,
 - the buttons **Open AVP Play**, **Check Again** and **Quit**.
 
-If you switch on *Keep running in the menu bar when the window is closed* in Settings, you can simply close the window: running jobs go on, AVP Play Remote stays connected, and the Dock icon goes away. **Open AVP Play** brings the window back, just as you left it.
+If you switch on *Keep running in the menu bar when the window is closed* in Settings, you can simply close the window: running jobs go on, AVP Play Remote stays connected, and the Dock icon goes away. **Open AVP Play** brings the window back, just as you left it; so does a click on AVP Play's icon in the Dock or Finder (since 1.5.8).
 
 With this switch on, ⌘Q does the same as closing the window (since AVP Play 1.5.6). To quit AVP Play completely, click **Quit** in the small window under the icon. If *Open at login* is on as well, AVP Play starts as the icon only when you sign in to your Mac, without its window.
 
