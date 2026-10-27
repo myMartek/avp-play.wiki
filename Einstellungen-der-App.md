@@ -44,6 +44,8 @@ Ein Klick auf das Symbol öffnet ein kleines Fenster:
 
 Schaltest du in den Einstellungen *In der Menüleiste weiterlaufen, wenn das Fenster geschlossen ist* ein, kannst du das Fenster einfach schließen: Laufende Aufträge machen weiter, AVP Play Remote bleibt verbunden, und das Symbol im Dock verschwindet. Mit **AVP Play öffnen** kommt das Fenster zurück, genau so, wie du es verlassen hast.
 
+Ist dieser Schalter an, macht ⌘Q dasselbe wie das Schließen des Fensters (seit AVP Play 1.5.6). Ganz beenden kannst du AVP Play mit **Beenden** im kleinen Fenster unter dem Symbol. Ist zusätzlich *Bei der Anmeldung öffnen* an, startet AVP Play beim Anmelden am Mac nur als Symbol, ohne Fenster.
+
 ## Weitere Menüpunkte
 
 - **Ablage › Spieleliste exportieren …** und **Spielstände von der Vision Pro holen**
