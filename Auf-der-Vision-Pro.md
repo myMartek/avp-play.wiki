@@ -50,6 +50,18 @@ Jedes Spiel hat seine eigenen Einstellungen. Was du in Beat Saber einstellst, gi
 
 Schafft ein Spiel die Bildrate nicht, halbiert die Vision Pro sie für eine Weile (von 100 auf 50, von 120 auf 60). Spiele mit Mixed Reality haben diese Wahl nicht.
 
+### Zwischenbilder
+
+Für ein Spiel, das weniger Bilder zeichnet, als das Display zeigt. Die App errechnet die fehlenden Bilder aus den letzten beiden des Spiels, damit Bewegungen weicher aussehen. Deine Kopfbewegung bleibt so schnell wie vorher.
+
+- **Aus** – wie bisher. Standard in allen Spielen außer Half-Life: Alyx.
+- **Vorausberechnet** – wo das Spiel kein neues Bild hat, wird sein letztes bis zu dem Moment weitergerückt, in dem es gezeigt wird.
+- **Dazwischen** – die Mitte zwischen den letzten beiden Bildern des Spiels. Am weichsten; was das Spiel zeichnet, kommt 10 ms später. Standard in Half-Life: Alyx.
+
+Solange **MetalFX-Hochskalieren** an ist, entstehen keine Zwischenbilder – die Einstellung sagt das dann. Spiele mit Mixed Reality haben diese Wahl nicht.
+
+Bei eingeblendeter Leistungsanzeige (**Create** und **Options** eine Sekunde zusammen halten) wechselt ein kurzer Tipp auf beide zwischen *Aus*, *Vorausberechnet* und *Dazwischen* – so kannst du vergleichen. Die große Zahl der Anzeige ist dann, was du siehst, mit den Zwischenbildern.
+
 ### Deine Hände
 
 **Meine echten Hände über dem Spiel zeigen** – normalerweise aus, weil die meisten Spiele eigene Hände oder Controller zeichnen.
@@ -85,7 +97,7 @@ Hier stehen Einstellungen, die du zum Spielen nicht brauchst:
 - **Durchsicht und Chroma-Key**, **Ausrichtung der Controller** – für Bastler.
 - **Bild über RealityKit (Proof of Concept)** – normalerweise aus. Das Bild ist dann überall scharf, wo du hinschaust, nicht nur in der Mitte. Dafür läuft das Spiel **schlechter**: weniger Bilder pro Sekunde und ein wärmeres Headset. Nur ein Versuch; wirkt beim nächsten Start des Spiels. Bei Mixed-Reality-Spielen gibt es die Option nicht.
 - **Mikrofon** – bei Spielen mit Sprachchat.
-- **Test** – Schalter für Verbesserungen, die eingebaut, aber noch nicht für alle eingeschaltet sind. Manche sind bei einzelnen Spielen schon an (dann steht das dabei). Einer davon: **Leistungsanzeige im Headset von Anfang an einblenden**. Wenn andere deine Stimme übersteuert oder knisternd hören (Steam Link, Walkabout), probiere **Mikrofon: keine automatische Verstärkung** oder **Mikrofon: ungefiltert** und schick das Protokoll.
+- **Test** – Schalter für Verbesserungen, die eingebaut, aber noch nicht für alle eingeschaltet sind. Manche sind bei einzelnen Spielen schon an (dann steht das dabei). Einer davon: **Leistungsanzeige im Headset von Anfang an einblenden**; direkt darunter wählst du, was ein kurzer Tipp auf Create und Options tut (*Automatisch*, Zwischenbilder, MetalFX oder nichts). Wenn andere deine Stimme übersteuert oder knisternd hören (Steam Link, Walkabout), probiere **Mikrofon: keine automatische Verstärkung** oder **Mikrofon: ungefiltert** und schick das Protokoll.
 - **Diagnose** – das Protokoll des Spiels. **Protokoll weitergeben** schickt es zum Beispiel per AirDrop an deinen Mac – nützlich, wenn du ein Problem meldest. *Aufzeichnen, worauf das Spiel wartet* hilft bei Spielen, die im Ladebildschirm hängen bleiben.
 
 ![Einstellungen: Test-Schalter](images/de/vp-settings-test.jpg)
@@ -101,9 +113,15 @@ Hier stehen Einstellungen, die du zum Spielen nicht brauchst:
 
 ### Half-Life: Alyx
 
+Die Seite hat fünf Kästen:
+
 - **Steam Cloud** – melde dich hier im Spiel mit deinem Steam-Konto an, damit deine Spielstände mit Steam abgeglichen werden. Die Anmeldung bestätigst du in der Steam-App auf dem Handy.
-- **Grafik** – Voreinstellungen *Flüssig*, *Ausgewogen* (Standard), *Scharf* oder *Eigene*.
-- **Laufgeschwindigkeit**, **Sprache** (inklusive deutscher Stimmen, wenn installiert).
+- **Bild** – Grafik-Voreinstellungen *Flüssig*, *Ausgewogen* (Standard), *Scharf* oder *Eigene*, darunter **Zwischenbilder** (Standard *Dazwischen*) und **Bildrate**. Auflösung und MetalFX stehen unter *Eigene*, bei den anderen Reglern.
+- **Steuerung** – Controllertyp, **Laufgeschwindigkeit**, **Nach dem Laden auf den Trigger warten** und der Gamecontroller.
+- **Sprache** (inklusive deutscher Stimmen, wenn installiert).
+- **Spielbereich**.
+
+Leistungsanzeige und der Schalter für die Tiefenwerte stehen unter **Erweitert**.
 
 ---
 

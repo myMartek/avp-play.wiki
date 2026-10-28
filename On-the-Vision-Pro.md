@@ -50,6 +50,18 @@ Each game has its own settings. What you set in Beat Saber doesn't apply to Walk
 
 When a game can't keep up, the Vision Pro halves the rate for a while (100 to 50, 120 to 60). Mixed-reality games don't have this choice.
 
+### Frame generation
+
+For a game that draws fewer pictures than the display shows. The app makes the missing pictures from the game's last two, so motion looks smoother. Your head's movement stays as quick as before.
+
+- **Off** – as before. The default in every game except Half-Life: Alyx.
+- **Ahead** – where the game has no new picture, its last one is moved on to the moment it is shown.
+- **In between** – the middle between the game's last two pictures. The smoothest; what the game draws comes 10 ms later. The default in Half-Life: Alyx.
+
+While **MetalFX upscaling** is on, no pictures are made – the setting says so. Mixed-reality games don't have this choice.
+
+With the performance panel shown (hold **Create** and **Options** together for a second), a short tap of the two cycles *Off*, *Ahead* and *In between*, so you can compare. The big number on the panel is then what you see, generated pictures included.
+
 ### Your hands
 
 **Show my real hands over the game** – normally off, because most games draw their own hands or controllers.
@@ -85,7 +97,7 @@ Settings you don't need to play:
 - **Passthrough and chroma key**, **Controller alignment** – for tinkerers.
 - **Picture through RealityKit (proof of concept)** – off by default. The picture is then sharp wherever you look, not only in the middle. But the game runs **worse**: fewer frames a second and a warmer headset. Only an experiment; it takes effect the next time the game starts. Not offered for mixed-reality games.
 - **Microphone** – in games with voice chat.
-- **Test** – switches for improvements that are built in but not yet on for everyone. Some are already on for single games (it says so). One of them: **Show performance in the headset from the start**. If others hear your voice overdriven or crackling (Steam Link, Walkabout), try **Microphone: no automatic gain** or **Microphone: unfiltered** and send the log.
+- **Test** – switches for improvements that are built in but not yet on for everyone. Some are already on for single games (it says so). One of them: **Show performance in the headset from the start**; right below it you choose what a short tap of Create and Options does (*Automatic*, frame generation, MetalFX or nothing). If others hear your voice overdriven or crackling (Steam Link, Walkabout), try **Microphone: no automatic gain** or **Microphone: unfiltered** and send the log.
 - **Diagnostics** – the game's log. **Export log** sends it, for example by AirDrop, to your Mac – useful when you report a problem. *Record what the game waits for* helps with games that get stuck on a loading screen.
 
 ![Settings: Test switches](images/en/vp-settings-test.jpg)
@@ -101,9 +113,15 @@ Settings you don't need to play:
 
 ### Half-Life: Alyx
 
+The page has five boxes:
+
 - **Steam Cloud** – sign in with your Steam account here in the game so your saved games are kept in step with Steam. You confirm the sign-in in the Steam app on your phone.
-- **Graphics** – presets *Smooth*, *Balanced* (default), *Sharp* or *Custom*.
-- **Walking speed**, **Language** (including German voices if installed).
+- **Picture** – graphics presets *Smooth*, *Balanced* (default), *Sharp* or *Custom*, then **Frame generation** (default *In between*) and **Frame rate**. Resolution and MetalFX are under *Custom*, with the other dials.
+- **Controls** – controller type, **Walking speed**, **Wait for the trigger after loading**, and the game controller.
+- **Language** (including German voices if installed).
+- **Play area**.
+
+The performance panel and the depth-sample switch are under **Advanced**.
 
 ---
 
