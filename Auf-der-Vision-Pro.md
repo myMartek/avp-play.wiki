@@ -58,7 +58,11 @@ Für ein Spiel, das weniger Bilder zeichnet, als das Display zeigt. Die App erre
 - **Vorausberechnet** – wo das Spiel kein neues Bild hat, wird sein letztes bis zu dem Moment weitergerückt, in dem es gezeigt wird.
 - **Dazwischen** – die Mitte zwischen den letzten beiden Bildern des Spiels. Am weichsten; was das Spiel zeichnet, kommt 10 ms später. Standard in Half-Life: Alyx.
 
-Solange **MetalFX-Hochskalieren** an ist, entstehen keine Zwischenbilder – die Einstellung sagt das dann. Spiele mit Mixed Reality haben diese Wahl nicht.
+Manche Spiele zeichnen zusätzlich, wie sich jeder Teil ihres Bildes bewegt hat. AVP Play nimmt dann das, statt zu raten: bisher **HITMAN 3 VR: Reloaded**, **Assassin's Creed Nexus VR** und **LEGO Bricktales**. Einschalten musst du dafür nichts – das passiert von selbst.
+
+Zwischenbilder entstehen nur, solange die Vision Pro ihr Display mit 100 Hz laufen lässt. Manchmal stellt visionOS von sich aus 50 Hz ein; dann sieht das Spiel aus wie mit *Aus*.
+
+Solange **MetalFX-Hochskalieren** an ist, entstehen keine Zwischenbilder – die Einstellung sagt das dann. Spiele mit Mixed Reality haben diese Wahl auch.
 
 Bei eingeblendeter Leistungsanzeige (**Create** und **Options** eine Sekunde zusammen halten) wechselt ein kurzer Tipp auf beide zwischen *Aus*, *Vorausberechnet* und *Dazwischen* – so kannst du vergleichen. Die große Zahl der Anzeige ist dann, was du siehst, mit den Zwischenbildern.
 

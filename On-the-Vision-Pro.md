@@ -58,7 +58,11 @@ For a game that draws fewer pictures than the display shows. The app makes the m
 - **Ahead** – where the game has no new picture, its last one is moved on to the moment it is shown.
 - **In between** – the middle between the game's last two pictures. The smoothest; what the game draws comes 10 ms later. The default in Half-Life: Alyx.
 
-While **MetalFX upscaling** is on, no pictures are made – the setting says so. Mixed-reality games don't have this choice.
+Some games also draw how every part of their picture moved. AVP Play then uses that instead of guessing: so far **HITMAN 3 VR: Reloaded**, **Assassin's Creed Nexus VR** and **LEGO Bricktales**. Nothing to switch on – it happens by itself.
+
+In-between pictures are only made while the Vision Pro runs its display at 100 Hz. Sometimes visionOS chooses 50 Hz by itself; the game then looks as with *Off*.
+
+While **MetalFX upscaling** is on, no pictures are made – the setting says so. Mixed-reality games have this choice too.
 
 With the performance panel shown (hold **Create** and **Options** together for a second), a short tap of the two cycles *Off*, *Ahead* and *In between*, so you can compare. The big number on the panel is then what you see, generated pictures included.
 
