@@ -28,9 +28,11 @@ Moss ist für den Gamecontroller eingerichtet. Viele andere Spiele brauchen aber
 
 ## Surreal Touch
 
-Wer Surreal-Touch-Controller hat: In den Einstellungen von AVP Play **Controller › Controllertyp › Surreal Touch** wählen, bevor du das Spiel installierst oder neu baust. Das Spiel nimmt dann Surreals eigene Software: Sie verbindet die Controller beim Spielstart und hält sie bei deinen Händen. Koppel die Controller einmal in den Einstellungen der Vision Pro unter **Bluetooth**. Beim ersten Mal lädt dein Mac Surreals Software herunter (etwa 50 MB).
+Wer Surreal-Touch-Controller hat: Im Startfenster des Spiels auf der Vision Pro **Controllertyp › Surreal Touch** wählen, dann das Spiel starten. Es nimmt Surreals eigene Software: Sie verbindet die Controller beim Spielstart und hält sie bei deinen Händen. Koppel die Controller einmal in den Einstellungen der Vision Pro unter **Bluetooth**. Jedes Spiel, das du installierst oder neu baust, hat diese Software; beim ersten Mal lädt dein Mac sie herunter (etwa 50 MB). In den Einstellungen von AVP Play wählst du, mit welchem Controllertyp neue Spiele beginnen.
 
-Ein Spiel, das mit Standard-Controllern installiert wurde, lässt sich in seinen eigenen Einstellungen trotzdem auf Surreal Touch umstellen. Dann koppelt es die Controller selbst (**Controller suchen**), und dort stellst du auch die Richtung ein. Wandern die Hände im Spiel weg, drück an beiden Controllern innerhalb von drei Sekunden fünfmal fest den Griff: Beide vibrieren, und du kalibrierst wie nach dem Start.
+Wandern die Hände im Spiel weg, drück an beiden Controllern innerhalb von drei Sekunden fünfmal fest den Griff: Beide vibrieren, und du kalibrierst wie nach dem Start.
+
+Nutzt du nie Surreal Touch? Schalte in den Einstellungen von AVP Play **Controller › Surreal-Touch-Unterstützung** aus. Spiele, die du danach installierst oder neu baust, sind dann nur für Standard-Controller und zeigen keinen Controllertyp.
 
 ## Nur mit Händen
 
