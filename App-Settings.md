@@ -23,6 +23,7 @@ The settings of AVP Play on the Mac. The settings of a single game are on the Vi
 | **Toolchains** | Remove toolchain data that is no longer needed automatically. Saves many gigabytes. | on |
 | **Experimental: MetalFX** | Newly installed games start with MetalFX upscaling and a lower resolution (75 % by default). This can make games smoother. | off |
 | **Advanced: App identifier prefix** | Only change it if the help tells you to. Afterwards the Vision Pro sees every game as a new app. | empty |
+| **Software used** | Unfolds to show what the built games contain (Klepton, ANGLE, MoltenVK and more) and [Beat Saber's mods](Beat-Saber-with-Mods), each with authors, licence and a link to the original project. | folded |
 
 ![Settings, middle part](images/en/settings-2.jpg)
 

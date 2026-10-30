@@ -23,6 +23,7 @@ Die Einstellungen von AVP Play auf dem Mac. Die Einstellungen eines einzelnen Sp
 | **Toolchains** | Nicht mehr gebrauchte Toolchain-Daten automatisch entfernen. Spart viele Gigabyte. | an |
 | **Experimentell: MetalFX** | Neu installierte Spiele starten mit MetalFX-Hochskalieren und kleinerer Auflösung (Standard 75 %). Das kann Spiele flüssiger machen. | aus |
 | **Erweitert: Präfix der App-Kennung** | Nur ändern, wenn die Hilfe es empfiehlt. Danach sieht die Vision Pro jedes Spiel als neue App. | leer |
+| **Verwendete Software** | Zum Aufklappen: was in den gebauten Spielen steckt (Klepton, ANGLE, MoltenVK und weitere) und die [Mods von Beat Saber](Beat-Saber-mit-Mods), jeweils mit Autoren, Lizenz und Link zum Originalprojekt. | zugeklappt |
 
 ![Einstellungen, mittlerer Teil](images/de/settings-2.jpg)
 
