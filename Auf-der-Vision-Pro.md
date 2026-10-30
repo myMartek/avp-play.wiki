@@ -112,7 +112,7 @@ Hier stehen Einstellungen, die du zum Spielen nicht brauchst:
 
 ### Walkabout Mini Golf
 
-- **Alle Putter und Bälle freischalten** – schaltet alle verlorenen Bälle, den Foxhunt-Putter und erspielte Homestar-Feiern frei. Geht erst, nachdem das Spiel einmal gestartet wurde. Kann nicht rückgängig gemacht werden (die App legt aber vorher eine Sicherung an).
+- **Alle Putter und Bälle freischalten** – schaltet alle verlorenen Bälle, die Foxhunt- und Aktivitäts-Putter und erspielte Homestar-Feiern frei. Geht erst, nachdem das Spiel einmal gestartet wurde. Kann nicht rückgängig gemacht werden (die App legt aber vorher eine Sicherung an).
 - **Mikrofon** – damit dich andere im Mehrspieler-Sprachchat hören. Die Vision Pro fragt einmal nach der Erlaubnis.
 
 ### Half-Life: Alyx

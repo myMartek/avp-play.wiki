@@ -112,7 +112,7 @@ Settings you don't need to play:
 
 ### Walkabout Mini Golf
 
-- **Unlock all putters and balls** – unlocks every lost ball, the Foxhunt putter and earned Homestar celebrations. Works only after the game has been started once. Cannot be undone (the app makes a backup first, though).
+- **Unlock all putters and balls** – unlocks every lost ball, the Foxhunt and activity putters and earned Homestar celebrations. Works only after the game has been started once. Cannot be undone (the app makes a backup first, though).
 - **Microphone** – so others hear you in multiplayer voice chat. The Vision Pro asks for permission once.
 
 ### Half-Life: Alyx
