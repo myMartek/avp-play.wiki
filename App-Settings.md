@@ -17,6 +17,7 @@ The settings of AVP Play on the Mac. The settings of a single game are on the Vi
 | **Menu Bar** | *Show AVP Play in the menu bar*: the icon at the top right (see below). *Keep running in the menu bar when the window is closed*: then closing the window no longer quits AVP Play. *Open at login*: AVP Play starts when you sign in to your Mac. | icon on, keep running off, login off |
 | **Online catalogue** | Show more games from the catalogue and allow feedback ("It works"). The catalogue only gets search terms and the IDs of games you open – never your sign-in. | on |
 | **Usage counting** | Tell the project anonymously how many people use AVP Play and which games they install. No identifier of you or your device. | on |
+| **Share the fingerprints of untested games with the project** | When an untested game's page shows its prognosis, a list goes to the project once per version: the game's store number and version and the names of what it uses, such as its engine and graphics. Never any content of the game and nothing about you or your devices. It shows the project what most games are still missing. | off |
 | **Saved Games** | Fetch saved games from the Vision Pro to this Mac by itself. **Fetch Now** backs up right away. | on |
 | **Pictures** | Load game pictures from the Meta Store and Steam (without signing in). Otherwise the app shows coloured tiles. | on |
 | **Downloads** | Folder for downloaded games, as under [Data](Data). | – |

@@ -127,6 +127,8 @@ Die Seite hat fünf Kästen:
 
 Leistungsanzeige und der Schalter für die Tiefenwerte stehen unter **Erweitert**.
 
+Beim Laden zeigt das Spiel seinen eigenen Ladebildschirm: die goldene Karte von City 17 mit deinem Weg durch die Stadt, in der Sprache des Spiels. Beim Spielstart und im Prolog bleibt es beim Laden schwarz, das ist normal.
+
 ---
 
 ➡️ [Spielbereich (Raum vermessen)](Spielbereich)

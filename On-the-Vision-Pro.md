@@ -127,6 +127,8 @@ The page has five boxes:
 
 The performance panel and the depth-sample switch are under **Advanced**.
 
+While loading, the game shows its own loading screen: the golden map of City 17 with your way through the city, in the game's language. At the start of the game and in the prologue the screen stays black while loading. That is normal.
+
 ---
 
 ➡️ [Play area (measure room)](Play-Area)

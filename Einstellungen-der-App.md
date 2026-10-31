@@ -17,6 +17,7 @@ Die Einstellungen von AVP Play auf dem Mac. Die Einstellungen eines einzelnen Sp
 | **Menüleiste** | *AVP Play in der Menüleiste zeigen*: das Symbol oben rechts (siehe unten). *In der Menüleiste weiterlaufen, wenn das Fenster geschlossen ist*: Dann beendet das Schließen des Fensters AVP Play nicht mehr. *Bei der Anmeldung öffnen*: AVP Play startet, wenn du dich am Mac anmeldest. | Symbol an, Weiterlaufen aus, Anmeldung aus |
 | **Online-Katalog** | Weitere Spiele aus dem Katalog zeigen und Rückmeldungen („Es läuft“) erlauben. Der Katalog bekommt nur Suchbegriffe und die Kennungen geöffneter Spiele – nie deine Anmeldung. | an |
 | **Nutzung zählen** | Dem Projekt anonym mitteilen, wie viele Leute AVP Play nutzen und welche Spiele sie installieren. Ohne Kennung von dir oder deinem Gerät. | an |
+| **Fingerabdrücke ungetesteter Spiele mit dem Projekt teilen** | Zeigt die Seite eines ungetesteten Spiels seine Prognose, geht einmal pro Fassung eine Liste an das Projekt: Store-Nummer und Version des Spiels und die Namen dessen, was es benutzt, zum Beispiel Engine und Grafik. Nie Inhalte des Spiels und nichts über dich oder deine Geräte. So sieht das Projekt, was den meisten Spielen noch fehlt. | aus |
 | **Spielstände** | Spielstände von selbst von der Vision Pro auf den Mac holen. **Jetzt holen** sichert sofort. | an |
 | **Bilder** | Spielbilder aus dem Meta-Store und von Steam laden (ohne Anmeldung). Sonst zeigt die App farbige Kacheln. | an |
 | **Downloads** | Ordner für die geladenen Spiele, wie unter [Datenverwaltung](Datenverwaltung). | – |

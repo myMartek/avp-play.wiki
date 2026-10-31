@@ -66,6 +66,12 @@ Half-Life: Alyx ist hier nicht dabei – es nutzt die Steam Cloud (siehe [Auf de
 - **Sprachen** – bei manchen Spielen sind weitere Sprachen ein eigener Download.
 - **Sonderinhalte** – zum Beispiel bei Half-Life: Alyx die deutsche Sprachausgabe (Fan-Mod).
 
+## Prognose bei ungetesteten Spielen
+
+Liegt ein ungetestetes Spiel schon auf deinem Mac, schätzt AVP Play, wie gut seine Chancen stehen. Dafür vergleicht es, was das Spiel benutzt, mit den bereits geprüften Spielen. Unter **Wie das geschätzt wird** siehst du die ähnlichsten geprüften Spiele und was der [Toolchain](Begriffe) noch unbekannt ist.
+
+Das ist eine Schätzung, kein Versprechen. Der Vergleich läuft auf deinem Mac. Etwas wird nur verschickt, wenn du in den [Einstellungen](Einstellungen-der-App) das Teilen einschaltest.
+
 ## Wie läuft es?
 
 Hier sagst du allen anderen, wie das Spiel bei dir läuft: **Es läuft**, **Es startet, mit Problemen** oder **Es startet nicht** – gern mit einem Satz dazu. Danach richten sich die Etiketten in der Spieleliste. Geschickt wird nur das Spiel, seine Version, die Versionen von App und Toolchain und deine Antwort – nichts über dich oder dein Gerät.

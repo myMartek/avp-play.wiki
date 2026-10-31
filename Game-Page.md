@@ -66,6 +66,12 @@ Half-Life: Alyx is not covered here – it uses Steam Cloud (see [On the Vision 
 - **Languages** – in some games, extra languages are a separate download.
 - **Special content** – for example the German voice-over (fan mod) for Half-Life: Alyx.
 
+## Prognosis for untested games
+
+If an untested game is already on your Mac, AVP Play estimates its chances. It compares what the game uses with the games already verified. **How this is estimated** shows the most similar verified games and what the [toolchain](Glossary) does not know yet.
+
+This is an estimate, not a promise. The comparison runs on your Mac. Something is only sent if you turn on sharing in the [settings](App-Settings).
+
 ## How does it run?
 
 Here you tell everyone how the game runs for you: **It works**, **It starts, with problems** or **It does not start** – with a sentence if you like. The labels in the game list follow these reports. Only the game, its version, the app and toolchain versions and your answer are sent – nothing about you or your device.
