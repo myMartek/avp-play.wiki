@@ -73,6 +73,10 @@ Steam Link needs the **Local Network** permission. The Vision Pro asks the first
 ### "Meta won't deliver this file (HTTP 404)"
 For add-on content you haven't bought, the app skips the file and carries on. For main files it tries once more through Meta's own tool by itself. If both fail, the job says why.
 
+### Meta or Steam isn't answering, or I have no internet
+
+You can still install and update if all the files are on this Mac. AVP Play then uses the last answer, including the list of add-ons you bought. These answers are stored encrypted on the Mac and count only here and only for the account you are signed in with. If Meta or Steam has never confirmed a game on this Mac, it won't work: wait until the service answers again. To skip asking altogether, use [Offline](App-Settings).
+
 ### "Not owned", although I bought the game
 - Click **Check Purchase** on the game's page – a new purchase sometimes takes a few minutes.
 - Bought with another Meta account? Sign in with that account under **Setup**.

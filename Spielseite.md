@@ -66,6 +66,10 @@ Half-Life: Alyx ist hier nicht dabei – es nutzt die Steam Cloud (siehe [Auf de
 - **Sprachen** – bei manchen Spielen sind weitere Sprachen ein eigener Download.
 - **Sonderinhalte** – zum Beispiel bei Half-Life: Alyx die deutsche Sprachausgabe (Fan-Mod).
 
+## Offline
+
+*Ohne Meta installieren* (oder *Ohne Steam installieren*) gilt nur für dieses eine Spiel. Ist das an, wird der Store nicht gefragt und nichts geladen: Es gilt seine letzte Antwort, und das Spiel wird aus dem gebaut, was auf diesem Mac liegt. Für alle Spiele geht das unter [Einstellungen der App](Einstellungen-der-App).
+
 ## Prognose bei ungetesteten Spielen
 
 Liegt ein ungetestetes Spiel schon auf deinem Mac, schätzt AVP Play, wie gut seine Chancen stehen. Dafür vergleicht es, was das Spiel benutzt, mit den bereits geprüften Spielen. Unter **Wie das geschätzt wird** siehst du die ähnlichsten geprüften Spiele und was der [Toolchain](Begriffe) noch unbekannt ist.
