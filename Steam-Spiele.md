@@ -29,12 +29,13 @@ Solche Spiele sind meist **Ungetestet**. Probieren lohnt sich – aber jedes gep
 
 Hast du **Walkabout Mini Golf** oder **Moss** bei Steam gekauft, wähle auf der Seite des Spiels **Gekauft bei: Steam**. Die Steam-Fassung ist eine eigene App mit eigenen Spielständen.
 
-## Half-Life: Alyx, Doom 3, Counter-Strike
+## Half-Life: Alyx, Doom 3, Counter-Strike, Portal
 
 Diese Spiele laufen nicht als Quest-Spiel, sondern über eigene Wege:
 
 - **Half-Life: Alyx** – die Linux-Fassung (etwa 73 GB) aus deinem Steam-Kauf. Optional mit deutscher Sprachausgabe (Fan-Mod). Spielstände über die Steam Cloud.
 - **Doom 3** und **Counter-Strike** – die Spieldateien aus deinem Steam-Kauf (oder aus einem Ordner).
+- **Portal** – die Spieldateien aus deinem Steam-Kauf von Portal (etwa 5,7 GB, oder der Ordner einer Portal-Installation mit `portal`, `hl2` und `platform`), gespielt über SourceVR, eine freie Source-Engine für Headsets. Beim ersten Start fragt der Assistent des Spiels nach Waffenhand und Komfort-Einstellungen. AVP Play setzt einmalig zwei Dinge: ein stehendes Bild hinter dem Hauptmenü statt der Kamerafahrt und Portal-Rekursionstiefe 1 (Tiefe 2 halbiert die Bildrate, wenn du im Portal stehst); beides lässt sich in den VR-Einstellungen des Spiels ändern. Bekannt: Bei manchen Starts ist ein Portalring oder der Zielring schwarz – das Spiel noch einmal starten.
 
 Auf der Seite des Spiels steht unter **Diese Dateien stellst du selbst bereit**, was fehlt. **Von Steam laden** holt es.
 

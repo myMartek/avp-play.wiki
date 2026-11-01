@@ -29,12 +29,13 @@ Such games are usually **Untested**. They are worth a try – but every verified
 
 If you bought **Walkabout Mini Golf** or **Moss** on Steam, choose **Purchased from: Steam** on the game's page. The Steam version is a separate app with its own saved games.
 
-## Half-Life: Alyx, Doom 3, Counter-Strike
+## Half-Life: Alyx, Doom 3, Counter-Strike, Portal
 
 These games don't run as Quest games but through their own routes:
 
 - **Half-Life: Alyx** – the Linux build (about 73 GB) from your Steam purchase. Optionally with a German voice-over (fan mod). Saved games through Steam Cloud.
 - **Doom 3** and **Counter-Strike** – the game files from your Steam purchase (or from a folder).
+- **Portal** – the game files from your Steam purchase of Portal (about 5.7 GB, or the folder of a Portal installation that holds `portal`, `hl2` and `platform`), played through SourceVR, a free Source engine for headsets. On the first start the game's own wizard asks for your gun hand and comfort settings. AVP Play sets two things once: a still picture behind the main menu instead of the camera flight, and portal recursion depth 1 (depth 2 halves the frame rate while you stand in a portal); both can be changed in the game's VR settings. Known: on some starts a portal ring or the aiming ring is black – start the game again.
 
 On the game's page, **You Provide These Files Yourself** lists what is missing. **Download from Steam** fetches it.
 
