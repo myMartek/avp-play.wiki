@@ -153,6 +153,9 @@ Mit aktueller Toolchain bleibt der Bildschirm „Shader werden übersetzt“ ste
 
 ## Im Spiel
 
+### Die Controller-Tasten gehen nicht mehr, aber das Spiel folgt den Controllern noch
+Das passierte, wenn ein anderes Fenster dran war, zum Beispiel Mac Virtual Display oder ein Fenster des Systems. Seit AVP Play 1.10.7 bleiben die Tasten aktiv; aktualisieren und das Spiel mit **Aktualisieren** neu bauen. Passiert es trotzdem: das Spiel anschauen und einmal mit den Fingern tippen.
+
 ### Wie beende ich ein Spiel? Es gibt keine Home-Taste
 **Digital Crown** drücken. Das Spiel beendet sich kurz darauf. Es gibt kein Pausieren im Hintergrund – jeder Start ist ein Neustart.
 

@@ -153,6 +153,9 @@ With a current toolchain, the "compiling shaders" screen stays until everything 
 
 ## In the game
 
+### The controller buttons stop working, but the game still follows the controllers
+This happened after another window took over, for example Mac Virtual Display or a system window. Since AVP Play 1.10.7 the buttons keep working; update and rebuild the game with **Update**. If it still happens: look at the game and tap once with your fingers.
+
 ### How do I quit a game? There is no Home button
 Press the **Digital Crown**. The game ends shortly after. There is no pausing in the background – every start is a fresh start.
 
