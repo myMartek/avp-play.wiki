@@ -33,11 +33,24 @@ If you bought **Walkabout Mini Golf** or **Moss** on Steam, choose **Purchased f
 
 These games don't run as Quest games but through their own routes:
 
-- **Half-Life: Alyx** – the Linux build (about 73 GB) from your Steam purchase. Optionally with a German voice-over (fan mod). Saved games through Steam Cloud.
+- **Half-Life: Alyx** – the Linux build (about 73 GB) from your Steam purchase. Optionally with a German voice-over (fan mod). Saved games through Steam Cloud. Add-ons from the Steam Workshop: see below.
 - **Doom 3** and **Counter-Strike** – the game files from your Steam purchase (or from a folder).
-- **Portal** – the game files from your Steam purchase of Portal (about 5.7 GB, or the folder of a Portal installation that holds `portal`, `hl2` and `platform`), played through SourceVR, a free Source engine for headsets. On the first start the game's own wizard asks for your gun hand and comfort settings. AVP Play sets two things once: a still picture behind the main menu instead of the camera flight, and portal recursion depth 1 (depth 2 halves the frame rate while you stand in a portal); both can be changed in the game's VR settings. Known: on some starts a portal ring or the aiming ring is black – start the game again. If the install stopped at the check of the game files (hl2), update to AVP Play 1.10.7.
+- **Portal** – the game files from your Steam purchase of Portal (about 5.7 GB, or the folder of a Portal installation that holds `portal`, `hl2` and `platform`), played through SourceVR, a free Source engine for headsets. On the first start the game's own wizard asks for your gun hand and comfort settings. AVP Play sets two things once: a still picture behind the main menu instead of the camera flight, and portal recursion depth 1 (depth 2 halves the frame rate while you stand in a portal); both can be changed in the game's VR settings. Menus and subtitles follow the language you choose in the game's start window. Voices in **German, French, Spanish or Russian** are a language download: tick the language on the game's page (86–147 MB, from your own Steam account, which must own Portal). If the install stopped at the check of the game files (hl2), update to AVP Play 1.10.7.
 
 On the game's page, **You Provide These Files Yourself** lists what is missing. **Download from Steam** fetches it.
+
+## Steam Workshop for Half-Life: Alyx
+
+The Steam Workshop is a collection of maps, weapons and other add-ons that players made for Half-Life: Alyx. Since AVP Play 1.10.8 you can bring them to your Vision Pro.
+
+1. Open the Half-Life: Alyx page. Alyx must be installed.
+2. Under **Steam Workshop**, click **Browse Workshop …**. The Workshop opens inside AVP Play. You don't need to sign in to look around.
+3. Open an add-on and click **Load into AVP Play**. You can also paste a Workshop link or item ID into the field **Workshop link or item ID**.
+4. AVP Play downloads the add-on with your Steam sign-in (from **Setup**). A collection brings everything in it. Add-ons that the item needs come along by themselves.
+5. Then AVP Play copies the add-on to the Vision Pro by itself. You don't need to install the game again.
+6. In the game: main menu › **Manage Addons**, switch the add-on on, then start a game with add-ons.
+
+**Remove from List** takes an add-on off this Mac. The next copy frees its space on the Vision Pro, and the game removes the rest at its next start.
 
 ## Privacy
 

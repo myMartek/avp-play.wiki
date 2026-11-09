@@ -33,11 +33,24 @@ Hast du **Walkabout Mini Golf** oder **Moss** bei Steam gekauft, wähle auf der 
 
 Diese Spiele laufen nicht als Quest-Spiel, sondern über eigene Wege:
 
-- **Half-Life: Alyx** – die Linux-Fassung (etwa 73 GB) aus deinem Steam-Kauf. Optional mit deutscher Sprachausgabe (Fan-Mod). Spielstände über die Steam Cloud.
+- **Half-Life: Alyx** – die Linux-Fassung (etwa 73 GB) aus deinem Steam-Kauf. Optional mit deutscher Sprachausgabe (Fan-Mod). Spielstände über die Steam Cloud. Zusätze aus dem Steam Workshop: siehe unten.
 - **Doom 3** und **Counter-Strike** – die Spieldateien aus deinem Steam-Kauf (oder aus einem Ordner).
-- **Portal** – die Spieldateien aus deinem Steam-Kauf von Portal (etwa 5,7 GB, oder der Ordner einer Portal-Installation mit `portal`, `hl2` und `platform`), gespielt über SourceVR, eine freie Source-Engine für Headsets. Beim ersten Start fragt der Assistent des Spiels nach Waffenhand und Komfort-Einstellungen. AVP Play setzt einmalig zwei Dinge: ein stehendes Bild hinter dem Hauptmenü statt der Kamerafahrt und Portal-Rekursionstiefe 1 (Tiefe 2 halbiert die Bildrate, wenn du im Portal stehst); beides lässt sich in den VR-Einstellungen des Spiels ändern. Bekannt: Bei manchen Starts ist ein Portalring oder der Zielring schwarz – das Spiel noch einmal starten. Blieb die Installation bei der Prüfung der Spieldateien (hl2) stehen: auf AVP Play 1.10.7 aktualisieren.
+- **Portal** – die Spieldateien aus deinem Steam-Kauf von Portal (etwa 5,7 GB, oder der Ordner einer Portal-Installation mit `portal`, `hl2` und `platform`), gespielt über SourceVR, eine freie Source-Engine für Headsets. Beim ersten Start fragt der Assistent des Spiels nach Waffenhand und Komfort-Einstellungen. AVP Play setzt einmalig zwei Dinge: ein stehendes Bild hinter dem Hauptmenü statt der Kamerafahrt und Portal-Rekursionstiefe 1 (Tiefe 2 halbiert die Bildrate, wenn du im Portal stehst); beides lässt sich in den VR-Einstellungen des Spiels ändern. Menüs und Untertitel folgen der Sprache, die du im Startfenster des Spiels wählst. Stimmen auf **Deutsch, Französisch, Spanisch oder Russisch** sind ein Sprachdownload: auf der Seite des Spiels die Sprache anhaken (86–147 MB, aus deinem eigenen Steam-Konto, das Portal besitzen muss). Blieb die Installation bei der Prüfung der Spieldateien (hl2) stehen: auf AVP Play 1.10.7 aktualisieren.
 
 Auf der Seite des Spiels steht unter **Diese Dateien stellst du selbst bereit**, was fehlt. **Von Steam laden** holt es.
+
+## Steam Workshop für Half-Life: Alyx
+
+Der Steam Workshop ist eine Sammlung von Karten, Waffen und anderen Zusätzen, die Spieler für Half-Life: Alyx gebaut haben. Seit AVP Play 1.10.8 kannst du sie auf deine Vision Pro bringen.
+
+1. Die Seite von Half-Life: Alyx öffnen. Alyx muss installiert sein.
+2. Unter **Steam Workshop** auf **Workshop durchsuchen …** klicken. Der Workshop öffnet sich in AVP Play. Zum Stöbern musst du dich nicht anmelden.
+3. Einen Zusatz öffnen und auf **In AVP Play laden** klicken. Du kannst auch einen Workshop-Link oder eine Item-Kennung in das Feld **Workshop-Link oder Item-Kennung** einfügen.
+4. AVP Play lädt den Zusatz mit deiner Steam-Anmeldung (aus der **Einrichtung**). Eine Sammlung bringt alles mit, was darin ist. Zusätze, die das Item braucht, kommen von selbst mit.
+5. Danach kopiert AVP Play den Zusatz von selbst auf die Vision Pro. Das Spiel muss nicht neu installiert werden.
+6. Im Spiel: Hauptmenü › **Manage Addons**, den Zusatz einschalten, dann ein Spiel mit Zusätzen starten.
+
+**Aus der Liste nehmen** entfernt einen Zusatz von diesem Mac. Beim nächsten Kopieren wird sein Platz auf der Vision Pro frei, und das Spiel räumt den Rest beim nächsten Start weg.
 
 ## Datenschutz
 
