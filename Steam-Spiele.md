@@ -53,6 +53,8 @@ Der Steam Workshop ist eine Sammlung von Karten, Waffen und anderen Zusätzen, d
 
 **Aus der Liste nehmen** entfernt einen Zusatz von diesem Mac. Beim nächsten Kopieren wird sein Platz auf der Vision Pro frei, und das Spiel räumt den Rest beim nächsten Start weg.
 
+Dasselbe geht auch mit AVP Play Remote auf der Vision Pro (Remote 1.1 und AVP Play 1.10.10 oder neuer): siehe [[Fernbedienung]].
+
 ## Datenschutz
 
 Welche Spiele du bei Steam besitzt, fragt die App mit Valves eigenem Werkzeug (SteamCMD) ab – höchstens einmal am Tag. Kein fremder Dienst erfährt, was du besitzt.

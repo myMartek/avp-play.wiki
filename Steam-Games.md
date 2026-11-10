@@ -53,6 +53,8 @@ The Steam Workshop is a collection of maps, weapons and other add-ons that playe
 
 **Remove from List** takes an add-on off this Mac. The next copy frees its space on the Vision Pro, and the game removes the rest at its next start.
 
+The same works from AVP Play Remote on the Vision Pro (Remote 1.1 and AVP Play 1.10.10 or newer): see [[Remote Control|Remote-Control]].
+
 ## Privacy
 
 The app asks which games you own on Steam with Valve's own tool (SteamCMD) – at most once a day. No third-party service learns what you own.

@@ -43,6 +43,8 @@ Danach verbindet sich die App bei jedem Öffnen von selbst – mit dem zuletzt b
 
 **Ohne Mac ausprobieren** zeigt einen Demo-Mac mit erfundenen Spielen, zum Umsehen. In der Demo wird nichts installiert.
 
+**Steam Workshop (Half-Life: Alyx).** Auf der Alyx-Seite gibt es im Abschnitt *Steam Workshop* den Knopf *Workshop durchsuchen …*. Ab AVP Play Remote 1.1 und AVP Play 1.10.10 öffnet sich der Workshop direkt in der Fernbedienung. Öffne eine Karte, eine Waffe oder einen anderen Zusatz und tippe *In AVP Play laden*: Der Mac holt ihn mit seiner Steam-Anmeldung und legt ihn von selbst zum Spiel auf die Vision Pro. Unter der Seite siehst du, wie weit der Mac ist. Mit *Per Link oder Kennung hinzufügen …* kannst du auch einen Workshop-Link einfügen, und Zusätze wieder aus der Liste nehmen. Mehr unter [[Steam-Spiele]].
+
 ## Den Mac bei geschlossenem Fenster erreichen
 
 Auf der Seite **Fernbedienung** am Mac (und in den Einstellungen) findest du die Schalter der Menüleiste. Ist *In der Menüleiste weiterlaufen, wenn das Fenster geschlossen ist* an, erreicht AVP Play Remote deinen Mac auch bei geschlossenem AVP-Play-Fenster, mit *Bei der Anmeldung öffnen* auch gleich nach dem Anmelden am Mac (auf dieser Seite seit AVP Play 1.5.7). Siehe [Einstellungen der App](Einstellungen-der-App#die-menüleiste).

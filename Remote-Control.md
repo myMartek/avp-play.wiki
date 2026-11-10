@@ -43,6 +43,8 @@ After that the app connects by itself every time you open it – to the Mac you 
 
 **Try Without a Mac** shows a demo Mac with made-up games, to look around. Nothing is installed in the demo.
 
+**Steam Workshop (Half-Life: Alyx).** On the Alyx page, the section *Steam Workshop* has *Browse Workshop …*. From AVP Play Remote 1.1 and AVP Play 1.10.10 on, the Workshop opens inside the Remote. Open a map, weapon or other add-on and tap *Load into AVP Play*: the Mac fetches it with its Steam sign-in and copies it to the game on the Vision Pro by itself. You see the Mac's progress below the page. You can also paste a Workshop link with *Add by Link or ID …*, and take items off the list again. More in [[Games from Steam|Steam-Games]].
+
 ## Reaching the Mac with the window closed
 
 On the Mac's **Remote Control** page (and in Settings) you find the menu bar switches. With *Keep running in the menu bar when the window is closed* on, AVP Play Remote can reach your Mac even when the AVP Play window is closed, and with *Open at login* also right after you sign in to your Mac (since AVP Play 1.5.7 on this page). See [App Settings](App-Settings#the-menu-bar).
