@@ -29,13 +29,14 @@ Such games are usually **Untested**. They are worth a try – but every verified
 
 If you bought **Walkabout Mini Golf** or **Moss** on Steam, choose **Purchased from: Steam** on the game's page. The Steam version is a separate app with its own saved games.
 
-## Half-Life: Alyx, Doom 3, Counter-Strike, Portal
+## Half-Life: Alyx, Doom 3, Counter-Strike, Portal, Half-Life 2
 
 These games don't run as Quest games but through their own routes:
 
 - **Half-Life: Alyx** – the Linux build (about 73 GB) from your Steam purchase. Optionally with a German voice-over (fan mod). Saved games through Steam Cloud. Add-ons from the Steam Workshop: see below.
 - **Doom 3** and **Counter-Strike** – the game files from your Steam purchase (or from a folder).
 - **Portal** – the game files from your Steam purchase of Portal (about 5.7 GB, or the folder of a Portal installation that holds `portal`, `hl2` and `platform`), played through SourceVR, a free Source engine for headsets. On the first start the game's own wizard asks for your gun hand and comfort settings. AVP Play sets two things once: a still picture behind the main menu instead of the camera flight, and portal recursion depth 1 (depth 2 halves the frame rate while you stand in a portal); both can be changed in the game's VR settings. Menus and subtitles follow the language you choose in the game's start window. Voices in **German, French, Spanish or Russian** are a language download: tick the language on the game's page (86–147 MB, from your own Steam account, which must own Portal). If the install stopped at the check of the game files (hl2), update to AVP Play 1.10.7.
+- **Half-Life 2** (since AVP Play 1.10.9) – the folders `hl2` and `platform` from your Steam purchase of Half-Life 2 (about 5 GB, or the folder of a Half-Life 2 installation that holds both), played through SourceVR like Portal. On the first start the game's own wizard asks for your gun hand and comfort settings. Menus and subtitles follow the language you choose in the game's start window. Voices in **German, French, Spanish, Russian, Italian or Korean** are a language download: tick the language on the game's page (about 770 MB each, from your own Steam account, which must own Half-Life 2).
 
 On the game's page, **You Provide These Files Yourself** lists what is missing. **Download from Steam** fetches it.
 
