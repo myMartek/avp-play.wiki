@@ -88,7 +88,11 @@ Der Knopf **Alle aktualisieren (Zahl)** baut alle installierten Spiele neu, für
 
 ## Liste exportieren
 
-**Liste exportieren …** speichert die gerade gezeigten Spiele als Textdatei. Das geht, wenn ein Filter wie *Installiert*, *Favoriten* oder ein eigener Filter auf *Nur diese zeigen* gesetzt ist.
+**Liste exportieren …** speichert die gerade gezeigten Spiele als Textdatei. Das geht mit jedem Filter (seit AVP Play 1.10.14):
+
+- Mit *Geprüft*, *Von Nutzern bestätigt*, *Mixed Reality*, *Hand-Tracking* oder einer Suche holt die App vorher alles, was dazu passt. Das dauert ein paar Sekunden.
+- Mit *Installiert*, *Favoriten*, *Im Besitz* oder einem eigenen Filter kennt dein Mac die Liste schon ganz.
+- Ohne Filter und ohne Suche enthält die Liste nur die Spiele, die die Übersicht bisher geladen hat. Der Katalog führt viele tausend Spiele. Die Liste sagt das in ihrem Kopf dazu.
 
 ---
 

@@ -88,7 +88,11 @@ The **Update All (number)** button rebuilds every installed game for which there
 
 ## Export List
 
-**Export List …** saves the games shown right now as a text file. It works when a filter such as *Installed*, *Favourites* or one of your own filters set to *Show Only These* is on.
+**Export List …** saves the games shown right now as a text file. It works with every filter (since AVP Play 1.10.14):
+
+- With *Verified*, *Community Verified*, *Mixed Reality*, *Hand Tracking* or a search, the app first fetches everything that matches. That takes a few seconds.
+- With *Installed*, *Favourites*, *Owned* or one of your own filters, your Mac already knows the whole list.
+- Without a filter and without a search, the list only holds the games the overview has loaded so far. The catalogue has many thousands of games. The list says so at its top.
 
 ---
 
