@@ -49,6 +49,7 @@ In der Übersicht zeigt der Filter **Hand-Tracking** diese Spiele.
 
 - **Beenden:** Digital Crown drücken. Das Spiel beendet sich kurz darauf von selbst.
 - **Neu ausrichten** (Blickrichtung zurücksetzen): Digital Crown gedrückt halten – wie in jeder anderen App.
+- **Den Raum einblenden:** mit eingeschalteter *Progressiver Immersion* die Digital Crown drehen (siehe [Auf der Vision Pro](Auf-der-Vision-Pro)).
 
 ## Leistungsanzeige
 

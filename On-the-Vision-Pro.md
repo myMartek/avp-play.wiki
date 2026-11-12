@@ -22,6 +22,8 @@ When you open a game, a window with the game's picture and name appears first.
 
 **Quitting a game:** Press the **Digital Crown**. The game ends itself shortly after. The next time you open it, it starts fresh – there is no pausing and resuming in the background.
 
+**Showing your room (progressive immersion, since AVP Play 1.10.15):** A game's settings have a box called **Progressive (Digital Crown)**. Turn on **Progressive immersion** there and start the game. When you now **turn** the Digital Crown, the game shrinks into a window over your room. At 0 % you only see the room, and the sound fades out. Turn back and both return. Afterwards a note asks you to tap your fingers together briefly – then the controllers respond again. The switch is separate for every game and starts off. Mixed-reality games do not have it; there you see your room anyway.
+
 **Changing settings:** Most settings apply from the next start. So: quit the game, open it, change **Settings**, **Start**.
 
 ---

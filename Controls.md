@@ -49,6 +49,7 @@ In the overview, the **Hand Tracking** filter lists these games.
 
 - **Quit:** press the Digital Crown. The game ends itself shortly after.
 - **Re-centre** (reset your forward direction): press and hold the Digital Crown – as in any other app.
+- **Show your room:** with *Progressive immersion* turned on, turn the Digital Crown (see [On the Vision Pro](On-the-Vision-Pro)).
 
 ## Performance panel
 

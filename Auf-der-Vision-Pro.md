@@ -22,6 +22,8 @@ Wenn du ein Spiel öffnest, erscheint zuerst ein Fenster mit dem Bild und dem Na
 
 **Spiel beenden:** Drück die **Digital Crown**. Das Spiel beendet sich kurz darauf von selbst. Beim nächsten Öffnen startet es neu – es gibt kein Pausieren und Weitermachen im Hintergrund.
 
+**Den Raum einblenden (Progressive Immersion, seit AVP Play 1.10.15):** In den Einstellungen des Spiels gibt es den Kasten **Progressiv (Digital Crown)**. Schalte dort **Progressive Immersion** ein und starte das Spiel. Wenn du jetzt die Digital Crown **drehst**, zieht sich das Spiel in ein Fenster über deinem Raum zusammen. Bei 0 % siehst du nur noch den Raum, und der Ton blendet aus. Drehst du zurück, kommt beides wieder. Danach bittet dich ein Hinweis, die Finger kurz zusammenzutippen – dann reagieren die Controller wieder. Der Schalter ist für jedes Spiel einzeln und steht am Anfang auf Aus. Bei Mixed-Reality-Spielen gibt es ihn nicht, dort siehst du den Raum ohnehin.
+
 **Einstellungen ändern:** Die meisten Einstellungen gelten ab dem nächsten Start. Also: Spiel beenden, öffnen, **Einstellungen** ändern, **Starten**.
 
 ---
