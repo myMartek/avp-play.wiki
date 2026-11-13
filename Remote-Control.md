@@ -45,6 +45,41 @@ After that the app connects by itself every time you open it – to the Mac you 
 
 **Steam Workshop (Half-Life: Alyx).** On the Alyx page, the section *Steam Workshop* has *Browse Workshop …*. From AVP Play Remote 1.1 and AVP Play 1.10.10 on, the Workshop opens inside the Remote. Open a map, weapon or other add-on and tap *Load into AVP Play*: the Mac fetches it with its Steam sign-in and copies it to the game on the Vision Pro by itself. You see the Mac's progress below the page. You can also paste a Workshop link with *Add by Link or ID …*, and take items off the list again. More in [[Games from Steam|Steam-Games]].
 
+## Installing games without a Mac (experimental)
+
+> **Experimental.** This is new. Not every game has been tried this way, and something may not work. Installing from the Mac stays the tested way, and a game installed on the headset can be installed again from the Mac at any time.
+
+From AVP Play Remote 1.2 and AVP Play 1.10.16 on, the app can also do the work itself: it downloads a game from Meta, builds it, signs it and installs it – right on the Vision Pro, even while the Mac is off. The pages look the same as with a Mac.
+
+**What you need**
+
+- A **paid Apple Developer Program membership**. A free Apple team cannot do this.
+- A **Mac with AVP Play**, once, to prepare the app (see below). After that the Mac does not have to be on.
+
+**Set up once on the Mac**
+
+1. In AVP Play, open the page **AVP Play Remote**.
+2. In the box **Installing Games Without a Mac (Experimental)**, switch it on.
+3. If you like, store your **Apple team key** there – the box explains how to create one. You can also enter it on the headset later.
+4. If the app should download games from Meta by itself, switch on **Also hand over the Meta sign-in**. Without it the app can only rebuild games that are installed.
+5. Click **Install Again**. AVP Play now builds the app with the part for the headset and hands over what it needs.
+
+**Set up on the Vision Pro**
+
+1. Open AVP Play Remote and choose **This Headset (without a Mac, experimental)** in the menu at the top.
+2. Open the **Setup** tab. It says what is still missing.
+3. **Pair:** in the Vision Pro's Settings open *General › Remote Devices* and leave it open. In the app tap **Pair** and enter the code the headset shows. The first time, visionOS asks whether the app may add a VPN configuration – allow it; it stays on the headset and only lets the app reach the headset's own installation service.
+4. If you have not done so on the Mac: enter the **team key** (the guide is on the same page).
+
+After that you install games as usual under **Games**. Some games have **Optional Content** on their page (languages, add-on content you bought), and Beat Saber has **Build with mods**.
+
+**Good to know**
+
+- Games from **Steam** and games that are not an Android app (for example Half-Life: Alyx) are still installed from the Mac.
+- **Saved games** are still backed up by AVP Play on the Mac when it reaches the headset – not by the app.
+- After a **new toolchain**, AVP Play says on the page *AVP Play Remote* that the app has to be built again. Then click **Install Again** there.
+- The app removes downloaded game files again once the game is installed.
+
 ## Reaching the Mac with the window closed
 
 On the Mac's **Remote Control** page (and in Settings) you find the menu bar switches. With *Keep running in the menu bar when the window is closed* on, AVP Play Remote can reach your Mac even when the AVP Play window is closed, and with *Open at login* also right after you sign in to your Mac (since AVP Play 1.5.7 on this page). See [App Settings](App-Settings#the-menu-bar).
@@ -55,11 +90,12 @@ On the Mac under **Remote Control**, *Remove* next to the headset. It can no lon
 
 ## Privacy
 
-AVP Play Remote **collects no data**. It has no account, no sign-in, no analytics and no advertising, and it talks to no server on the internet.
+AVP Play Remote **collects no data**. It has no account, no sign-in, no analytics and no advertising, and as a remote control it talks to no server on the internet.
 
 - It looks for Macs with AVP Play on your **local network** (Bonjour, `_avpplay._tcp`) and connects only to the Macs you paired (TCP ports 47811 and 47812).
 - The connection is **encrypted** (TLS) with a key made during pairing that only your Vision Pro and your Mac know. It is kept in the keychain on both.
 - What it shows – your games, jobs and settings – comes from your own Mac and stays on your devices. Pictures of games are kept in the app's cache on the Vision Pro.
+- **Only with "This Headset (without a Mac)":** the app then talks to **Meta** itself (to check ownership and download your games) and to **Apple** (for the certificate, app identifier and profile of the games). Your Meta sign-in and your team key are kept in the app on the headset for that and are sent to Meta and Apple respectively, nowhere else. Ratings and notes come from AVP Play's catalogue; only the games' IDs go there.
 - The links to the download page and to this wiki open in Safari.
 
 ## Help
