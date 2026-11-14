@@ -35,7 +35,7 @@ After that the app connects by itself every time you open it – to the Mac you 
 
 | Tab | |
 |---|---|
-| **Games** | all games with their cover and state, with the same filters as on the Mac. A game's page has *Install*, *Update* and *Download Only*, and below them the options of the Mac: favourite, your own filters, version, toolchain, saved games, optional content, DLC sync, feedback and the store page |
+| **Games** | all games with their cover and state, with the same filters as on the Mac. A game's page has *Install*, *Update* and *Download Only*, and below them the options of the Mac: favourite, your own filters, version, toolchain, saved games, optional content, mods (for [Skyrim VR](Skyrim-VR-on-the-Vision-Pro), from AVP Play 1.10.17), DLC sync, feedback and the store page |
 | **Updates** | games with a newer build, and *Update All* |
 | **Jobs** | every job; tap one for its steps, progress bars, what went wrong and its log. *Cancel* asks first. *Clear* takes finished or stopped jobs off the list |
 | **Setup**, **Settings** | the same as on the Mac. Signing in to Meta or Steam and choosing folders still happens on the Mac |
@@ -75,7 +75,7 @@ After that you install games as usual under **Games**. Some games have **Optiona
 
 **Good to know**
 
-- Games from **Steam** and games that are not an Android app (for example Half-Life: Alyx) are still installed from the Mac.
+- Games from **Steam** and games that are not an Android app (for example Half-Life: Alyx or Skyrim VR) are still installed from the Mac – or from the headset while the Remote is connected to the Mac.
 - **Saved games** are still backed up by AVP Play on the Mac when it reaches the headset – not by the app.
 - After a **new toolchain**, AVP Play says on the page *AVP Play Remote* that the app has to be built again. Then click **Install Again** there.
 - The app removes downloaded game files again once the game is installed.

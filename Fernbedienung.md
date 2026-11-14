@@ -35,7 +35,7 @@ Danach verbindet sich die App bei jedem Öffnen von selbst – mit dem zuletzt b
 
 | Tab | |
 |---|---|
-| **Spiele** | alle Spiele mit Bild und Stand, mit denselben Filtern wie auf dem Mac. Die Seite eines Spiels hat *Installieren*, *Aktualisieren* und *Nur herunterladen*, darunter die Optionen des Macs: Favorit, eigene Filter, Fassung, Toolchain, Spielstände, wählbare Inhalte, DLC-Abgleich, Rückmeldung und die Store-Seite |
+| **Spiele** | alle Spiele mit Bild und Stand, mit denselben Filtern wie auf dem Mac. Die Seite eines Spiels hat *Installieren*, *Aktualisieren* und *Nur herunterladen*, darunter die Optionen des Macs: Favorit, eigene Filter, Fassung, Toolchain, Spielstände, wählbare Inhalte, Mods (bei [Skyrim VR](Skyrim-VR-auf-der-Vision-Pro), ab AVP Play 1.10.17), DLC-Abgleich, Rückmeldung und die Store-Seite |
 | **Updates** | Spiele mit einem neueren Bau, und *Alle aktualisieren* |
 | **Aufträge** | jeder Auftrag; antippen zeigt Schritte, Fortschrittsbalken, woran es lag und den Verlauf. *Abbrechen* fragt vorher nach. *Leeren* nimmt abgeschlossene oder angehaltene Aufträge aus der Liste |
 | **Einrichtung**, **Einstellungen** | wie auf dem Mac. Die Anmeldung bei Meta oder Steam und die Wahl von Ordnern passieren weiterhin auf dem Mac |
@@ -75,7 +75,7 @@ Danach installierst du Spiele wie gewohnt über **Spiele**. Bei manchen Spielen 
 
 **Gut zu wissen**
 
-- Spiele aus **Steam** und Spiele, die keine Android-App sind (zum Beispiel Half-Life: Alyx), installierst du weiterhin vom Mac.
+- Spiele aus **Steam** und Spiele, die keine Android-App sind (zum Beispiel Half-Life: Alyx oder Skyrim VR), installierst du weiterhin vom Mac – oder von der Brille aus, während die Fernbedienung mit dem Mac verbunden ist.
 - **Spielstände** sichert weiterhin AVP Play auf dem Mac, wenn er die Brille erreicht – nicht die App.
 - Nach einer **neuen Toolchain** sagt AVP Play auf der Seite *AVP Play Remote*, dass die App neu gebaut werden muss. Dann dort **Erneut installieren**.
 - Geladene Spieldateien entfernt die App wieder, sobald das Spiel installiert ist.
