@@ -4,7 +4,7 @@
 
 Seit AVP Play 1.10.17 kannst du **The Elder Scrolls V: Skyrim VR** auf der Vision Pro spielen – das ganze Spiel läuft auf der Brille selbst, ohne Streaming von einem PC.
 
-Möglich macht das das Projekt [Skyrim VR on Apple Vision Pro](https://github.com/gseddon/Skyrim-VR-Vision-Pro) von gseddon. AVP Play lädt dieses Projekt beim Installieren und kümmert sich um den Rest: die Spieldateien aus deinem Steam-Kauf, Mods, Sprachen und die Installation.
+Möglich macht das das Projekt [Skyrim VR on Apple Vision Pro](https://github.com/gseddon/Skyrim-VR-Vision-Pro) von gseddon. AVP Play lädt dieses Projekt, sobald du die Seite des Spiels öffnest (ein paar Megabyte), und kümmert sich um den Rest: die Spieldateien aus deinem Steam-Kauf, Mods, Sprachen und die Installation.
 
 ## Was du brauchst
 
