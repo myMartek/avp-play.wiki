@@ -8,7 +8,7 @@ Möglich macht das die Portierung [vivecraft-visionos](https://github.com/rebela
 
 Dieses Spiel ist anders als die anderen: Es kommt weder aus dem Meta-Store noch von Steam, und es wird nicht fertig geladen. **AVP Play baut die Spielteile auf deinem Mac** – aus dem, was Mojangs eigene Server ausliefern. Vom Spiel selbst gibt dieses Projekt nichts weiter.
 
-> **Neu und noch wenig erprobt.** Gespielt wurde auf einer Vision Pro mit M5: zuerst mit den Spielteilen aus dem Release 1.0.3 der Portierung, dann mit Spielteilen, die AVP Play auf einem Mac gebaut und über die App installiert hat – bis in eine Welt, mit Ton, mit dem Kreativ-Inventar. Wenn etwas nicht klappt: [bitte melden](https://github.com/myMartek/avp-play/issues).
+> **Neu und noch wenig erprobt.** Gespielt wurde auf einer Vision Pro mit M5: zuerst mit den Spielteilen aus dem Release 1.0.3 der Portierung, dann mit Spielteilen, die AVP Play auf einem Mac gebaut und über die App installiert hat – bis in eine Welt, mit Ton, mit dem Kreativ-Inventar und mit **Quit Game**, das die App schließt. Wenn etwas nicht klappt: [bitte melden](https://github.com/myMartek/avp-play/issues).
 
 ## Was du brauchst
 
@@ -113,7 +113,6 @@ Deine **Welten**, deine **Einstellungen** und deine **Anmeldung** liegen in der 
 
 ## Grenzen
 
-- Dass **Quit Game** die App schließt, ist neu in AVP Play 1.10.17 und noch nicht auf einer Brille ausprobiert.
 - Das Startfenster von Minecraft gibt es nur auf Englisch.
 - Welten sichert AVP Play nicht.
 - Minecraft ist eine Marke von Microsoft/Mojang. Dieses Projekt gehört weder zu Microsoft noch zu Mojang Studios oder zum Vivecraft-Projekt.
