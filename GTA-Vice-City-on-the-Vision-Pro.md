@@ -11,7 +11,7 @@ The project [reVC for visionOS](https://github.com/LowRiderXR/revc-visionos-app)
 - **GTA Vice City bought on Steam** – the classic Windows version (Steam app 12110). It was sold on Steam until 2019; if you bought it then, or as part of a GTA bundle, it is in your library. The *Definitive Edition* does **not** work. Nothing of the game is distributed – everything comes from your own purchase.
 - The **Steam sign-in** under [Setup](Setup#5-sign-in-to-steam-optional).
 - A **game controller** (Xbox or PlayStation). There is no hand control.
-- An Apple developer account. A **free one works** too, but then the game has to be installed again every 7 days.
+- An Apple developer account. A **free one should do** too (not tried yet); then the game has to be installed again every 7 days.
 - **Space:** about 2 GB on the Mac (plus about 0.6 GB for the build), about 1.6 GB on the Vision Pro.
 - It was tested on a **Vision Pro with M5**.
 
