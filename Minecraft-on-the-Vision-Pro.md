@@ -25,7 +25,7 @@ This game is different from the others: it comes neither from the Meta Store nor
 2. At the top of the page there are two boxes: **You need Minecraft: Java Edition** and **Built on This Mac**. They say once more what is about to happen.
 3. Click **Install**.
 
-The first install takes **about 50 minutes** (45 to 60). You can watch under [Jobs](Jobs).
+The first install takes **about 50 minutes** (45 to 60). If the Mac does other big work at the same time (a second build, say), it takes longer; in one test it was 89 minutes. You can watch under [Jobs](Jobs).
 
 You want to get the long part done without the Vision Pro at hand? Then use **Build Parts Only**. It only builds the game's parts; the install comes later.
 
