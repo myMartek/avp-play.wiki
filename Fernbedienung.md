@@ -35,7 +35,7 @@ Danach verbindet sich die App bei jedem Öffnen von selbst – mit dem zuletzt b
 
 | Tab | |
 |---|---|
-| **Spiele** | alle Spiele mit Bild und Stand, mit denselben Filtern wie auf dem Mac. Die Seite eines Spiels hat *Installieren*, *Aktualisieren* und *Nur herunterladen*, darunter die Optionen des Macs: Favorit, eigene Filter, Fassung, Toolchain, Spielstände, wählbare Inhalte, Mods (bei [Skyrim VR](Skyrim-VR-auf-der-Vision-Pro), ab AVP Play 1.10.17), DLC-Abgleich, Rückmeldung und die Store-Seite |
+| **Spiele** | alle Spiele mit Bild und Stand, mit denselben Filtern wie auf dem Mac. Die Seite eines Spiels hat *Installieren*, *Aktualisieren* und *Nur herunterladen*, darunter die Optionen des Macs: Favorit, eigene Filter, Fassung, Toolchain, Spielstände, wählbare Inhalte, Mods (bei [Skyrim VR](Skyrim-VR-auf-der-Vision-Pro), ab AVP Play 1.10.17), DLC-Abgleich, Rückmeldung und die Store-Seite. Bei [Minecraft](Minecraft-auf-der-Vision-Pro) heißt *Nur herunterladen* dort *Nur Spielteile bauen* |
 | **Updates** | Spiele mit einem neueren Bau, und *Alle aktualisieren* |
 | **Aufträge** | jeder Auftrag; antippen zeigt Schritte, Fortschrittsbalken, woran es lag und den Verlauf. *Abbrechen* fragt vorher nach. *Leeren* nimmt abgeschlossene oder angehaltene Aufträge aus der Liste |
 | **Einrichtung**, **Einstellungen** | wie auf dem Mac. Die Anmeldung bei Meta oder Steam und die Wahl von Ordnern passieren weiterhin auf dem Mac |
@@ -79,6 +79,35 @@ Danach installierst du Spiele wie gewohnt über **Spiele**. Bei manchen Spielen 
 - **Spielstände** sichert weiterhin AVP Play auf dem Mac, wenn er die Brille erreicht – nicht die App.
 - Nach einer **neuen Toolchain** sagt AVP Play auf der Seite *AVP Play Remote*, dass die App neu gebaut werden muss. Dann dort **Erneut installieren**.
 - Geladene Spieldateien entfernt die App wieder, sobald das Spiel installiert ist.
+- **Minecraft** kann die Brille nicht selbst bauen. Sie kann es aber installieren, wenn der Mac die Spielteile mitgegeben hat – siehe den nächsten Abschnitt.
+
+### Ein auf dem Mac gebautes Spiel mitgeben (Minecraft)
+
+> **Experimentell und auf einer Brille noch nicht ausprobiert.** Das Zusammensetzen, Signieren und Packen der App wurde bisher nur auf einem Mac durchgespielt.
+
+[Minecraft](Minecraft-auf-der-Vision-Pro) wird nicht fertig geladen: AVP Play baut seine Spielteile auf dem Mac. Das kann die Brille nie. Sie kann das Spiel aber allein installieren, wenn der Mac die fertigen Spielteile einmal mitgibt.
+
+Du brauchst dafür AVP Play ab 1.10.17 und die neueste AVP Play Remote: nach dem Update von AVP Play auf der Seite *AVP Play Remote* auf **Aktualisieren** klicken.
+
+**Am Mac**
+
+1. Minecraft einmal am Mac installieren – oder auf seiner Seite **Nur Spielteile bauen** wählen.
+2. Die Seite **AVP Play Remote** öffnen. Im Kasten **Spiele ohne Mac installieren (experimentell)** gibt es den Abschnitt **Spiele, die auf diesem Mac gebaut werden**.
+3. Dort **Auch die Spielteile von Minecraft: Java Edition (Vivecraft) mitgeben** einschalten. AVP Play nennt die Größe (mehrere hundert Megabyte) und fragt, ob so viel auf die Vision Pro kopiert werden darf. Mit **Mitgeben** bestätigen. Ohne dieses Ja wird von den Spielteilen nichts kopiert.
+4. Auf **Jetzt übergeben** klicken.
+
+**Auf der Vision Pro**
+
+1. In AVP Play Remote oben im Menü **Diese Brille (ohne Mac, experimentell)** wählen und unter **Spiele** Minecraft öffnen.
+2. Im Abschnitt **Wird auf dem Mac gebaut** steht bei **Spielteile**, ob sie da sind: *auf dieser Brille*, *auf dem Mac gebaut, noch nicht hier* oder *noch nicht gebaut – das kann nur ein Mac*. Fehlt etwas, sagt die Seite, was am Mac zu tun ist.
+3. Sind die Spielteile da, auf **Installieren** tippen. Die Brille setzt die App zusammen, signiert sie und installiert sie – ohne Download. Die Seite nennt, wie viel freier Speicher dafür kurz gebraucht wird (ein paar Gigabyte).
+
+**Gut zu wissen**
+
+- Die Spielteile bleiben nach der Installation auf der Brille, damit ein Update dort gebaut werden kann. **Spielteile von dieser Brille entfernen** gibt den Platz frei; das installierte Spiel bleibt.
+- Solange die Spielteile auf der Brille liegen, kopiert der Mac sie nicht noch einmal.
+- Einer älteren AVP Play Remote gibt der Mac von solchen Spielen nichts mit; der Auftrag sagt es dann. Installiere die neueste Remote, öffne sie einmal und übergib erneut.
+- Nach seinem Microsoft-Konto fragt das Spiel beim ersten Start selbst. Weder AVP Play noch die Remote melden sich bei Microsoft an.
 
 ## Den Mac bei geschlossenem Fenster erreichen
 

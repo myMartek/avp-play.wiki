@@ -41,6 +41,8 @@ Diese Spiele laufen nicht als Quest-Spiel, sondern über eigene Wege:
 
 Auf der Seite des Spiels steht unter **Diese Dateien stellst du selbst bereit**, was fehlt. **Von Steam laden** holt es.
 
+**Minecraft: Java Edition** (seit AVP Play 1.10.17) kommt weder aus dem Meta-Store noch von Steam: AVP Play baut seine Spielteile auf deinem Mac. Alles dazu: [[Minecraft|Minecraft-auf-der-Vision-Pro]].
+
 ## Steam Workshop für Half-Life: Alyx
 
 Der Steam Workshop ist eine Sammlung von Karten, Waffen und anderen Zusätzen, die Spieler für Half-Life: Alyx gebaut haben. Seit AVP Play 1.10.8 kannst du sie auf deine Vision Pro bringen.
