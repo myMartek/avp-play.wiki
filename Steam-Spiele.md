@@ -29,7 +29,7 @@ Solche Spiele sind meist **Ungetestet**. Probieren lohnt sich – aber jedes gep
 
 Hast du **Walkabout Mini Golf** oder **Moss** bei Steam gekauft, wähle auf der Seite des Spiels **Gekauft bei: Steam**. Die Steam-Fassung ist eine eigene App mit eigenen Spielständen.
 
-## Half-Life: Alyx, Doom 3, Counter-Strike, Portal, Half-Life 2, Skyrim VR
+## Half-Life: Alyx, Doom 3, Counter-Strike, Portal, Half-Life 2, Skyrim VR, GTA Vice City
 
 Diese Spiele laufen nicht als Quest-Spiel, sondern über eigene Wege:
 
@@ -38,6 +38,7 @@ Diese Spiele laufen nicht als Quest-Spiel, sondern über eigene Wege:
 - **Portal** – die Spieldateien aus deinem Steam-Kauf von Portal (etwa 5,7 GB, oder der Ordner einer Portal-Installation mit `portal`, `hl2` und `platform`), gespielt über SourceVR, eine freie Source-Engine für Headsets. Beim ersten Start fragt der Assistent des Spiels nach Waffenhand und Komfort-Einstellungen. AVP Play setzt einmalig zwei Dinge: ein stehendes Bild hinter dem Hauptmenü statt der Kamerafahrt und Portal-Rekursionstiefe 1 (Tiefe 2 halbiert die Bildrate, wenn du im Portal stehst); beides lässt sich in den VR-Einstellungen des Spiels ändern. Menüs und Untertitel folgen der Sprache, die du im Startfenster des Spiels wählst. Stimmen auf **Deutsch, Französisch, Spanisch oder Russisch** sind ein Sprachdownload: auf der Seite des Spiels die Sprache anhaken (86–147 MB, aus deinem eigenen Steam-Konto, das Portal besitzen muss). Blieb die Installation bei der Prüfung der Spieldateien (hl2) stehen: auf AVP Play 1.10.7 aktualisieren.
 - **Half-Life 2** (seit AVP Play 1.10.9) – die Ordner `hl2` und `platform` aus deinem Steam-Kauf von Half-Life 2 (etwa 5 GB, oder der Ordner einer Half-Life-2-Installation, der beide enthält), gespielt über SourceVR wie Portal. Beim ersten Start fragt der Assistent des Spiels nach Waffenhand und Komfort-Einstellungen. Menüs und Untertitel folgen der Sprache, die du im Startfenster des Spiels wählst. Stimmen auf **Deutsch, Französisch, Spanisch, Russisch, Italienisch oder Koreanisch** sind ein Sprachdownload: auf der Seite des Spiels die Sprache anhaken (je etwa 770 MB, aus deinem eigenen Steam-Konto, das Half-Life 2 besitzen muss).
 - **Skyrim VR** (seit AVP Play 1.10.17) – die Windows-Fassung aus deinem Steam-Kauf (etwa 15 GB). Ihr Programm wird auf deinem Mac für Apples Chips übersetzt und läuft dann auf der Brille selbst. Mit Mods und Sprachen zum Auswählen; braucht ein bezahltes Apple-Entwicklerkonto. Alles dazu: [[Skyrim VR|Skyrim-VR-auf-der-Vision-Pro]].
+- **GTA Vice City** (seit AVP Play 1.10.17) – die klassische Windows-Fassung aus deinem Steam-Kauf (etwa 1,3 GB). Sie läuft auf der Brille über reVC, einen Nachbau der Spiel-Engine; gespielt wird mit einem Controller. Alles dazu: [[GTA Vice City|GTA-Vice-City-auf-der-Vision-Pro]].
 
 Auf der Seite des Spiels steht unter **Diese Dateien stellst du selbst bereit**, was fehlt. **Von Steam laden** holt es.
 
