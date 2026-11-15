@@ -8,7 +8,7 @@ Möglich macht das die Portierung [vivecraft-visionos](https://github.com/rebela
 
 Dieses Spiel ist anders als die anderen: Es kommt weder aus dem Meta-Store noch von Steam, und es wird nicht fertig geladen. **AVP Play baut die Spielteile auf deinem Mac** – aus dem, was Mojangs eigene Server ausliefern. Vom Spiel selbst gibt dieses Projekt nichts weiter.
 
-> **Neu und noch wenig erprobt.** Gespielt wurde auf einer Vision Pro mit M5, mit den Spielteilen aus dem Release 1.0.3 der Portierung. Die Spielteile, die der Bau auf dem eigenen Mac erzeugt, sind bei uns gebaut, aber noch nicht auf einer Brille gespielt worden. Auch eine ganze Installation über die App haben wir noch nicht bis zum Ende gesehen. Wenn etwas nicht klappt: [bitte melden](https://github.com/myMartek/avp-play/issues).
+> **Neu und noch wenig erprobt.** Gespielt wurde auf einer Vision Pro mit M5: zuerst mit den Spielteilen aus dem Release 1.0.3 der Portierung, dann mit Spielteilen, die AVP Play auf einem Mac gebaut und über die App installiert hat – bis in eine Welt, mit Ton, mit dem Kreativ-Inventar. Wenn etwas nicht klappt: [bitte melden](https://github.com/myMartek/avp-play/issues).
 
 ## Was du brauchst
 
@@ -31,17 +31,20 @@ Du willst den langen Teil schon erledigen, ohne die Vision Pro zur Hand zu haben
 
 ## Was in den 50 Minuten passiert
 
-Der lange Teil steckt im Auftrag im Schritt **Dateien laden**. Darunter zählt die App mit: „Schritt 3 von 20“ und so weiter.
+Der lange Teil steckt im Auftrag im Schritt **Dateien laden**. Darunter zeigt die App jeden der 20 Schritte mit Namen („Schritt 3 von 20“ und so weiter), einen Balken, wo sich ein Schritt zählen lässt, und wie lange der Bau noch ungefähr dauert.
 
 - AVP Play holt das **Bauwerkzeug** von GitHub – genau den Stand, der im Kasten **Wird auf diesem Mac gebaut** genannt ist.
 - Das Bauwerkzeug **prüft deinen Mac**: Arbeitsspeicher, freier Platz, Xcode, Internet. Fehlt etwas, sagt der Auftrag, was – und es wird nichts gebaut.
 - Es lädt **Werkzeuge** für den Bau. Darunter ist Oracle GraalVM; Oracle gibt es unter seinen „GraalVM Free Terms and Conditions“ kostenlos ab. Auf deinem Mac wird dafür nichts dauerhaft installiert – alles liegt im Arbeitsordner des Baus.
 - Es lädt **Minecraft von Mojangs Servern** (bei uns etwa eine Viertelstunde).
-- **Zweimal öffnet sich ein Minecraft-Fenster** auf dem Mac, ohne Ton, zusammen etwa drei Minuten. Das gehört zum Bau. **Lass es offen und klicke nicht hinein** – es schließt sich von selbst. Bleib solange am Mac angemeldet.
+- **Zweimal läuft Minecraft kurz auf dem Mac**, zusammen etwa drei Minuten. Das gehört zum Bau. Es läuft im Hintergrund: Es erscheint kein Fenster, es gibt keinen Ton, und du kannst weiterarbeiten.
+- **Lass den Mac dabei eingeschaltet und entsperrt.** Solange sein Bildschirm gesperrt ist, kann Minecraft nicht laufen: Der Bau wartet dann an dieser Stelle und macht nach dem Entsperren von selbst weiter. AVP Play hält den Bildschirm wach, solange es baut. Falls doch einmal ein kleines Minecraft-Fenster erscheint, lass es offen – es schließt sich von selbst.
 - Dann wird das Spiel **für Apples Chips übersetzt** (bei uns noch einmal etwa eine Viertelstunde). Das braucht viel Arbeitsspeicher; der Mac kann dabei träge werden.
 - Zum Schluss baut AVP Play die App wie bei jedem anderen Spiel und installiert sie auf der Vision Pro. Danach wird nichts mehr auf die Brille kopiert: Die Dateien des Spiels stecken in seiner App.
 
 **Spätere Installationen** bauen die Spielteile nicht noch einmal. Auf der Seite des Spiels steht dann bei **Spielteile**, wann sie gebaut wurden. Der Arbeitsordner des Baus (etwa 7 GB) bleibt dafür auf dem Mac.
+
+**Bringt ein Update von AVP Play ein geändertes Bauwerkzeug**, wird nur ab dem ersten Schritt neu gebaut, den die Änderung betrifft, und die Downloads bleiben liegen. Betrifft sie nur die letzten Schritte, dauert das etwa 18 statt 50 Minuten.
 
 **Platz wieder freigeben:** **Von diesem Mac entfernen …** auf der Seite des Spiels löscht die Spielteile und den Arbeitsordner. Die App fragt vorher nach. Für das nächste Update müssen sie dann neu gebaut werden – so lange wie beim ersten Mal. Das Spiel auf der Vision Pro bleibt.
 
@@ -50,7 +53,7 @@ Der lange Teil steckt im Auftrag im Schritt **Dateien laden**. Darunter zählt d
 - **Der Auftrag sagt, in welchem Schritt** es stehen geblieben ist, und nennt eine Protokolldatei. Klicke unter **Aufträge** auf **Fortsetzen**: Der Bau macht mit den Schritten weiter, die noch nicht fertig sind. Fertige Schritte werden nicht wiederholt.
 - **„Dieser Mac kann die Spielteile noch nicht bauen“:** Dahinter steht, was fehlt – zum Beispiel zu wenig freier Platz, Xcode nicht fertig eingerichtet, der visionOS-Baustein fehlt oder ein Download-Server ist nicht erreichbar. Behebe das und starte die Installation noch einmal.
 - **Offline ist eingeschaltet:** Die Spielteile lassen sich nur mit Internet bauen. Schalte **Offline** in den [Einstellungen der App](Einstellungen-der-App) aus und versuche es noch einmal. Sind die Spielteile schon gebaut, geht die Installation auch offline.
-- **Du hast den Auftrag abgebrochen:** nicht schlimm. **Abbrechen** beendet auch das Minecraft-Fenster, und **Fortsetzen** macht später dort weiter.
+- **Du hast den Auftrag abgebrochen:** nicht schlimm. **Abbrechen** beendet auch ein gerade laufendes Minecraft auf dem Mac, und **Fortsetzen** macht später dort weiter.
 - **Es klappt auch beim zweiten Mal nicht:** [Lege ein Issue an](https://github.com/myMartek/avp-play/issues) und nenne den Schritt und die Meldung aus dem Auftrag. Wenn du die Protokolldatei mitschickst: Darin stehen Ordnernamen von deinem Mac, also auch dein Benutzername.
 
 ## Das erste Mal starten: Microsoft-Konto anmelden
@@ -86,6 +89,14 @@ Sobald das Bild des Spiels da ist, **schließt sich das Startfenster**.
 
 **Leistungsanzeige:** Halte **Create** und **Options** zusammen eine Sekunde gedrückt, um sie ein- oder auszublenden – wie bei den anderen Spielen.
 
+**Inventar:** Das **Dreieck am linken Controller** öffnet das Inventar, in einer Kreativ-Welt das Kreativ-Inventar.
+
+**Anzeige im Spiel:** Schnellleiste, Herzen und Fadenkreuz bleiben vor Blöcken, die dir ganz nah sind, statt dahinter zu verschwinden.
+
+**Kein Sitzmodus:** Die Spielart „Seated“ von Vivecraft gibt es auf der Vision Pro nicht. Sie wartet auf Tastatur und Maus und überhört die Controller – wer sie wählte, konnte nichts mehr tun. War sie in einem Profil schon gespeichert, stellt das Startfenster beim nächsten Start auf Stehen zurück.
+
+**Beenden:** **Quit Game** (auf Deutsch „Spiel beenden“) im Titelbildschirm von Minecraft schließt die App, so wie die Digital Crown die anderen Spiele beendet. Deine Welt ist dann schon gespeichert. Beim nächsten Öffnen über das Symbol beginnt Minecraft wieder im Startfenster.
+
 ## Deine Welten
 
 Deine **Welten**, deine **Einstellungen** und deine **Anmeldung** liegen in der Minecraft-App auf der Vision Pro – nicht auf dem Mac.
@@ -102,7 +113,7 @@ Deine **Welten**, deine **Einstellungen** und deine **Anmeldung** liegen in der 
 
 ## Grenzen
 
-- Die Spielteile aus dem Bau auf dem eigenen Mac sind noch nicht auf einer Brille gespielt worden (siehe oben).
+- Dass **Quit Game** die App schließt, ist neu in AVP Play 1.10.17 und noch nicht auf einer Brille ausprobiert.
 - Das Startfenster von Minecraft gibt es nur auf Englisch.
 - Welten sichert AVP Play nicht.
 - Minecraft ist eine Marke von Microsoft/Mojang. Dieses Projekt gehört weder zu Microsoft noch zu Mojang Studios oder zum Vivecraft-Projekt.

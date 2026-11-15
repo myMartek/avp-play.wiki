@@ -8,7 +8,7 @@ The port [vivecraft-visionos](https://github.com/rebelancap/vivecraft-visionos) 
 
 This game is different from the others: it comes neither from the Meta Store nor from Steam, and it is not downloaded ready-made. **AVP Play builds the game's parts on your Mac** – from what Mojang's own servers deliver. This project distributes nothing of the game itself.
 
-> **New and little tried so far.** The game was played on a Vision Pro with M5, with the game parts of the port's release 1.0.3. The parts that the build on your own Mac makes have been built by us, but not played on a headset yet. A whole install through the app has not been seen through to its end yet either. If something does not work: [please report it](https://github.com/myMartek/avp-play/issues).
+> **New and little tried so far.** The game was played on a Vision Pro with M5: first with the game parts of the port's release 1.0.3, then with parts that AVP Play built on a Mac and installed through the app – into a world, with sound, with the creative inventory. If something does not work: [please report it](https://github.com/myMartek/avp-play/issues).
 
 ## What you need
 
@@ -31,17 +31,20 @@ You want to get the long part done without the Vision Pro at hand? Then use **Bu
 
 ## What happens during the 50 minutes
 
-The long part is in the job's step **Download files**. Below it the app counts along: “Step 3 of 20” and so on.
+The long part is in the job's step **Download files**. Below it the app shows each of the 20 steps by name (“Step 3 of 20” and so on), a bar wherever a step can be counted, and about how long the build will still take.
 
 - AVP Play fetches the **builder** from GitHub – exactly the state named in the box **Built on This Mac**.
 - The builder **checks your Mac**: memory, free space, Xcode, internet. If something is missing, the job says what – and nothing is built.
 - It downloads **tools** for the build. One of them is Oracle GraalVM; Oracle provides it free of charge under its “GraalVM Free Terms and Conditions”. Nothing is installed on your Mac for good – everything stays in the build's working folder.
 - It downloads **Minecraft from Mojang's servers** (about a quarter of an hour for us).
-- **Twice, a Minecraft window opens** on the Mac, without sound, for about three minutes in all. That is part of the build. **Leave it open and do not click into it** – it closes by itself. Stay signed in at the Mac meanwhile.
+- **Twice, Minecraft runs on the Mac for a short while**, about three minutes in all. That is part of the build. It runs in the background: no window shows, there is no sound, and you can keep working.
+- **Leave the Mac switched on and unlocked meanwhile.** While its screen is locked, Minecraft cannot run: the build then waits at this point and goes on by itself after you unlock the Mac. AVP Play keeps the screen from going to sleep while it builds. Should a small Minecraft window appear after all, leave it open – it closes by itself.
 - Then the game is **translated for Apple's chips** (another quarter of an hour for us). This needs a lot of memory; the Mac can get sluggish.
 - At the end AVP Play builds the app as for every other game and installs it on the Vision Pro. Nothing is copied to the headset after that: the game's files are inside its app.
 
 **Later installs** do not build the parts again. The game's page then says next to **Game parts** when they were built. The build's working folder (about 7 GB) stays on the Mac for that.
+
+**When an update of AVP Play brings a changed build tool**, only the steps from the first one the change touches are built again, and the downloads are kept. If it only touches the last steps, that takes about 18 minutes instead of 50.
 
 **Freeing the space again:** **Remove from This Mac …** on the game's page deletes the game's parts and the working folder. The app asks first. For the next update they then have to be built again – which takes as long as the first time. The game on the Vision Pro stays.
 
@@ -50,7 +53,7 @@ The long part is in the job's step **Download files**. Below it the app counts a
 - **The job says in which step** it stopped and names a log file. Under **Jobs**, click **Resume**: the build continues with the steps that are not finished. Finished steps are not repeated.
 - **“This Mac cannot build the game's parts yet”:** what follows says what is missing – for example too little free space, Xcode not set up completely, the visionOS component missing, or a download server that cannot be reached. Fix that and start the install again.
 - **Offline is switched on:** the game's parts can only be built with internet. Switch **Offline** off in the [App settings](App-Settings) and try again. Once the parts are built, installing works offline too.
-- **You cancelled the job:** no harm done. **Cancel** also ends the Minecraft window, and **Resume** continues from there later.
+- **You cancelled the job:** no harm done. **Cancel** also ends a Minecraft that is running on the Mac at that moment, and **Resume** continues from there later.
 - **It fails the second time too:** [open an issue](https://github.com/myMartek/avp-play/issues) and name the step and the message from the job. If you send the log file along: it holds folder names from your Mac, and so your user name.
 
 ## The first start: signing in with your Microsoft account
@@ -86,6 +89,14 @@ As soon as the game's picture is up, **the start window closes**.
 
 **Performance panel:** hold **Create** and **Options** together for a second to show or hide it – as in the other games.
 
+**Inventory:** the **triangle on the left controller** opens the inventory, in a creative world the creative inventory.
+
+**The game's display:** hotbar, hearts and crosshair stay in front of blocks that are very close to you instead of disappearing behind them.
+
+**No seated mode:** Vivecraft's “Seated” play mode is not there on the Vision Pro. It waits for a keyboard and a mouse and ignores the controllers – whoever chose it could do nothing any more. If a profile already has it stored, the start window puts it back to standing at the next start.
+
+**Quitting:** **Quit Game** on Minecraft's title screen closes the app, as the Digital Crown ends the other games. Your world has been saved by then. The next time you open it from its icon, Minecraft begins at the start window again.
+
 ## Your worlds
 
 Your **worlds**, your **settings** and your **sign-in** are kept in the Minecraft app on the Vision Pro – not on the Mac.
@@ -102,7 +113,7 @@ Your **worlds**, your **settings** and your **sign-in** are kept in the Minecraf
 
 ## Limits
 
-- The game parts from the build on your own Mac have not been played on a headset yet (see above).
+- That **Quit Game** closes the app is new in AVP Play 1.10.17 and has not been tried on a headset yet.
 - Minecraft's start window is in English only.
 - AVP Play does not back up worlds.
 - Minecraft is a trademark of Microsoft/Mojang. This project is not affiliated with Microsoft, Mojang Studios or the Vivecraft project.
