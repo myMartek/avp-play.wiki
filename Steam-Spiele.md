@@ -29,7 +29,7 @@ Solche Spiele sind meist **Ungetestet**. Probieren lohnt sich – aber jedes gep
 
 Hast du **Walkabout Mini Golf** oder **Moss** bei Steam gekauft, wähle auf der Seite des Spiels **Gekauft bei: Steam**. Die Steam-Fassung ist eine eigene App mit eigenen Spielständen.
 
-## Half-Life: Alyx, Doom 3, Counter-Strike, Portal, Half-Life 2, Skyrim VR, GTA Vice City
+## Half-Life: Alyx, Doom 3, Counter-Strike, Portal, Half-Life 2, Skyrim VR, GTA Vice City, Jedi Outcast, Jedi Academy
 
 Diese Spiele laufen nicht als Quest-Spiel, sondern über eigene Wege:
 
@@ -39,8 +39,9 @@ Diese Spiele laufen nicht als Quest-Spiel, sondern über eigene Wege:
 - **Half-Life 2** (seit AVP Play 1.10.9) – die Ordner `hl2` und `platform` aus deinem Steam-Kauf von Half-Life 2 (etwa 5 GB, oder der Ordner einer Half-Life-2-Installation, der beide enthält), gespielt über SourceVR wie Portal. Beim ersten Start fragt der Assistent des Spiels nach Waffenhand und Komfort-Einstellungen. Menüs und Untertitel folgen der Sprache, die du im Startfenster des Spiels wählst. Stimmen auf **Deutsch, Französisch, Spanisch, Russisch, Italienisch oder Koreanisch** sind ein Sprachdownload: auf der Seite des Spiels die Sprache anhaken (je etwa 770 MB, aus deinem eigenen Steam-Konto, das Half-Life 2 besitzen muss).
 - **Skyrim VR** (seit AVP Play 1.10.17) – die Windows-Fassung aus deinem Steam-Kauf (etwa 15 GB). Ihr Programm wird auf deinem Mac für Apples Chips übersetzt und läuft dann auf der Brille selbst. Mit Mods und Sprachen zum Auswählen; braucht ein bezahltes Apple-Entwicklerkonto. Alles dazu: [[Skyrim VR|Skyrim-VR-auf-der-Vision-Pro]].
 - **GTA Vice City** (seit AVP Play 1.10.17) – die klassische Windows-Fassung aus deinem Steam-Kauf (etwa 1,3 GB). Sie läuft auf der Brille über reVC, einen Nachbau der Spiel-Engine; gespielt wird mit einem Controller. Alles dazu: [[GTA Vice City|GTA-Vice-City-auf-der-Vision-Pro]].
+- **Jedi Outcast** und **Jedi Academy** (seit AVP Play 1.10.18) – die Spieldateien aus deinem Steam-Kauf (etwa 0,7 und 1,3 GB). Sie laufen auf der Brille über JKXR, die quelloffene VR-Engine von Team Beef; gespielt wird mit PS-VR2-Sense-Controllern. Jedes Spiel ist eine eigene App. Alles dazu: [[Jedi Outcast und Jedi Academy|Jedi-Outcast-und-Jedi-Academy]].
 
-Auf der Seite des Spiels steht unter **Diese Dateien stellst du selbst bereit**, was fehlt. **Von Steam laden** holt es.
+Seit AVP Play 1.10.18 installieren sich diese Spiele wie Spiele aus dem Meta-Store: **Installieren** lädt zuerst, was fehlt, aus deinem Steam-Konto und baut und installiert dann; **Nur herunterladen** steht darunter. Die Spielseite sagt, woher die Dateien kommen und wie viel noch zu laden ist. (Bis 1.10.17 stand dort ein Kasten **Diese Dateien stellst du selbst bereit** mit **Von Steam laden**.)
 
 **Minecraft: Java Edition** (seit AVP Play 1.10.17) kommt weder aus dem Meta-Store noch von Steam: AVP Play baut seine Spielteile auf deinem Mac. Alles dazu: [[Minecraft|Minecraft-auf-der-Vision-Pro]].
 

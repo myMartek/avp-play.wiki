@@ -29,7 +29,7 @@ Such games are usually **Untested**. They are worth a try – but every verified
 
 If you bought **Walkabout Mini Golf** or **Moss** on Steam, choose **Purchased from: Steam** on the game's page. The Steam version is a separate app with its own saved games.
 
-## Half-Life: Alyx, Doom 3, Counter-Strike, Portal, Half-Life 2, Skyrim VR, GTA Vice City
+## Half-Life: Alyx, Doom 3, Counter-Strike, Portal, Half-Life 2, Skyrim VR, GTA Vice City, Jedi Outcast, Jedi Academy
 
 These games don't run as Quest games but through their own routes:
 
@@ -39,8 +39,9 @@ These games don't run as Quest games but through their own routes:
 - **Half-Life 2** (since AVP Play 1.10.9) – the folders `hl2` and `platform` from your Steam purchase of Half-Life 2 (about 5 GB, or the folder of a Half-Life 2 installation that holds both), played through SourceVR like Portal. On the first start the game's own wizard asks for your gun hand and comfort settings. Menus and subtitles follow the language you choose in the game's start window. Voices in **German, French, Spanish, Russian, Italian or Korean** are a language download: tick the language on the game's page (about 770 MB each, from your own Steam account, which must own Half-Life 2).
 - **Skyrim VR** (since AVP Play 1.10.17) – the Windows version from your Steam purchase (about 15 GB). Its program is translated for Apple's chips on your Mac and then runs on the headset itself. With mods and languages to choose from; needs a paid Apple developer account. All about it: [[Skyrim VR|Skyrim-VR-on-the-Vision-Pro]].
 - **GTA Vice City** (since AVP Play 1.10.17) – the classic Windows version from your Steam purchase (about 1.3 GB). It runs on the headset through reVC, a rebuilt version of the game's engine; you play with a game controller. All about it: [[GTA Vice City|GTA-Vice-City-on-the-Vision-Pro]].
+- **Jedi Outcast** and **Jedi Academy** (since AVP Play 1.10.18) – the game files from your Steam purchase (about 0.7 and 1.3 GB). They run on the headset through JKXR, Team Beef's open-source VR engine; you play with PS VR2 Sense controllers. One app per game. All about it: [[Jedi Outcast and Jedi Academy|Jedi-Outcast-and-Jedi-Academy]].
 
-On the game's page, **You Provide These Files Yourself** lists what is missing. **Download from Steam** fetches it.
+Since AVP Play 1.10.18 these games install like Meta Store games: **Install** downloads what is missing from your Steam account first, then builds and installs; **Download Only** sits beneath it. The game's page says where the files come from and how much is still to download. (Up to 1.10.17 the page had a box **You Provide These Files Yourself** with **Download from Steam**.)
 
 **Minecraft: Java Edition** (since AVP Play 1.10.17) comes neither from the Meta Store nor from Steam: AVP Play builds its parts on your Mac. All about it: [[Minecraft|Minecraft-on-the-Vision-Pro]].
 
