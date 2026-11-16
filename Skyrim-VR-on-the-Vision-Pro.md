@@ -50,7 +50,7 @@ Switching mods on or off is an update: install the game again afterwards. Your s
 
 The game has no menu of its own for the language. You choose it like this:
 
-- **Texts:** German, French, Italian, Spanish, Polish and Russian are already in the game data. The game takes the **Game language** from the [app settings](App-Settings). You can also change it on the headset: in the start window under **Settings › Game settings › Game language**.
+- **Texts:** German, French, Italian, Spanish, Polish and Russian are already in the game data. The game takes the **Game language** from the [app settings](App-Settings). You can also change it on the headset: in the start window under **Settings › Language & graphics › Game language**.
 - **Voices** are a download of their own. On the game's page, tick your language under **Optional Content** and install again (about 2 GB each). Without this download you hear English voices with the texts of your language.
 - **Japanese and Chinese (traditional)** exist only with their download. Chinese has no voices of its own; the voices stay English.
 
@@ -60,8 +60,9 @@ If you untick a language again, AVP Play frees its space on the Vision Pro with 
 
 The game first opens a **start window** with **Start** and **Settings**.
 
-- **Settings › Picture:** resolution, frame rate, foveated rendering (the edge of the picture is drawn with less effort) and more.
-- **Settings › Game settings:** language, graphics quality, turning, walking or teleporting and more of the game's own settings.
+- **Settings** open as a window of pages, with the explanation of each setting on the right (see [On the Vision Pro](On-the-Vision-Pro)). On top, **Presets** set the whole picture: *Quality* (base resolution 3584, the whole picture, highest display quality), *Vision Pro M5* (the start settings: 3072 at 75 % with MetalFX) and *Performance* (2560 at 75 % with MetalFX), plus presets of your own.
+- **Picture:** base resolution, resolution, upscaling, foveated rendering (the edge of the picture is drawn with less effort), unseen edge, display quality and picture filter. **Frame rate:** frame rate and smoothness.
+- **Language & graphics**, **Turning & movement** and a page for each group of the game's own options (controls, comfort, body, interface, teleport).
 - **Performance panel:** hold **Create** and **Options** together for a second to show or hide it.
 
 With the mod set “Hands, body and menus”:

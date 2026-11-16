@@ -22,7 +22,7 @@ Wenn du ein Spiel öffnest, erscheint zuerst ein Fenster mit dem Bild und dem Na
 
 **Spiel beenden:** Drück die **Digital Crown**. Das Spiel beendet sich kurz darauf von selbst. Beim nächsten Öffnen startet es neu – es gibt kein Pausieren und Weitermachen im Hintergrund.
 
-**Den Raum einblenden (Progressive Immersion, seit AVP Play 1.10.15):** In den Einstellungen des Spiels gibt es den Kasten **Progressiv (Digital Crown)**. Schalte dort **Progressive Immersion** ein und starte das Spiel. Wenn du jetzt die Digital Crown **drehst**, zieht sich das Spiel in ein Fenster über deinem Raum zusammen. Bei 0 % siehst du nur noch den Raum, und der Ton blendet aus. Drehst du zurück, kommt beides wieder. Danach bittet dich ein Hinweis, die Finger kurz zusammenzutippen – dann reagieren die Controller wieder. Der Schalter ist für jedes Spiel einzeln und steht am Anfang auf Aus. Bei Mixed-Reality-Spielen gibt es ihn nicht, dort siehst du den Raum ohnehin.
+**Den Raum einblenden (Progressive Immersion, seit AVP Play 1.10.15):** In den Einstellungen des Spiels, auf der Seite **Immersion & Hände**, schalte **Progressive Immersion** ein und starte das Spiel. Wenn du jetzt die Digital Crown **drehst**, zieht sich das Spiel in ein Fenster über deinem Raum zusammen. Bei 0 % siehst du nur noch den Raum, und der Ton blendet aus. Drehst du zurück, kommt beides wieder. Danach bittet dich ein Hinweis, die Finger kurz zusammenzutippen – dann reagieren die Controller wieder. Der Schalter ist für jedes Spiel einzeln und steht am Anfang auf Aus. Bei Mixed-Reality-Spielen gibt es ihn nicht, dort siehst du den Raum ohnehin.
 
 **Einstellungen ändern:** Die meisten Einstellungen gelten ab dem nächsten Start. Also: Spiel beenden, öffnen, **Einstellungen** ändern, **Starten**.
 
@@ -30,83 +30,61 @@ Wenn du ein Spiel öffnest, erscheint zuerst ein Fenster mit dem Bild und dem Na
 
 ## Die Einstellungen eines Spiels
 
-Jedes Spiel hat seine eigenen Einstellungen. Was du in Beat Saber einstellst, gilt nicht für Walkabout.
+Jedes Spiel hat eigene Einstellungen. Was du in Beat Saber einstellst, gilt nicht für Walkabout.
 
-![Einstellungen eines Spiels, oberer Teil](images/de/vp-settings-top.jpg)
+Seit AVP Play 1.10.20 öffnen sich die Einstellungen als Fenster in drei Teilen: links die **Seiten**, in der Mitte die **Einstellungen** der Seite, rechts **was die Einstellung bewirkt**. Neben jeder Einstellung steht ein **ⓘ** – tippst du darauf, erscheint rechts die Erklärung. Sie erscheint auch von selbst, sobald du eine Einstellung änderst. Hat eine Einstellung zwei Varianten, zeigt ein **geteiltes Bild** beide auf einmal: links die niedrigere, rechts die höhere. Tippst du auf das Bild, öffnet es sich groß, und du kannst zwischen beiden wechseln.
 
-### Controller
+![Die Einstellungen eines Spiels: die Seite Presets](images/de/vp-settings-presets.jpg)
 
-**Controllertyp:** *Standard-Controller* (PlayStation-VR2-Sense-Controller, Gamecontroller und Hände) oder *Surreal Touch*. Vor dem Starten wählen. Die Wahl gilt nur für dieses Spiel.
+### Presets
+
+Ein Preset stellt das ganze **Bild** auf einmal ein. Bildrate, Steuerung, Sprache und Spielbereich bleiben, wie du sie gewählt hast.
+
+- **Qualität** – das nächstgrößere Bild (wenn es nicht schon das größte ist), übers ganze Display gezeichnet und fein darauf gebracht. Schärfer, und mehr Arbeit für das Headset.
+- **Vision Pro M5** – die Einstellungen, mit denen das Spiel abgestimmt wurde. Eine neue Installation startet damit.
+- **Leistung** – das Bild mit 75 %, und **MetalFX** macht es wieder scharf. Flüssiger und kühler, etwas weicher.
+- **Eigene** – stell das Bild so ein, wie es dir gefällt, und speichere es unter einem Namen. **Teilen** schickt ein Preset als Text, **Einfügen** liest eins wieder ein.
+
+Rechts steht, was du seit dem zuletzt gewählten Preset geändert hast – zum Beispiel *Auflösung 75 % → 85 %*.
+
+**Du hast eine Vision Pro mit M2?** Die Presets sind auf einer M5 abgestimmt. Fang mit *Leistung* an, speichere, was gut läuft, als eigenes Preset und teile es auf GitHub, damit andere mit einer M2 es nutzen können. Die Einstellungen wissen, auf welcher Vision Pro sie laufen: Auf einer M2 stehen bei der Bildrate 90 und 100 zur Wahl.
+
+### Steam Cloud
+
+Nur in Spielen, die ihre Spielstände in der Steam Cloud haben (bisher Half-Life: Alyx), direkt unter *Presets*: Melde dich hier im Spiel mit deinem Steam-Konto an, dann werden deine Spielstände bei jedem Start mit Steam abgeglichen. Die Anmeldung bestätigst du in der Steam-App auf dem Handy.
 
 ### Bild
 
-- **Foveated Rendering** – hält die Bildmitte scharf und zeichnet die Ränder gröber. Spiele laufen damit flüssiger. Bei manchen Spielen gibt es dafür Stufen von *Aus* bis *Sehr stark*.
-- **Kantenglättung** – glättet treppenartige Kanten (nur bei manchen Spielen, z. B. Beat Saber ab 1.45). Kostet Leistung – dann am besten die Auflösung etwas senken.
-- **Auflösung** – wie fein das Spiel gezeichnet wird (50–100 %). Ruckelt das Bild beim Umsehen, etwas senken.
-- **MetalFX-Hochskalieren** – steht auf der Vision Pro direkt unter der Auflösung. Macht das Bild schärfer, wenn die Auflösung unter 100 % liegt. Schaltest du es bei 100 % ein, stellt die App die Auflösung auf 75 %. Das Umschalten wirkt sofort.
+![Einstellungen: Bild](images/de/vp-settings-picture.jpg)
+
+- **Auflösung** – wie fein das Spiel gezeichnet wird. Ruckelt das Bild beim Umsehen, etwas verringern.
+- **MetalFX-Hochskalieren** – macht ein Bild unter 100 % wieder scharf. Einschalten bei 100 % setzt die Auflösung auf 75 %.
+- **Maximale Auflösung je Auge** – die größte Bildgröße. Über der Größe, mit der das Spiel getestet wurde, kann es ruckeln oder nicht starten.
+- **Foveated Rendering** – hält die Bildmitte scharf und zeichnet die Ränder gröber. Spiele laufen damit flüssiger.
+- **Kantenglättung** – glättet gezackte Kanten (nur in manchen Spielen).
+- **Ausgabe aufs Display** – wie fein das fertige Bild aufs Display kommt. *Leicht* lässt dem Grafikchip mehr Zeit fürs Spiel.
 
 ### Bildrate
 
-- **Bis 100** (Standard) – am stabilsten. Wo das Spiel nichts zeichnet, ist es schwarz.
-- **Bis 120** – flüssiger, wenn das Spiel das schafft.
+- **Bildrate** – *Bis 100* (Standard, am stabilsten) oder *Bis 120* (flüssiger, wo das Spiel es schafft). Auf einer Vision Pro mit M2 heißt es *Bis 90* oder *Bis 100*. Kommt ein Spiel nicht mit, halbiert die Vision Pro die Rate eine Weile. Mixed-Reality-Spiele haben diese Wahl nicht.
+- **Bildtakt** – *Jedes Bild* oder *Jedes zweite Bild*: Das Spiel zeichnet dann gleichmäßig die Hälfte der Bilder – für ein Spiel, das die volle Rate nicht ganz hält und ungleichmäßig ruckelt.
+- **Zwischenbilder** – für ein Spiel, das weniger Bilder zeichnet, als das Display zeigt: *Aus*, *Vorausberechnet* oder *Dazwischen*. Die App errechnet die fehlenden Bilder aus den letzten beiden des Spiels; deine Kopfbewegung bleibt so schnell wie vorher. Manche Spiele sagen AVP Play, wie sich jeder Teil ihres Bildes bewegt hat, und das wird dann genutzt (bisher HITMAN 3 VR: Reloaded, Assassin's Creed Nexus VR und LEGO Bricktales). Nicht zusammen mit MetalFX-Hochskalieren. Bei eingeblendeter Leistungsanzeige (**Create** und **Options** eine Sekunde zusammen halten) wechselt ein kurzer Tipp auf beide zwischen den dreien.
 
-Schafft ein Spiel die Bildrate nicht, halbiert die Vision Pro sie für eine Weile (von 100 auf 50, von 120 auf 60). Spiele mit Mixed Reality haben diese Wahl nicht.
+### Immersion und Hände
 
-### Zwischenbilder
+- **Progressive Immersion** – siehe oben, *Den Raum einblenden*.
+- **Meine echten Hände über dem Spiel zeigen** – normalerweise aus, weil die meisten Spiele eigene Hände oder Controller zeichnen.
+- **Pinch zieht den Trigger** – an: Finger zusammentippen zieht den Trigger.
 
-Für ein Spiel, das weniger Bilder zeichnet, als das Display zeigt. Die App errechnet die fehlenden Bilder aus den letzten beiden des Spiels, damit Bewegungen weicher aussehen. Deine Kopfbewegung bleibt so schnell wie vorher.
+### Steuerung, Spielbereich, Spiel
 
-- **Aus** – wie bisher. Standard in allen Spielen außer Half-Life: Alyx.
-- **Vorausberechnet** – wo das Spiel kein neues Bild hat, wird sein letztes bis zu dem Moment weitergerückt, in dem es gezeigt wird.
-- **Dazwischen** – die Mitte zwischen den letzten beiden Bildern des Spiels. Am weichsten; was das Spiel zeichnet, kommt 10 ms später. Standard in Half-Life: Alyx.
+- **Steuerung** – der Controllertyp (*Standard-Controller* oder *Surreal Touch*), ob ein gewöhnlicher Gamecontroller verbunden ist (koppeln auf der Vision Pro unter **Einstellungen › Bluetooth**, siehe [Steuerung](Steuerung)), und die Ausrichtung der Controller für Bastler.
+- **Spielbereich** – alles dazu steht auf der Seite [Spielbereich](Spielbereich).
+- **Spiel** – die **Sprache des Spiels** (wie diese Vision Pro, Englisch oder eine von 21 weiteren; die Vorgabe für neue Spiele stellst du am Mac unter [Einstellungen der App](Einstellungen-der-App) ein) und der **Spielername** für Spiele, die einen zeigen.
 
-Manche Spiele zeichnen zusätzlich, wie sich jeder Teil ihres Bildes bewegt hat. AVP Play nimmt dann das, statt zu raten: bisher **HITMAN 3 VR: Reloaded**, **Assassin's Creed Nexus VR** und **LEGO Bricktales**. Einschalten musst du dafür nichts – das passiert von selbst.
+### Erweitert und Diagnose
 
-Zwischenbilder entstehen nur, solange die Vision Pro ihr Display mit 100 Hz laufen lässt. Manchmal stellt visionOS von sich aus 50 Hz ein; dann sieht das Spiel aus wie mit *Aus*.
-
-Solange **MetalFX-Hochskalieren** an ist, entstehen keine Zwischenbilder – die Einstellung sagt das dann. Spiele mit Mixed Reality haben diese Wahl auch.
-
-Bei eingeblendeter Leistungsanzeige (**Create** und **Options** eine Sekunde zusammen halten) wechselt ein kurzer Tipp auf beide zwischen *Aus*, *Vorausberechnet* und *Dazwischen* – so kannst du vergleichen. Die große Zahl der Anzeige ist dann, was du siehst, mit den Zwischenbildern.
-
-### Deine Hände
-
-**Meine echten Hände über dem Spiel zeigen** – normalerweise aus, weil die meisten Spiele eigene Hände oder Controller zeichnen.
-
-### Gamecontroller
-
-Zeigt, ob ein normaler Gamecontroller (DualSense, Xbox) verbunden ist. Koppeln geht auf der Vision Pro unter **Einstellungen › Bluetooth**. Siehe [Steuerung](Steuerung).
-
-### Spielbereich
-
-![Einstellungen: Spielbereich](images/de/vp-settings-play-area.jpg)
-
-- **Spielbereich in diesem Spiel verwenden** – an oder aus
-- **Raumgröße** oder **Stationär / sitzend**
-- **Am Rand:** *Virtuelle Wand*, *Ausblenden* oder *Aus*
-- **Raum vermessen**
-
-Alles dazu auf der Seite [Spielbereich](Spielbereich).
-
-### Spielername, Sprache des Spiels
-
-- **Spielername** – bei Spielen, die einen Namen zeigen (z. B. Demeo).
-- **Sprache des Spiels** – in welcher Sprache das Spiel startet: wie diese Vision Pro, Englisch oder eine von 21 weiteren. Eine Wahl hier bleibt, wenn das Spiel aktualisiert wird. Den Standard für neue Spiele legst du auf dem Mac in den [Einstellungen der App](Einstellungen-der-App) fest.
-
-### Erweitert
-
-![Einstellungen: Erweitert](images/de/vp-settings-advanced.jpg)
-
-Hier stehen Einstellungen, die du zum Spielen nicht brauchst:
-
-- **Bild, im Einzelnen** – unter anderem **Ausgabe aufs Display** (*Leicht*, *Standard*, *Voll*): wie fein das fertige Bild auf das Display kommt. *Leicht* lässt dem Grafikchip mehr Zeit für das Spiel.
-- **Maximale Auflösung je Auge** – die größte Bildgröße. Über der getesteten Grenze kann das Spiel ruckeln oder nicht starten.
-- **Durchsicht und Chroma-Key**, **Ausrichtung der Controller** – für Bastler.
-- **Bild über RealityKit (Proof of Concept)** – normalerweise aus. Das Bild ist dann überall scharf, wo du hinschaust, nicht nur in der Mitte. Dafür läuft das Spiel **schlechter**: weniger Bilder pro Sekunde und ein wärmeres Headset. Nur ein Versuch; wirkt beim nächsten Start des Spiels. Bei Mixed-Reality-Spielen gibt es die Option nicht.
-- **Mikrofon** – bei Spielen mit Sprachchat.
-- **Test** – Schalter für Verbesserungen, die eingebaut, aber noch nicht für alle eingeschaltet sind. Manche sind bei einzelnen Spielen schon an (dann steht das dabei). Einer davon: **Leistungsanzeige im Headset von Anfang an einblenden**; direkt darunter wählst du, was ein kurzer Tipp auf Create und Options tut (*Automatisch*, Zwischenbilder, MetalFX oder nichts). Wenn andere deine Stimme übersteuert oder knisternd hören (Steam Link, Walkabout), probiere **Mikrofon: keine automatische Verstärkung** oder **Mikrofon: ungefiltert** und schick das Protokoll.
-- **Diagnose** – das Protokoll des Spiels. **Protokoll weitergeben** schickt es zum Beispiel per AirDrop an deinen Mac – nützlich, wenn du ein Problem meldest. *Aufzeichnen, worauf das Spiel wartet* hilft bei Spielen, die im Ladebildschirm hängen bleiben.
-
-![Einstellungen: Test-Schalter](images/de/vp-settings-test.jpg)
+Einstellungen, die du zum Spielen nicht brauchst: Videos im Spiel, *Bild über RealityKit (Machbarkeitstest)*, das Mikrofon in Spielen mit Sprachchat und **Test** – Schalter für Verbesserungen, die eingebaut, aber noch nicht für alle an sind (darunter: die Leistungsanzeige von Anfang an zeigen). Unter **Diagnose** steht das Protokoll des Spiels: **Protokoll weitergeben** schickt es zum Beispiel per AirDrop an deinen Mac, wenn du ein Problem meldest.
 
 ---
 
@@ -119,13 +97,11 @@ Hier stehen Einstellungen, die du zum Spielen nicht brauchst:
 
 ### Half-Life: Alyx
 
-Die Seite hat fünf Kästen:
-
-- **Steam Cloud** – melde dich hier im Spiel mit deinem Steam-Konto an, damit deine Spielstände mit Steam abgeglichen werden. Die Anmeldung bestätigst du in der Steam-App auf dem Handy.
-- **Bild** – Grafik-Voreinstellungen *Flüssig*, *Ausgewogen* (Standard), *Scharf* oder *Eigene*, darunter **Zwischenbilder** (Standard *Dazwischen*) und **Bildrate**. Auflösung und MetalFX stehen unter *Eigene*, bei den anderen Reglern.
+- **Steam Cloud** hat eine eigene Seite direkt unter *Presets*.
+- **Bild** – Auflösung und MetalFX, dann die eigenen Regler des Spiels: Bildgröße, Sichtfeld (*Beschnitten* oder *Voll*), Kantenglättung, Foveated Rendering, Ausgabe aufs Display, Effekte und Texturspeicher. *Qualität* zeichnet das volle Sichtfeld in der größten Bildgröße.
+- **Bildrate** – mit dem **Bildtakt** (hier Standard: *Jedes zweite Bild*) und den Zwischenbildern (Standard *Dazwischen*).
 - **Steuerung** – Controllertyp, **Laufgeschwindigkeit**, **Nach dem Laden auf den Trigger warten** und der Gamecontroller.
 - **Sprache** (inklusive deutscher Stimmen, wenn installiert).
-- **Spielbereich**.
 
 Leistungsanzeige und der Schalter für die Tiefenwerte stehen unter **Erweitert**.
 

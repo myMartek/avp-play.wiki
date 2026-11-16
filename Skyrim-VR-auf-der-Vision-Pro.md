@@ -50,7 +50,7 @@ Mods ein- oder auszuschalten ist ein Update: Installiere das Spiel danach erneut
 
 Das Spiel hat kein eigenes Menü für die Sprache. Du wählst sie so:
 
-- **Texte:** Deutsch, Französisch, Italienisch, Spanisch, Polnisch und Russisch sind schon in den Spieldaten. Das Spiel nimmt die **Sprache der Spiele** aus den [Einstellungen der App](Einstellungen-der-App). Ändern kannst du sie auch auf der Brille: im Start-Fenster unter **Einstellungen › Spieleinstellungen › Sprache des Spiels**.
+- **Texte:** Deutsch, Französisch, Italienisch, Spanisch, Polnisch und Russisch sind schon in den Spieldaten. Das Spiel nimmt die **Sprache der Spiele** aus den [Einstellungen der App](Einstellungen-der-App). Ändern kannst du sie auch auf der Brille: im Start-Fenster unter **Einstellungen › Sprache & Grafik › Sprache des Spiels**.
 - **Sprachausgabe:** ist ein eigener Download. Hake auf der Seite des Spiels unter **Wählbare Inhalte** deine Sprache an und installiere erneut (je etwa 2 GB). Ohne diesen Download hörst du englische Stimmen zu den Texten deiner Sprache.
 - **Japanisch und Chinesisch (traditionell)** gibt es nur mit ihrem Download. Chinesisch hat keine eigene Sprachausgabe; die Stimmen bleiben englisch.
 
@@ -60,8 +60,9 @@ Hakst du eine Sprache wieder ab, gibt AVP Play ihren Platz auf der Vision Pro be
 
 Das Spiel öffnet zuerst ein **Start-Fenster** mit **Start** und **Einstellungen**.
 
-- **Einstellungen › Bild:** Auflösung, Bildrate, Foveated Rendering (der Bildrand wird sparsamer gezeichnet) und mehr.
-- **Einstellungen › Spieleinstellungen:** Sprache, Grafikqualität, Drehen, Laufen oder Teleportieren und weitere Einstellungen des Spiels.
+- Die **Einstellungen** öffnen sich als Fenster mit Seiten, rechts steht die Erklärung zu jeder Einstellung (siehe [Auf der Vision Pro](Auf-der-Vision-Pro)). Ganz oben stellen **Presets** das ganze Bild ein: *Qualität* (Basisauflösung 3584, das ganze Bild, höchste Anzeigequalität), *Vision Pro M5* (die Starteinstellungen: 3072 mit 75 % und MetalFX) und *Leistung* (2560 mit 75 % und MetalFX), dazu eigene Presets.
+- **Bild:** Basisauflösung, Auflösung, Hochskalieren, Foveated Rendering (der Bildrand wird sparsamer gezeichnet), unsichtbarer Rand, Anzeigequalität und Bildfilter. **Bildrate:** Bildrate und Flüssigkeit.
+- **Sprache & Grafik**, **Drehen & Bewegung** und je eine Seite für die Gruppen der eigenen Optionen des Spiels (Steuerung, Komfort, Körper, Anzeigen, Teleport).
 - **Leistungsanzeige:** Halte **Create** und **Options** zusammen eine Sekunde gedrückt, um sie ein- oder auszublenden.
 
 Mit dem Mod-Set „Hände, Körper und Menüs“:
