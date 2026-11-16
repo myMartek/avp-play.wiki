@@ -97,9 +97,9 @@ AVP Play itself sends nothing. This is more for the curious with some patience.
 - **Notes on This Recipe** – the project's notes on this exact game.
 - **Horizon+** – if the game is in the Horizon+ Games Catalog or Indie Catalog, it says so here. With a Meta Horizon+ subscription you can then download it without buying it.
 
-## Games whose files you provide yourself
+## Games whose files come from your Steam purchase
 
-**Doom 3**, **Counter-Strike** and **Half-Life: Alyx** don't come from the Meta Store. The app fetches their files from your Steam purchase (**Download from Steam**) – or you show it a folder that already has the files with **Choose Folder …**.
+**Half-Life: Alyx**, **Doom 3**, **Counter-Strike**, **Portal**, **Half-Life 2**, **Skyrim VR**, **GTA Vice City**, **Half-Life**, **Jedi Outcast** and **Jedi Academy** don't come from the Meta Store. Since AVP Play 1.10.18 they install like Meta Store games: **Install** downloads what is missing from your Steam purchase first, then builds and installs; **Download Only** sits beneath it. The page says where the files come from and how much is still to download. You need the Steam sign-in under [Setup](Setup#5-sign-in-to-steam-optional). (Up to 1.10.17 such games had a box with **Download from Steam** and **Choose Folder …**.)
 
 ---
 

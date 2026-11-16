@@ -97,9 +97,9 @@ AVP Play selbst schickt dabei nichts weg. Das ist eher etwas für Neugierige mit
 - **Anmerkungen zu diesem Rezept** – Hinweise des Projekts zu genau diesem Spiel.
 - **Horizon+** – steht das Spiel im Horizon+-Spielekatalog oder im Indie-Katalog, steht das hier. Mit einem Meta-Horizon+-Abo kannst du es dann ohne Kauf laden.
 
-## Spiele, für die du die Dateien selbst bereitstellst
+## Spiele, deren Dateien aus deinem Steam-Kauf kommen
 
-**Doom 3**, **Counter-Strike** und **Half-Life: Alyx** kommen nicht aus dem Meta-Store. Ihre Dateien holt die App aus deinem Steam-Kauf (**Von Steam laden**) – oder du zeigst ihr mit **Ordner auswählen …** einen Ordner, in dem die Dateien schon liegen.
+**Half-Life: Alyx**, **Doom 3**, **Counter-Strike**, **Portal**, **Half-Life 2**, **Skyrim VR**, **GTA Vice City**, **Half-Life**, **Jedi Outcast** und **Jedi Academy** kommen nicht aus dem Meta-Store. Seit AVP Play 1.10.18 installieren sie sich wie Spiele aus dem Meta-Store: **Installieren** lädt zuerst, was fehlt, aus deinem Steam-Kauf und baut und installiert dann; **Nur herunterladen** steht darunter. Die Seite sagt, woher die Dateien kommen und wie viel noch zu laden ist. Du brauchst die Steam-Anmeldung unter [Einrichtung](Einrichtung#5-steam-konto-anmelden-optional). (Bis 1.10.17 hatten solche Spiele einen Kasten mit **Von Steam laden** und **Ordner auswählen …**.)
 
 ---
 
