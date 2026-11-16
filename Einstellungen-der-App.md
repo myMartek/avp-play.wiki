@@ -23,6 +23,7 @@ Die Einstellungen von AVP Play auf dem Mac. Die Einstellungen eines einzelnen Sp
 | **Bilder** | Spielbilder aus dem Meta-Store und von Steam laden (ohne Anmeldung). Sonst zeigt die App farbige Kacheln. | an |
 | **Downloads** | Ordner für die geladenen Spiele, wie unter [Datenverwaltung](Datenverwaltung). | – |
 | **Toolchains** | Nicht mehr gebrauchte Toolchain-Daten automatisch entfernen. Spart viele Gigabyte. | an |
+| **Toolchains** | Bau-Reste gleich nach jeder Installation entfernen (seit 1.10.18). Was ein Spiel beim Bauen hinterlässt, fällt gleich nach jedem Auftrag weg statt nach einer Woche. Spart Gigabytes, dafür dauert jeder spätere Bau eines Spiels länger. Wirkt nur mit der Einstellung darüber. | aus |
 | **Experimentell: MetalFX** | Neu installierte Spiele starten mit MetalFX-Hochskalieren und kleinerer Auflösung (Standard 75 %). Das kann Spiele flüssiger machen. | aus |
 | **Erweitert: Präfix der App-Kennung** | Nur ändern, wenn die Hilfe es empfiehlt. Danach sieht die Vision Pro jedes Spiel als neue App. | leer |
 | **Verwendete Software** | Zum Aufklappen: was in den gebauten Spielen steckt (Klepton, ANGLE, MoltenVK und weitere) und die [Mods von Beat Saber](Beat-Saber-mit-Mods), jeweils mit Autoren, Lizenz und Link zum Originalprojekt. | zugeklappt |
