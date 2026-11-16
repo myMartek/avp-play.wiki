@@ -24,6 +24,7 @@ The settings of AVP Play on the Mac. The settings of a single game are on the Vi
 | **Downloads** | Folder for downloaded games, as under [Data](Data). | – |
 | **Toolchains** | Remove toolchain data that is no longer needed automatically. Saves many gigabytes. | on |
 | **Toolchains** | Remove build leftovers right after every install (since 1.10.18). What a game leaves behind while it is built goes right after each job instead of after a week. Saves gigabytes, but every later build of a game takes longer. Works only with the setting above. | off |
+| **Toolchains** | **Clean Up Once Now** (since 1.10.18): removes the build leftovers of all games right away, whatever is set above. Older toolchains go too only while the first setting is on. | – |
 | **Experimental: MetalFX** | Newly installed games start with MetalFX upscaling and a lower resolution (75 % by default). This can make games smoother. | off |
 | **Advanced: App identifier prefix** | Only change it if the help tells you to. Afterwards the Vision Pro sees every game as a new app. | empty |
 | **Software used** | Unfolds to show what the built games contain (Klepton, ANGLE, MoltenVK and more) and [Beat Saber's mods](Beat-Saber-with-Mods), each with authors, licence and a link to the original project. | folded |
