@@ -46,6 +46,7 @@ Not every Quest game works. Each game needs small adjustments before it runs on 
 
 - **Verified** (blue): The project tested the game on a Vision Pro.
 - **Community Verified** (green): More people report "works" than "doesn't work".
+- **Works Partly** (orange): The game runs, but not everything in it works yet. The game's page says what works and what doesn't.
 - **Untested** (gray): No reports yet. You may try it – but it may well not start.
 - **Incompatible** (red): Reported not to work.
 

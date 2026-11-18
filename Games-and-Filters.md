@@ -12,7 +12,7 @@ Each game has a card with:
 
 - **Picture and name**
 - **Star** at the top left: mark as favourite
-- **Label** at the top right: *Verified*, *Community Verified*, *Untested*, *Incompatible* or *2D App* (2D apps such as Spotify or YouTube don't work – AVP Play is for VR games only)
+- **Label** at the top right: *Verified*, *Community Verified*, *Works Partly*, *Untested*, *Incompatible* or *2D App* (2D apps such as Spotify or YouTube don't work – AVP Play is for VR games only)
 - **State on the Vision Pro**, for example *On the Vision Pro*, *Update available*, *Not installed*
 - **Ownership**, for example *In your Meta account* or *Not in your Steam account*
 - **Checkbox** on the right: to select several games at once

@@ -189,6 +189,7 @@ AVP Play holt die Spielstände von selbst auf den Mac (nach jedem Spiel und alle
 - **Pausieren im Hintergrund**: Jeder Start ist ein Neustart.
 - **Mixed Reality** nur bei den Spielen, die dafür eingerichtet sind (Filter *Mixed Reality*).
 - Spiele mit dem Etikett **Inkompatibel**: Auf der Spielseite steht, warum.
+- Spiele mit dem Etikett **Funktioniert teilweise**: Auf der Spielseite steht, was noch nicht geht.
 
 ---
 

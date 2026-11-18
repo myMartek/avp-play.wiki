@@ -189,6 +189,7 @@ AVP Play fetches saved games to the Mac by itself (after every game and every fe
 - **Pausing in the background**: every start is a fresh start.
 - **Mixed reality** only in the games set up for it (filter *Mixed Reality*).
 - Games labelled **Incompatible**: the game's page says why.
+- Games labelled **Works Partly**: the game's page says what does not work yet.
 
 ---
 

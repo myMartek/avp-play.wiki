@@ -22,7 +22,7 @@
 
 **Purchase source** – where you bought a game: Meta Store or Steam.
 
-**Verified / Community Verified / Untested / Incompatible** – how well a game runs according to tests and reports.
+**Verified / Community Verified / Works Partly / Untested / Incompatible** – how well a game runs according to tests and reports.
 
 **ovr-platform-util** – Meta's own small sign-in tool. AVP Play needs it to sign in to Meta.
 

@@ -46,6 +46,7 @@ Nicht jedes Quest-Spiel läuft. Jedes Spiel braucht kleine Anpassungen, bevor es
 
 - **Geprüft** (blau): Das Projekt hat das Spiel auf einer Vision Pro getestet.
 - **Von Nutzern bestätigt** (grün): Mehr Leute melden „läuft“ als „läuft nicht“.
+- **Funktioniert teilweise** (orange): Das Spiel läuft, aber noch nicht alles darin geht. Auf der Spielseite steht, was geht und was nicht.
 - **Ungetestet** (grau): Noch keine Meldungen. Probieren ist erlaubt – es kann aber gut sein, dass es nicht startet.
 - **Inkompatibel** (rot): Läuft nach den Meldungen nicht.
 

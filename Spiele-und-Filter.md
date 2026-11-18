@@ -12,7 +12,7 @@ Jedes Spiel hat eine Karte mit:
 
 - **Bild und Name**
 - **Stern** oben links: als Favorit merken
-- **Etikett** oben rechts: *Geprüft*, *Von Nutzern bestätigt*, *Ungetestet*, *Inkompatibel* oder *2D-App* (2D-Apps wie Spotify oder YouTube laufen nicht – AVP Play ist nur für VR-Spiele)
+- **Etikett** oben rechts: *Geprüft*, *Von Nutzern bestätigt*, *Funktioniert teilweise*, *Ungetestet*, *Inkompatibel* oder *2D-App* (2D-Apps wie Spotify oder YouTube laufen nicht – AVP Play ist nur für VR-Spiele)
 - **Stand auf der Vision Pro**, zum Beispiel *Auf der Vision Pro*, *Aktualisierung möglich*, *Nicht installiert*
 - **Besitz**, zum Beispiel *In deinem Meta-Konto* oder *Nicht in deinem Steam-Konto*
 - **Kästchen** rechts: um mehrere Spiele auf einmal auszuwählen

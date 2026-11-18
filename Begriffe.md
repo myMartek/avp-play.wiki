@@ -22,7 +22,7 @@
 
 **Kaufquelle** – wo du ein Spiel gekauft hast: Meta-Store oder Steam.
 
-**Geprüft / Von Nutzern bestätigt / Ungetestet / Inkompatibel** – wie gut ein Spiel nach Tests und Meldungen läuft.
+**Geprüft / Von Nutzern bestätigt / Funktioniert teilweise / Ungetestet / Inkompatibel** – wie gut ein Spiel nach Tests und Meldungen läuft.
 
 **ovr-platform-util** – Metas eigenes kleines Werkzeug zum Anmelden. AVP Play braucht es für die Meta-Anmeldung.
 
