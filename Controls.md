@@ -51,13 +51,16 @@ In the overview, the **Hand Tracking** filter lists these games.
 - **Re-centre** (reset your forward direction): press and hold the Digital Crown – as in any other app.
 - **Show your room:** with *Progressive immersion* turned on, turn the Digital Crown (see [On the Vision Pro](On-the-Vision-Pro)).
 
-## Performance panel
+## The menu in the game
 
-In any game, hold **Create** and **Options** on the Sense controllers together for **one second**: a small panel appears just above the middle of your view. Do it again and it disappears.
+In any game, hold **Create** and **Options** on the Sense controllers together for **one second**: a menu opens in the middle of your view. The game waits while it is open. Move with **either stick**, choose with **Cross** or a **trigger**, go back with **Circle**. Hold Create and Options again to close it.
 
-It shows, among other things, frames per second, how busy the graphics chip and processor are, memory and heat. A red bar at a frame-rate drop means: a graphic was just translated for the first time (that only happens once).
+- **Performance overlay** – a small panel just above the middle of your view: frames per second, how busy the graphics chip and processor are, memory and heat. A red bar at a frame-rate drop means a graphic was just translated for the first time (that only happens once).
+- **Graphics** – change the picture while you play: **MetalFX** (only when the game's resolution is below 100 %), **Frame generation**, **Frame cadence** (every frame or every second one) and **Foveated rendering** (Half-Life: Alyx, and other games drawn with Vulkan when it was on at the start). These changes last until you close the game; the game's settings stay as they were.
+- **Play area** – only when you have set one up: show its edge, fade the game out near it, or nothing.
+- **Half-Life: Alyx** also has **Quick save** and **Quick load**, and – with *Cheats* switched on in its settings under *Play* – a **Cheats** page: god mode, unlimited ammo, a magazine that never runs out, weapons, upgrades, health syringes and resin. Cheats are off unless you switch them on; with them, achievements may not count.
 
-Tapping both buttons briefly while the panel is open turns MetalFX on or off (where possible).
+Skyrim VR, GTA: Vice City, Jedi Outcast/Academy and Minecraft run on their own engines: there, Create and Options still show or hide the performance panel.
 
 ## Mixed reality
 

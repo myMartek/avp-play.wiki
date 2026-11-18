@@ -51,13 +51,16 @@ In der Übersicht zeigt der Filter **Hand-Tracking** diese Spiele.
 - **Neu ausrichten** (Blickrichtung zurücksetzen): Digital Crown gedrückt halten – wie in jeder anderen App.
 - **Den Raum einblenden:** mit eingeschalteter *Progressiver Immersion* die Digital Crown drehen (siehe [Auf der Vision Pro](Auf-der-Vision-Pro)).
 
-## Leistungsanzeige
+## Das Menü im Spiel
 
-Halte in jedem Spiel **Create** und **Options** auf den Sense-Controllern zusammen **eine Sekunde** gedrückt: Eine kleine Anzeige erscheint etwas über der Mitte. Noch einmal – und sie verschwindet.
+Halte in jedem Spiel **Create** und **Options** auf den Sense-Controllern zusammen **eine Sekunde** gedrückt: Ein Menü öffnet sich in der Mitte deines Blicks. Das Spiel wartet, solange es offen ist. Mit **einem der beiden Sticks** wählst du aus, mit **Kreuz** oder einem **Trigger** bestätigst du, mit **Kreis** gehst du zurück. Noch einmal Create und Options halten schließt es.
 
-Sie zeigt unter anderem Bilder pro Sekunde, wie ausgelastet Grafikchip und Prozessor sind, Speicher und Wärme. Ein roter Balken bei einem Einbruch der Bildrate heißt: Gerade wurde eine Grafik zum ersten Mal übersetzt (das passiert nur beim ersten Mal).
+- **Leistungsanzeige** – eine kleine Tafel etwas über der Mitte: Bilder pro Sekunde, wie ausgelastet Grafikchip und Prozessor sind, Speicher und Wärme. Ein roter Balken bei einem Einbruch der Bildrate heißt: Gerade wurde eine Grafik zum ersten Mal übersetzt (das passiert nur beim ersten Mal).
+- **Grafik** – das Bild beim Spielen ändern: **MetalFX** (nur wenn die Auflösung des Spiels unter 100 % liegt), **Zwischenbilder**, **Bildtakt** (jedes Bild oder jedes zweite) und **Foveated Rendering** (Half-Life: Alyx und andere Spiele mit Vulkan, wenn es beim Start an war). Diese Änderungen gelten, bis du das Spiel schließt; die Einstellungen des Spiels bleiben, wie sie waren.
+- **Spielbereich** – nur wenn du einen eingerichtet hast: seinen Rand zeigen, das Spiel in seiner Nähe ausblenden oder nichts.
+- **Half-Life: Alyx** hat außerdem **Schnell speichern** und **Schnell laden** und – wenn du in seinen Einstellungen unter *Spielen* die *Cheats* einschaltest – eine Seite **Cheats**: Godmode, unbegrenzte Munition, ein Magazin, das nie leer wird, Waffen, Verbesserungen, Heilspritzen und Harz. Ohne dein Einschalten sind Cheats aus; mit ihnen zählen Erfolge womöglich nicht.
 
-Tippst du beide Tasten kurz, während die Anzeige offen ist, schaltest du MetalFX an oder aus (wo möglich).
+Skyrim VR, GTA: Vice City, Jedi Outcast/Academy und Minecraft laufen mit eigener Engine: Dort blenden Create und Options weiter die Leistungsanzeige ein und aus.
 
 ## Mixed Reality
 

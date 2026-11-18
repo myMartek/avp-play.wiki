@@ -138,7 +138,7 @@ The Vision Pro halves the frame rate when a game can't keep up. Try:
 - **Foveated rendering** at *Strong* or *Very strong*.
 - In Half-Life: Alyx, the graphics preset *Smooth* or *Balanced*.
 
-The [performance panel](Controls#performance-panel) shows what's behind it.
+The [performance overlay](Controls#the-menu-in-the-game) (in the menu: hold Create and Options for a second) shows what's behind it.
 
 ### After an update a game closes right at the start
 That was a bug in an older version. Update AVP Play and rebuild the game with **Update**. The first start afterwards takes a bit longer.

@@ -138,7 +138,7 @@ Die Vision Pro halbiert die Bildrate, wenn ein Spiel nicht mitkommt. Probiere:
 - **Foveated Rendering** auf *Stark* oder *Sehr stark*.
 - Bei Half-Life: Alyx die Grafik-Voreinstellung *Flüssig* oder *Ausgewogen*.
 
-Die [Leistungsanzeige](Steuerung#leistungsanzeige) zeigt, woran es liegt.
+Die [Leistungsanzeige](Steuerung#das-menü-im-spiel) (im Menü: Create und Options eine Sekunde halten) zeigt, woran es liegt.
 
 ### Nach einem Update schließt sich ein Spiel gleich beim Start
 Das war ein Fehler in einer älteren Version. AVP Play aktualisieren und das Spiel über **Aktualisieren** neu bauen. Der erste Start danach dauert etwas länger.
