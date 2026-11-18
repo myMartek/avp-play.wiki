@@ -60,7 +60,7 @@ In any game, hold **Create** and **Options** on the Sense controllers together f
 - **Play area** – only when you have set one up: show its edge, fade the game out near it, or nothing.
 - **Half-Life: Alyx** also has **Quick save** and **Quick load**, and – with *Cheats* switched on in its settings under *Play* – a **Cheats** page: god mode, unlimited ammo, a magazine that never runs out, weapons, upgrades, health syringes and resin. Cheats are off unless you switch them on; with them, achievements may not count.
 
-Skyrim VR, GTA: Vice City, Jedi Outcast/Academy and Minecraft run on their own engines: there, Create and Options still show or hide the performance panel.
+Skyrim VR, GTA: Vice City and Jedi Outcast/Academy run on their own engines: there, Create and Options still show or hide the performance panel.
 
 ## Mixed reality
 

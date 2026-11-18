@@ -60,7 +60,7 @@ Halte in jedem Spiel **Create** und **Options** auf den Sense-Controllern zusamm
 - **Spielbereich** – nur wenn du einen eingerichtet hast: seinen Rand zeigen, das Spiel in seiner Nähe ausblenden oder nichts.
 - **Half-Life: Alyx** hat außerdem **Schnell speichern** und **Schnell laden** und – wenn du in seinen Einstellungen unter *Spielen* die *Cheats* einschaltest – eine Seite **Cheats**: Godmode, unbegrenzte Munition, ein Magazin, das nie leer wird, Waffen, Verbesserungen, Heilspritzen und Harz. Ohne dein Einschalten sind Cheats aus; mit ihnen zählen Erfolge womöglich nicht.
 
-Skyrim VR, GTA: Vice City, Jedi Outcast/Academy und Minecraft laufen mit eigener Engine: Dort blenden Create und Options weiter die Leistungsanzeige ein und aus.
+Skyrim VR, GTA: Vice City und Jedi Outcast/Academy laufen mit eigener Engine: Dort blenden Create und Options weiter die Leistungsanzeige ein und aus.
 
 ## Mixed Reality
 
