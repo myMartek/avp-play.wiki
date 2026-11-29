@@ -193,6 +193,21 @@ AVP Play holt die Spielstände von selbst auf den Mac (nach jedem Spiel und alle
 
 ---
 
+## Fragen und Austausch
+
+Du hast eine Frage, willst wissen, ob ein Spiel läuft, oder einfach quatschen? Komm in den **AVP-Play-Discord**:
+
+👉 [discord.gg/gF5zAC8g3e](https://discord.gg/gF5zAC8g3e)
+
+- **#deutsch** – alles auf Deutsch, auch Fragen und Hilfe.
+- **#help** – Fragen auf Englisch. Andere, die AVP Play nutzen, helfen oft schnell.
+- **#game-reports** – erzähl, welche Spiele bei dir laufen.
+- **#releases** – jede neue Version mit ihren Neuerungen.
+
+Etwas in der App ist kaputt? Dann melde es bitte wie unten beschrieben – eine Meldung auf GitHub geht nicht verloren.
+
+---
+
 ## Problem melden
 
 1. In AVP Play: **Hilfe › Ein Problem melden …** – oder im angehaltenen Auftrag **Dieses Problem melden …**.

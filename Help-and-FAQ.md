@@ -193,6 +193,21 @@ AVP Play fetches saved games to the Mac by itself (after every game and every fe
 
 ---
 
+## Questions and chat
+
+Have a question, want to know if a game works, or just want to chat? Join the **AVP Play Discord**:
+
+👉 [discord.gg/gF5zAC8g3e](https://discord.gg/gF5zAC8g3e)
+
+- **#help** – ask a question. Others who use AVP Play can often help quickly.
+- **#game-reports** – tell others which games work for you.
+- **#releases** – every new version with its release notes.
+- **#deutsch** – everything in German.
+
+Something is broken in the app? Then please report it as described below – a report on GitHub does not get lost.
+
+---
+
 ## Reporting a problem
 
 1. In AVP Play: **Help › Report a Problem …** – or **Report This Problem …** in a stopped job.

@@ -14,6 +14,12 @@
 
 ---
 
+💬 **Questions or want to chat?** Join the [AVP Play Discord](https://discord.gg/gF5zAC8g3e). It is in English, with a German channel.
+
+💬 **Fragen oder Lust zu quatschen?** Komm in den [AVP-Play-Discord](https://discord.gg/gF5zAC8g3e). Dort wird Englisch gesprochen, es gibt aber einen deutschen Kanal.
+
+---
+
 This guide describes **AVP Play 1.4.7** (toolchain 762). Download: [latest release](https://github.com/myMartek/avp-play/releases/latest).
 
 Diese Anleitung beschreibt **AVP Play 1.4.7** (Toolchain 762). Download: [neueste Version](https://github.com/myMartek/avp-play/releases/latest).
