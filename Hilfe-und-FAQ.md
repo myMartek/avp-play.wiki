@@ -215,6 +215,8 @@ Etwas in der App ist kaputt? Dann melde es bitte wie unten beschrieben – eine 
 
 Der Bericht enthält keine Namen, Konten, Gerätekennungen oder Ordnerpfade. Die App schickt selbst nichts.
 
-Für Probleme im Spiel hilft das Protokoll von der Vision Pro: Startfenster › **Einstellungen › Erweitert › Diagnose › Protokoll weitergeben**.
+Für Probleme im Spiel hilft das Protokoll von der Vision Pro. Beende das Spiel, öffne in AVP Play die Seite des Spiels und klicke auf **Spielprotokoll › Spielprotokoll sichern …**. Du bekommst eine Zip-Datei im Download-Ordner; zieh sie in das Issue. Namen, Konten und Gerätekennungen werden herausgenommen. Mach es gleich: Das Headset hebt nur die letzten zwei Starts auf.
+
+Ohne Mac: Startfenster › **Einstellungen › Erweitert › Diagnose › Protokoll weitergeben**.
 
 👉 [Issues auf GitHub](https://github.com/myMartek/avp-play/issues)

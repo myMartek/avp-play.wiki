@@ -215,6 +215,8 @@ Something is broken in the app? Then please report it as described below – a r
 
 The report contains no names, accounts, device identifiers or folder paths. The app itself sends nothing.
 
-For problems in a game, the log from the Vision Pro helps: start window › **Settings › Advanced › Diagnostics › Export log**.
+For problems in a game, the log from the Vision Pro helps. Quit the game, then in AVP Play open the game's page and click **Game Log › Save Game Log …**. You get one zip file in your Downloads folder; drag it into the issue. Names, accounts and device identifiers are taken out. Do it right away: the headset keeps only the last two starts.
+
+Without the Mac: start window › **Settings › Advanced › Diagnostics › Export log**.
 
 👉 [Issues on GitHub](https://github.com/myMartek/avp-play/issues)
